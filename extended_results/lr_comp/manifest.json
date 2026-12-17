@@ -1,0 +1,158 @@
+{
+  "created_at": "2026-11-08T14:27:14.802324+08:00",
+  "groups": [
+    {
+      "key": "lr",
+      "title": "学习率对比｜XORSGAT · 聚合2层",
+      "runs": [
+        "lr_0.0001",
+        "baseline",
+        "lr_0.001",
+        "lr_0.005"
+      ],
+      "labels": [
+        "lr = 0.0001",
+        "lr = 0.0005 (baseline)",
+        "lr = 0.001",
+        "lr = 0.005"
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "field": "actor_total_loss",
+      "title": "Actor loss",
+      "source": "training_unique_updates",
+      "window": 5,
+      "scale": 1.0,
+      "min_periods": 1
+    },
+    {
+      "field": "critic_loss",
+      "title": "Local Critic loss (half MSE)",
+      "source": "training_unique_updates",
+      "window": 5,
+      "scale": 1.0,
+      "min_periods": 1
+    },
+    {
+      "field": "local_return_per_mcs",
+      "title": "Local Outcome return / MCS",
+      "source": "training",
+      "window": 40,
+      "scale": 1.0,
+      "min_periods": 40
+    },
+    {
+      "field": "charge_success_rate",
+      "title": "EV success / resolved",
+      "source": "training",
+      "window": 40,
+      "scale": 1.0,
+      "min_periods": 40
+    },
+    {
+      "field": "avg_ev_charging_delay_min",
+      "title": "EV wait delay (min)",
+      "source": "training",
+      "window": 40,
+      "scale": 1.0,
+      "min_periods": 40
+    },
+    {
+      "field": "total_ev_charging_net_profit",
+      "title": "MCS + FCS operating net profit",
+      "source": "training",
+      "window": 40,
+      "scale": 1.0,
+      "min_periods": 40
+    }
+  ],
+  "same_metric_axis_limits_across_experiments": false,
+  "smoothing": "trailing_mean_business_min40_loss_min1",
+  "style_reference": "experiments/local_outcome_v1/train.py:plot",
+  "style": {
+    "figsize": [
+      18,
+      9
+    ],
+    "dpi": 130,
+    "layout": "2x3_constrained",
+    "raw_curves_visible": false,
+    "smoothed_linewidth": 1.5,
+    "grid_alpha": 0.2,
+    "success_unit": "fraction",
+    "legend": "four_experiment_labels_in_every_subplot"
+  },
+  "baseline_display_lr": 0.0005,
+  "baseline_actual_actor_lr": 0.0003,
+  "baseline_actual_critic_lr": 0.0005,
+  "input_runs": {
+    "baseline": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431",
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0005,
+      "layers": 2,
+      "episodes": 1500,
+      "updates": 188,
+      "source_sha256": {
+        "config.json": "c28c57ceb5948c47b802f35de1edea3681bed75b76b2569063cb178441aff48d",
+        "training_log.csv": "d305fee309e6920be5fd53da711d23e63704856fcc7dc81ac9e22463c3ba815c",
+        "updates.csv": "accbde70e00783fb505a5b782de09b3d6f2024a6d1162af0b0770c7e3c81067f",
+        "completed.json": "09e33c5fb7eebfedbf2b85e939a768f78367de45dbab1cfe027b1894cc933464"
+      }
+    },
+    "lr_0.0001": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.0001",
+      "actor_lr": 0.0001,
+      "critic_lr": 0.0001,
+      "layers": 2,
+      "episodes": 1500,
+      "updates": 188,
+      "source_sha256": {
+        "config.json": "f1d255536247d3e2a8dbf6acd2872814a5ce7e6560aa92b22bf13d7cb2783269",
+        "training_log.csv": "2b2dd3c3ee509accf8800e724a3552b6f6842a8ffd5b0113b048d71b1264dc72",
+        "updates.csv": "5b86b989a5503680b20a934bd73d2764871e0fd04e0df0c3c218b15e1c242a7f",
+        "completed.json": "cfc4000d09f980c74174f5c25e336ef227ddbf0979f0b0cd321d543ef97d5037"
+      }
+    },
+    "lr_0.001": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.001",
+      "actor_lr": 0.001,
+      "critic_lr": 0.001,
+      "layers": 2,
+      "episodes": 1500,
+      "updates": 188,
+      "source_sha256": {
+        "config.json": "3975467798d6bf641b145108916d0c0ff3cb37fd5c7aa62f7b6bdef7c210ff54",
+        "training_log.csv": "0ddfa82e82344b235d140ffc8503487804e0c939dff0f93cd009fbe947957c29",
+        "updates.csv": "352edf83f440a16e8db5995489419ad5a6cd0b0de21f8da516acb4c694a2559d",
+        "completed.json": "ec3b34a3882ec264b62b756b5da49407540c2757296e958e5834d8f8dcf16012"
+      }
+    },
+    "lr_0.005": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.005",
+      "actor_lr": 0.005,
+      "critic_lr": 0.005,
+      "layers": 2,
+      "episodes": 1500,
+      "updates": 188,
+      "source_sha256": {
+        "config.json": "108bb75caa343a3d925f5cad797032ad0658c16f27c89e9dc5edf908b4b94867",
+        "training_log.csv": "87a5df83733d31f054726f878a683b787b5a9e5f40b9fd54371c312bee015510",
+        "updates.csv": "00b224b3213c74350d43937fe53c05cb61a6c9772f8c832299c8884510d179e7",
+        "completed.json": "a829f40fe5c44fda26cc199a59a735c36ad755a971f917e4ae9f70f858e24109"
+      }
+    }
+  },
+  "source_data_unchanged": true,
+  "plotted_data_sha256": "35acb863db2365075d7804c5480f2dc8d8e7b579facd84d7061985742fab8c4e",
+  "plotting_script_sha256": "56b9b4c15dae583ce9c0e4b414b9f3a94a6271be53f77417fec834b5af33c00c",
+  "outputs": [
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_training_curves.png",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_training_curves.pdf"
+  ],
+  "advisory_resume_runs": [
+    "lr_0.005"
+  ]
+}

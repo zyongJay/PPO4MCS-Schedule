@@ -1,0 +1,672 @@
+{
+  "scope": "Read-only analysis; no training, optimizer steps, or formal evaluation; seed4100 input/logit diagnostic only",
+  "runs": {
+    "legacy": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v15_nodeonly",
+      "episodes": 1000,
+      "windows": {
+        "1-100": {
+          "charge_success_rate": 0.7751014580685627,
+          "low_stay_selection_rate": 0.3537498765356499,
+          "low_active_stay_selection_rate": 0.13831083938730632,
+          "low_forced_stay_selection_rate": 0.21543903714834356,
+          "low_valid_action_count": 3.675932722091675,
+          "low_entropy": 1.1159991829771745,
+          "low_explained_variance": 0.023673779964446983,
+          "low_preupdate_logprob_max_abs_error": 0.19298838615417477,
+          "low_preupdate_ratio_min": 0.832782826423645,
+          "low_preupdate_ratio_max": 1.1987961101531983,
+          "avg_low_selected_urgency_rank": 2.2579213200812855,
+          "avg_low_raw_quasi_count": 12.004824713102904,
+          "avg_low_safe_quasi_count": 12.004824713102904,
+          "avg_low_topk_truncated_count": 9.331243321526758,
+          "episode_low_step_weighted": -9.147625685498156,
+          "episode_low_event_weighted": 52.37303941660265
+        },
+        "401-500": {
+          "charge_success_rate": 0.7803287085766578,
+          "low_stay_selection_rate": 0.3193282618337079,
+          "low_active_stay_selection_rate": 0.10299709746086914,
+          "low_forced_stay_selection_rate": 0.2163311643728387,
+          "low_valid_action_count": 3.634561710357666,
+          "low_entropy": 0.9488952857494354,
+          "low_explained_variance": 0.029632444381713825,
+          "low_preupdate_logprob_max_abs_error": 0.523619384765625,
+          "low_preupdate_ratio_min": 0.6410571837425232,
+          "low_preupdate_ratio_max": 1.5547059297561645,
+          "avg_low_selected_urgency_rank": 2.159739330146499,
+          "avg_low_raw_quasi_count": 11.329304310815385,
+          "avg_low_safe_quasi_count": 11.329304310815385,
+          "avg_low_topk_truncated_count": 8.701392643010164,
+          "episode_low_step_weighted": -7.366230211358886,
+          "episode_low_event_weighted": 53.52305597439001
+        },
+        "801-900": {
+          "charge_success_rate": 0.7929975483855874,
+          "low_stay_selection_rate": 0.2352931502353812,
+          "low_active_stay_selection_rate": 0.020615800647405043,
+          "low_forced_stay_selection_rate": 0.21467734958797613,
+          "low_valid_action_count": 3.5786018657684324,
+          "low_entropy": 0.5152285305500031,
+          "low_explained_variance": 0.04046317338943481,
+          "low_preupdate_logprob_max_abs_error": 0.7217918300628662,
+          "low_preupdate_ratio_min": 0.5070728373527527,
+          "low_preupdate_ratio_max": 1.774183874130249,
+          "avg_low_selected_urgency_rank": 1.5617486676737409,
+          "avg_low_raw_quasi_count": 10.284257349828422,
+          "avg_low_safe_quasi_count": 10.284257349828422,
+          "avg_low_topk_truncated_count": 7.711090426567635,
+          "episode_low_step_weighted": -5.71423112381161,
+          "episode_low_event_weighted": 49.95645028983219
+        },
+        "901-1000": {
+          "charge_success_rate": 0.7794313838023303,
+          "low_stay_selection_rate": 0.2235943349375184,
+          "low_active_stay_selection_rate": 0.011682317958035385,
+          "low_forced_stay_selection_rate": 0.211912016979483,
+          "low_valid_action_count": 3.5864308357238768,
+          "low_entropy": 0.41229830288636055,
+          "low_explained_variance": 0.04762601852416992,
+          "low_preupdate_logprob_max_abs_error": 0.6697368144989013,
+          "low_preupdate_ratio_min": 0.5456332349777222,
+          "low_preupdate_ratio_max": 1.822152428627014,
+          "avg_low_selected_urgency_rank": 1.456403568626638,
+          "avg_low_raw_quasi_count": 10.777912610030123,
+          "avg_low_safe_quasi_count": 10.777912610030123,
+          "avg_low_topk_truncated_count": 8.194409777345532,
+          "episode_low_step_weighted": -5.179587004280539,
+          "episode_low_event_weighted": 50.52932933263652
+        }
+      }
+    },
+    "legacy_outcome": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v15_nodeonly_outcome_reward",
+      "episodes": 1000,
+      "windows": {
+        "1-100": {
+          "charge_success_rate": 0.7754380156645927,
+          "low_stay_selection_rate": 0.4117489395023048,
+          "low_active_stay_selection_rate": 0.18761960867452226,
+          "low_forced_stay_selection_rate": 0.2241293308277825,
+          "low_valid_action_count": 3.660600423812866,
+          "low_entropy": 1.11759622183348,
+          "low_explained_variance": 0.023508141040802,
+          "low_preupdate_logprob_max_abs_error": 0.14963996410369873,
+          "low_preupdate_ratio_min": 0.8714433765411377,
+          "low_preupdate_ratio_max": 1.1562161922454834,
+          "avg_low_selected_urgency_rank": 2.2811630094815727,
+          "avg_low_raw_quasi_count": 11.897268940810399,
+          "avg_low_safe_quasi_count": 11.897268940810399,
+          "avg_low_topk_truncated_count": 9.240488356985216,
+          "episode_low_step_weighted": -9.563323787457218,
+          "episode_low_event_weighted": 52.32217393575532
+        },
+        "401-500": {
+          "charge_success_rate": 0.7848833598412498,
+          "low_stay_selection_rate": 0.24058322470332785,
+          "low_active_stay_selection_rate": 0.023371512437345088,
+          "low_forced_stay_selection_rate": 0.21721171226598276,
+          "low_valid_action_count": 3.5727682971954344,
+          "low_entropy": 0.760970910767505,
+          "low_explained_variance": 0.029844887256622314,
+          "low_preupdate_logprob_max_abs_error": 0.6029585790634155,
+          "low_preupdate_ratio_min": 0.5771280837059021,
+          "low_preupdate_ratio_max": 1.7270794534683227,
+          "avg_low_selected_urgency_rank": 1.9406653073298707,
+          "avg_low_raw_quasi_count": 10.620391520831346,
+          "avg_low_safe_quasi_count": 10.620391520831346,
+          "avg_low_topk_truncated_count": 8.0496546222865,
+          "episode_low_step_weighted": -7.4831914311092005,
+          "episode_low_event_weighted": 54.175853676660005
+        },
+        "801-900": {
+          "charge_success_rate": 0.7937318865442562,
+          "low_stay_selection_rate": 0.26573065902952187,
+          "low_active_stay_selection_rate": 0.03306497032407808,
+          "low_forced_stay_selection_rate": 0.2326656887054438,
+          "low_valid_action_count": 3.518698463439941,
+          "low_entropy": 0.5537053033059104,
+          "low_explained_variance": 0.038735320568084715,
+          "low_preupdate_logprob_max_abs_error": 0.7545359897613525,
+          "low_preupdate_ratio_min": 0.5065698075294495,
+          "low_preupdate_ratio_max": 1.89950514793396,
+          "avg_low_selected_urgency_rank": 1.5134461024511463,
+          "avg_low_raw_quasi_count": 9.984105414161423,
+          "avg_low_safe_quasi_count": 9.984105414161423,
+          "avg_low_topk_truncated_count": 7.469220842579246,
+          "episode_low_step_weighted": -7.509688833359887,
+          "episode_low_event_weighted": 50.30591048994494
+        },
+        "901-1000": {
+          "charge_success_rate": 0.7851797956661334,
+          "low_stay_selection_rate": 0.27510711403153026,
+          "low_active_stay_selection_rate": 0.03771807010582736,
+          "low_forced_stay_selection_rate": 0.23738904392570293,
+          "low_valid_action_count": 3.5148369216918947,
+          "low_entropy": 0.5425043628885035,
+          "low_explained_variance": 0.04449524164199829,
+          "low_preupdate_logprob_max_abs_error": 0.632474603652954,
+          "low_preupdate_ratio_min": 0.5644729566574097,
+          "low_preupdate_ratio_max": 1.7290677070617675,
+          "avg_low_selected_urgency_rank": 1.4893792313056202,
+          "avg_low_raw_quasi_count": 10.40925804417949,
+          "avg_low_safe_quasi_count": 10.40925804417949,
+          "avg_low_topk_truncated_count": 7.893615622787587,
+          "episode_low_step_weighted": -7.432480491541217,
+          "episode_low_event_weighted": 51.81740669474051
+        }
+      }
+    },
+    "remade": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal",
+      "episodes": 1120,
+      "windows": {
+        "1-100": {
+          "charge_success_rate": 0.7991774324839629,
+          "stay_fraction": 0.33969298631804296,
+          "entropy": 1.3024495936608917,
+          "critic_explained_variance": 0.174174503618828,
+          "preupdate_logprob_max_abs_error": 1.6355514526367188e-06
+        },
+        "401-500": {
+          "charge_success_rate": 0.8335439356625924,
+          "stay_fraction": 0.2552379998438922,
+          "entropy": 0.846967718165066,
+          "critic_explained_variance": 0.33721069145709437,
+          "preupdate_logprob_max_abs_error": 4.854202270507812e-06
+        },
+        "801-900": {
+          "charge_success_rate": 0.8419430625341153,
+          "stay_fraction": 0.2447214815362222,
+          "entropy": 0.8160472792966802,
+          "critic_explained_variance": 0.3725325039057182,
+          "preupdate_logprob_max_abs_error": 5.321502685546875e-06
+        },
+        "901-1000": {
+          "charge_success_rate": 0.8366628502611716,
+          "stay_fraction": 0.23949171727914084,
+          "entropy": 0.7777468374643414,
+          "critic_explained_variance": 0.39011292967103894,
+          "preupdate_logprob_max_abs_error": 5.931854248046875e-06
+        },
+        "1021-1120": {
+          "charge_success_rate": 0.8363300541691575,
+          "stay_fraction": 0.2258429547719818,
+          "entropy": 0.7737809641842154,
+          "critic_explained_variance": 0.37790549946728824,
+          "preupdate_logprob_max_abs_error": 5.979537963867187e-06
+        }
+      },
+      "validation": [
+        {
+          "local_return_per_mcs": 1.272227636701751,
+          "charge_success_rate": 0.7389835671204571,
+          "total_ev_charging_net_profit": 7250.41633588165,
+          "avg_ev_charging_delay_min": 9.114600969674095,
+          "mcs_success_events": 91.875,
+          "fcs_success_events": 112.375,
+          "indirect_fcs_credit_events": 0.75,
+          "episode": 0.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.296676913955057,
+          "charge_success_rate": 0.8502691663714568,
+          "total_ev_charging_net_profit": 7847.5391396604355,
+          "avg_ev_charging_delay_min": 6.100039759395514,
+          "mcs_success_events": 140.1875,
+          "fcs_success_events": 95.3125,
+          "indirect_fcs_credit_events": 0.4375,
+          "episode": 80.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.461622538580482,
+          "charge_success_rate": 0.8504856376594045,
+          "total_ev_charging_net_profit": 7833.199529885427,
+          "avg_ev_charging_delay_min": 6.239521701446236,
+          "mcs_success_events": 141.4375,
+          "fcs_success_events": 94.125,
+          "indirect_fcs_credit_events": 0.3125,
+          "episode": 160.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.275428216303659,
+          "charge_success_rate": 0.8488200812886536,
+          "total_ev_charging_net_profit": 7790.056547965626,
+          "avg_ev_charging_delay_min": 6.112901244799135,
+          "mcs_success_events": 142.5625,
+          "fcs_success_events": 92.5,
+          "indirect_fcs_credit_events": 0.25,
+          "episode": 240.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.243287518028577,
+          "charge_success_rate": 0.8433787593121365,
+          "total_ev_charging_net_profit": 7777.939854898514,
+          "avg_ev_charging_delay_min": 6.315046464523354,
+          "mcs_success_events": 140.3125,
+          "fcs_success_events": 93.25,
+          "indirect_fcs_credit_events": 0.25,
+          "episode": 320.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.660496324199893,
+          "charge_success_rate": 0.8483095808249899,
+          "total_ev_charging_net_profit": 7801.359570278906,
+          "avg_ev_charging_delay_min": 6.220891284180992,
+          "mcs_success_events": 143.6875,
+          "fcs_success_events": 91.25,
+          "indirect_fcs_credit_events": 0.625,
+          "episode": 400.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.40242647986101,
+          "charge_success_rate": 0.8418794564414087,
+          "total_ev_charging_net_profit": 7719.313895625351,
+          "avg_ev_charging_delay_min": 6.212532159068609,
+          "mcs_success_events": 141.5625,
+          "fcs_success_events": 91.5625,
+          "indirect_fcs_credit_events": 0.5,
+          "episode": 480.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.62347058642262,
+          "charge_success_rate": 0.8460889021204377,
+          "total_ev_charging_net_profit": 7769.914438756194,
+          "avg_ev_charging_delay_min": 6.200253045885816,
+          "mcs_success_events": 143.5,
+          "fcs_success_events": 90.8125,
+          "indirect_fcs_credit_events": 0.6875,
+          "episode": 560.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.369141607559502,
+          "charge_success_rate": 0.8483328485443182,
+          "total_ev_charging_net_profit": 7790.884232803098,
+          "avg_ev_charging_delay_min": 6.094625740565277,
+          "mcs_success_events": 145.25,
+          "fcs_success_events": 89.6875,
+          "indirect_fcs_credit_events": 0.75,
+          "episode": 640.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.301120271650706,
+          "charge_success_rate": 0.8465545765327362,
+          "total_ev_charging_net_profit": 7768.873780664552,
+          "avg_ev_charging_delay_min": 6.078260409637344,
+          "mcs_success_events": 144.375,
+          "fcs_success_events": 90.0625,
+          "indirect_fcs_credit_events": 0.5625,
+          "episode": 720.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.096801727249455,
+          "charge_success_rate": 0.840934745160907,
+          "total_ev_charging_net_profit": 7700.626766170952,
+          "avg_ev_charging_delay_min": 6.248833992547498,
+          "mcs_success_events": 141.6875,
+          "fcs_success_events": 91.1875,
+          "indirect_fcs_credit_events": 0.25,
+          "episode": 800.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.277410257001467,
+          "charge_success_rate": 0.8429845014653219,
+          "total_ev_charging_net_profit": 7727.371701667616,
+          "avg_ev_charging_delay_min": 6.245247772979275,
+          "mcs_success_events": 143.625,
+          "fcs_success_events": 89.8125,
+          "indirect_fcs_credit_events": 0.375,
+          "episode": 880.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.29055265373078,
+          "charge_success_rate": 0.842934489411523,
+          "total_ev_charging_net_profit": 7726.852432187257,
+          "avg_ev_charging_delay_min": 6.142752922439591,
+          "mcs_success_events": 145.0,
+          "fcs_success_events": 88.4375,
+          "indirect_fcs_credit_events": 0.3125,
+          "episode": 960.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.629861423861638,
+          "charge_success_rate": 0.841980923536127,
+          "total_ev_charging_net_profit": 7727.455078719194,
+          "avg_ev_charging_delay_min": 6.1863712607172365,
+          "mcs_success_events": 144.125,
+          "fcs_success_events": 89.0625,
+          "indirect_fcs_credit_events": 0.5,
+          "episode": 1040.0,
+          "scenario_count": 16.0
+        }
+      ]
+    },
+    "xor_reference": {
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xorsgcn_edge_geometry_v1/results/formal",
+      "episodes": 1500,
+      "windows": {
+        "1-100": {
+          "charge_success_rate": 0.8106938109991336,
+          "stay_fraction": 0.35262944440766464,
+          "entropy": 1.2777998791554923,
+          "critic_explained_variance": 0.2082310231976665,
+          "preupdate_logprob_max_abs_error": 1.4495849609375e-06
+        },
+        "401-500": {
+          "charge_success_rate": 0.8415890201196645,
+          "stay_fraction": 0.2423748923098966,
+          "entropy": 0.8111290315543747,
+          "critic_explained_variance": 0.37578326643026305,
+          "preupdate_logprob_max_abs_error": 4.9591064453125e-06
+        },
+        "801-900": {
+          "charge_success_rate": 0.848539856460902,
+          "stay_fraction": 0.241324169326486,
+          "entropy": 0.8117855496684985,
+          "critic_explained_variance": 0.40323684033074003,
+          "preupdate_logprob_max_abs_error": 5.207061767578125e-06
+        },
+        "901-1000": {
+          "charge_success_rate": 0.8401046368500853,
+          "stay_fraction": 0.2336442847920486,
+          "entropy": 0.8166582678436052,
+          "critic_explained_variance": 0.40293167577013184,
+          "preupdate_logprob_max_abs_error": 5.07354736328125e-06
+        },
+        "1021-1120": {
+          "charge_success_rate": 0.8454932405084337,
+          "stay_fraction": 0.22599442349311952,
+          "entropy": 0.811406980750599,
+          "critic_explained_variance": 0.40875880758358246,
+          "preupdate_logprob_max_abs_error": 5.245208740234375e-06
+        }
+      },
+      "validation": [
+        {
+          "local_return_per_mcs": 3.24224577104684,
+          "charge_success_rate": 0.7944256627756972,
+          "total_ev_charging_net_profit": 7497.3637916699645,
+          "avg_ev_charging_delay_min": 7.793047204399699,
+          "mcs_success_events": 124.3125,
+          "fcs_success_events": 95.5,
+          "indirect_fcs_credit_events": 0.875,
+          "episode": 0.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.419160489714088,
+          "charge_success_rate": 0.8568277728640499,
+          "total_ev_charging_net_profit": 8000.670380336842,
+          "avg_ev_charging_delay_min": 6.1180384202080464,
+          "mcs_success_events": 131.25,
+          "fcs_success_events": 106.0625,
+          "indirect_fcs_credit_events": 0.25,
+          "episode": 80.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.569800474015425,
+          "charge_success_rate": 0.8565198539848177,
+          "total_ev_charging_net_profit": 7903.11081383985,
+          "avg_ev_charging_delay_min": 6.003738509176138,
+          "mcs_success_events": 136.0625,
+          "fcs_success_events": 101.1875,
+          "indirect_fcs_credit_events": 0.5625,
+          "episode": 160.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.397276186806239,
+          "charge_success_rate": 0.8543136378011777,
+          "total_ev_charging_net_profit": 7840.81349621082,
+          "avg_ev_charging_delay_min": 6.07497028284213,
+          "mcs_success_events": 138.4375,
+          "fcs_success_events": 98.1875,
+          "indirect_fcs_credit_events": 0.8125,
+          "episode": 240.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.488383505647477,
+          "charge_success_rate": 0.852481746349217,
+          "total_ev_charging_net_profit": 7845.983836399318,
+          "avg_ev_charging_delay_min": 6.042158031499913,
+          "mcs_success_events": 137.9375,
+          "fcs_success_events": 98.1875,
+          "indirect_fcs_credit_events": 0.25,
+          "episode": 320.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.275738800305085,
+          "charge_success_rate": 0.8499919077589044,
+          "total_ev_charging_net_profit": 7818.490048560845,
+          "avg_ev_charging_delay_min": 6.104281336556294,
+          "mcs_success_events": 138.1875,
+          "fcs_success_events": 97.25,
+          "indirect_fcs_credit_events": 0.125,
+          "episode": 400.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.49866629291018,
+          "charge_success_rate": 0.8527278203595714,
+          "total_ev_charging_net_profit": 7878.662840274907,
+          "avg_ev_charging_delay_min": 6.034374265228649,
+          "mcs_success_events": 138.125,
+          "fcs_success_events": 98.0625,
+          "indirect_fcs_credit_events": 0.375,
+          "episode": 480.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.326718164314398,
+          "charge_success_rate": 0.845469437756809,
+          "total_ev_charging_net_profit": 7835.359121073316,
+          "avg_ev_charging_delay_min": 6.158278900571784,
+          "mcs_success_events": 136.3125,
+          "fcs_success_events": 97.8125,
+          "indirect_fcs_credit_events": 0.3125,
+          "episode": 560.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.419981255942163,
+          "charge_success_rate": 0.8551705096378398,
+          "total_ev_charging_net_profit": 7874.790293768278,
+          "avg_ev_charging_delay_min": 5.852790207851216,
+          "mcs_success_events": 139.625,
+          "fcs_success_events": 97.25,
+          "indirect_fcs_credit_events": 0.3125,
+          "episode": 640.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.445733472819962,
+          "charge_success_rate": 0.8501947193011179,
+          "total_ev_charging_net_profit": 7807.278376983168,
+          "avg_ev_charging_delay_min": 5.935849382484788,
+          "mcs_success_events": 141.375,
+          "fcs_success_events": 94.0625,
+          "indirect_fcs_credit_events": 0.375,
+          "episode": 720.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.576743550688735,
+          "charge_success_rate": 0.8550079213875525,
+          "total_ev_charging_net_profit": 7874.756176354083,
+          "avg_ev_charging_delay_min": 5.857949084515461,
+          "mcs_success_events": 141.5,
+          "fcs_success_events": 95.3125,
+          "indirect_fcs_credit_events": 0.4375,
+          "episode": 800.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.601218198674393,
+          "charge_success_rate": 0.8550067770556318,
+          "total_ev_charging_net_profit": 7840.092007612444,
+          "avg_ev_charging_delay_min": 5.912535176598733,
+          "mcs_success_events": 141.875,
+          "fcs_success_events": 94.9375,
+          "indirect_fcs_credit_events": 0.4375,
+          "episode": 880.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.5656545108870645,
+          "charge_success_rate": 0.855861202612421,
+          "total_ev_charging_net_profit": 7879.760018058341,
+          "avg_ev_charging_delay_min": 5.885616856702768,
+          "mcs_success_events": 140.125,
+          "fcs_success_events": 96.9375,
+          "indirect_fcs_credit_events": 0.5,
+          "episode": 960.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.34286013207916,
+          "charge_success_rate": 0.8545941606282497,
+          "total_ev_charging_net_profit": 7859.881165781569,
+          "avg_ev_charging_delay_min": 5.978422393765542,
+          "mcs_success_events": 138.8125,
+          "fcs_success_events": 97.875,
+          "indirect_fcs_credit_events": 0.3125,
+          "episode": 1040.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.647386564757076,
+          "charge_success_rate": 0.8557936512756422,
+          "total_ev_charging_net_profit": 7851.960230397802,
+          "avg_ev_charging_delay_min": 6.006963317827087,
+          "mcs_success_events": 144.0,
+          "fcs_success_events": 93.0625,
+          "indirect_fcs_credit_events": 0.1875,
+          "episode": 1120.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.3233564121174695,
+          "charge_success_rate": 0.8514135816774497,
+          "total_ev_charging_net_profit": 7818.7240002593535,
+          "avg_ev_charging_delay_min": 5.8767819141952735,
+          "mcs_success_events": 140.6875,
+          "fcs_success_events": 95.125,
+          "indirect_fcs_credit_events": 0.25,
+          "episode": 1200.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.655248357630976,
+          "charge_success_rate": 0.8556549820486555,
+          "total_ev_charging_net_profit": 7895.583923727705,
+          "avg_ev_charging_delay_min": 5.93607899949678,
+          "mcs_success_events": 141.625,
+          "fcs_success_events": 95.375,
+          "indirect_fcs_credit_events": 0.5,
+          "episode": 1280.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.735523623478667,
+          "charge_success_rate": 0.8571875291477415,
+          "total_ev_charging_net_profit": 7900.649217244605,
+          "avg_ev_charging_delay_min": 5.853940803812419,
+          "mcs_success_events": 143.0,
+          "fcs_success_events": 94.4375,
+          "indirect_fcs_credit_events": 0.0625,
+          "episode": 1360.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.533329822328543,
+          "charge_success_rate": 0.8556266363094986,
+          "total_ev_charging_net_profit": 7847.473795903802,
+          "avg_ev_charging_delay_min": 5.935791458687909,
+          "mcs_success_events": 141.125,
+          "fcs_success_events": 95.875,
+          "indirect_fcs_credit_events": 0.125,
+          "episode": 1440.0,
+          "scenario_count": 16.0
+        },
+        {
+          "local_return_per_mcs": 5.955915883072728,
+          "charge_success_rate": 0.86242064099055,
+          "total_ev_charging_net_profit": 7911.441294688918,
+          "avg_ev_charging_delay_min": 5.778589668460979,
+          "mcs_success_events": 144.875,
+          "fcs_success_events": 94.0625,
+          "indirect_fcs_credit_events": 0.4375,
+          "episode": 1500.0,
+          "scenario_count": 16.0
+        }
+      ]
+    }
+  },
+  "checkpoints": {
+    "/srv/AI_projects/zyongjay/PPO_v10/training_results_v15_nodeonly/model_episode_1000.pt": "c4d38cfd2e4407ead67cde2ef7982df86446a0008f658987a03941e30dbec198",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal/checkpoints/latest_model.pt": "06fc6753822894a8fe68849d17d2c1f4aed38d756b65da28e667d7d11c8eb019"
+  },
+  "latest_saved_episode": 1112,
+  "input_probe": {
+    "seed": 4100,
+    "steps": 200,
+    "low_decisions": 1124,
+    "decisions_with_choice": 684,
+    "mean_valid_action_count": 4.869217081850533,
+    "max_valid_action_count": 10,
+    "legal_quasi_samples": 4349,
+    "old_candidate_next_displacement_nonzero_fraction": 0.01448608875603587,
+    "new_candidate_next_displacement_nonzero_fraction": 0.9475741549781559,
+    "candidate_outside_configured_bounds_fraction": 0.1014026212922511,
+    "old_candidate_need_clipped_fraction": 0.005518510002299379,
+    "candidate_count_feature_std": [
+      0.1547718346118927,
+      0.047419484704732895,
+      0.1167081743478775,
+      0.19190649688243866
+    ],
+    "mcs_count_feature_std": [
+      0.2386842519044876,
+      0.029440291225910187,
+      0.21152575314044952,
+      0.19041426479816437
+    ],
+    "count_zeroing_argmax_flips": 318,
+    "count_zeroing_argmax_flip_fraction": 0.28291814946619215,
+    "count_zeroing_mean_KL": 0.3745263200205698,
+    "count_zeroing_caveat": "Out-of-distribution inference intervention, evidence of dependence only; not a retrained feature ablation or measured success-rate contribution."
+  },
+  "dropout_probe": {
+    "samples": 128,
+    "dropout_modules": 8,
+    "all_eval_replay_max_abs_error": 0.0,
+    "train_mode_replay_max_abs_error": 0.12821197509765625,
+    "only_dropout_disabled_replay_max_abs_error": 0.0
+  },
+  "source_guard": {
+    "remade": {
+      "count": 182,
+      "mismatches": []
+    },
+    "xor_reference": {
+      "count": 183,
+      "mismatches": []
+    }
+  }
+}

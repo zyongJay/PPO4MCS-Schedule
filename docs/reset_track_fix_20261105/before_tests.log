@@ -1,0 +1,289 @@
+test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) ... 
+  test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V11MultiAgentEnv') ... FAIL
+  test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V12MultiAgentEnv') ... FAIL
+  test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V13MultiAgentEnv') ... FAIL
+  test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V14MultiAgentEnv') ... FAIL
+  test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V15MultiAgentEnv') ... FAIL
+test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) ... 
+  test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) (seed=42) ... FAIL
+  test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) (seed=4100) ... FAIL
+  test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) (seed=4199) ... FAIL
+test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) ... 
+  test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) (seed=42) ... FAIL
+  test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) (seed=4100) ... FAIL
+  test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) (seed=4199) ... FAIL
+test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) ... 
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (seed=42) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (seed=4100) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (seed=4199) ... FAIL
+
+======================================================================
+FAIL: test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V11MultiAgentEnv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 65, in test_demo_adapters_keep_the_fresh_scene
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/train_v12.py", line 118, in reset
+    return self._augment(super().reset())
+                         ^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V12MultiAgentEnv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 65, in test_demo_adapters_keep_the_fresh_scene
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/train_v12.py", line 118, in reset
+    return self._augment(super().reset())
+                         ^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V13MultiAgentEnv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 65, in test_demo_adapters_keep_the_fresh_scene
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V14MultiAgentEnv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 65, in test_demo_adapters_keep_the_fresh_scene
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) (adapter='V15MultiAgentEnv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 65, in test_demo_adapters_keep_the_fresh_scene
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) (seed=42)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 78, in test_demo_flow_keeps_constructor_positions_and_energy
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) (seed=4100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 78, in test_demo_flow_keeps_constructor_positions_and_energy
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) (seed=4199)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 78, in test_demo_flow_keeps_constructor_positions_and_energy
+    observations = env.reset()
+                   ^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/environment.py", line 27, in reset
+    self.world.reset_world()
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) (seed=42)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 100, in test_ours_flow_keeps_constructor_positions_and_energy
+    engine = Engine(seed, 200, train.Config().reward)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/local_outcome_v1/lo_env.py", line 71, in __init__
+    self.world.reset_world(); self.world.obs_builder.invalidate()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) (seed=4100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 100, in test_ours_flow_keeps_constructor_positions_and_energy
+    engine = Engine(seed, 200, train.Config().reward)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/local_outcome_v1/lo_env.py", line 71, in __init__
+    self.world.reset_world(); self.world.obs_builder.invalidate()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) (seed=4199)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 100, in test_ours_flow_keeps_constructor_positions_and_energy
+    engine = Engine(seed, 200, train.Config().reward)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/local_outcome_v1/lo_env.py", line 71, in __init__
+    self.world.reset_world(); self.world.obs_builder.invalidate()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Unexpected second scene reset
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (seed=42)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 119, in test_reset_restores_each_ev_own_route_after_motion
+    self.assert_aligned(world, 'direct_reset_after_motion', seed)
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 50, in assert_aligned
+    self.assertEqual(mismatched, [], f'{flow}, seed={seed}: {mismatched[:10]}')
+AssertionError: Lists differ: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 1[1330 chars] 300] != []
+
+First list contains 295 additional elements.
+First extra element 0:
+6
+
+Diff is 2267 characters long. Set self.maxDiff to None to see it. : direct_reset_after_motion, seed=42: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (seed=4100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 119, in test_reset_restores_each_ev_own_route_after_motion
+    self.assert_aligned(world, 'direct_reset_after_motion', seed)
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 50, in assert_aligned
+    self.assertEqual(mismatched, [], f'{flow}, seed={seed}: {mismatched[:10]}')
+AssertionError: Lists differ: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 1[1342 chars] 300] != []
+
+First list contains 299 additional elements.
+First extra element 0:
+2
+
+Diff is 2291 characters long. Set self.maxDiff to None to see it. : direct_reset_after_motion, seed=4100: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (seed=4199)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 119, in test_reset_restores_each_ev_own_route_after_motion
+    self.assert_aligned(world, 'direct_reset_after_motion', seed)
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 50, in assert_aligned
+    self.assertEqual(mismatched, [], f'{flow}, seed={seed}: {mismatched[:10]}')
+AssertionError: Lists differ: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16[1333 chars] 300] != []
+
+First list contains 296 additional elements.
+First extra element 0:
+5
+
+Diff is 2273 characters long. Set self.maxDiff to None to see it. : direct_reset_after_motion, seed=4199: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.893s
+
+FAILED (failures=14)

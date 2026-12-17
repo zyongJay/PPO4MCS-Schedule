@@ -1,0 +1,42 @@
+DEPTH_TRAINING {"num_aggre": 4, "device": "cuda", "smoke": false, "resume": true, "episodes": 1500, "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_4"}
+START {"first_episode": 1361, "target": 1500, "device": "cuda", "model": "xor_attention_candidate_cross_channel", "auxiliary": "none"}
+NUMERIC_REPLAY_VERIFIED {"update_index": 171, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 1, "checked_rollout_groups": 1, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 2.355774740281369e-06, "max_kl": 1.7832747982495916e-11, "first_episode": 1361, "last_episode": 1368, "accepted": true}
+UPDATE {"episode": 1368, "reward": 6.810432159868701, "success": 0.8682566889632106, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1812.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 172, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 2, "checked_rollout_groups": 2, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 3.864078139459437e-06, "max_kl": 4.177503414350012e-11, "first_episode": 1369, "last_episode": 1376, "accepted": true}
+UPDATE {"episode": 1376, "reward": 6.431667639774075, "success": 0.8420248049052397, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1812.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 173, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 2, "checked_rollout_groups": 2, "original_group_replay_error": 7.62939453125e-06, "max_probability_difference": 1.9449482604738666e-06, "max_kl": 1.483900517467194e-11, "first_episode": 1377, "last_episode": 1384, "accepted": true}
+UPDATE {"episode": 1384, "reward": 6.62506042546542, "success": 0.8299260398195326, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1812.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 174, "raw_replay_error": 2.002716064453125e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 5, "checked_rollout_groups": 5, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 3.9101575061151195e-06, "max_kl": 4.308867766772747e-11, "first_episode": 1385, "last_episode": 1392, "accepted": true}
+UPDATE {"episode": 1392, "reward": 7.0423004403332055, "success": 0.8489896878483835, "replay_error": 2.002716064453125e-05, "gpu_reserved_mib": 1832.0}
+UPDATE {"episode": 1400, "reward": 6.300870867414622, "success": 0.8435616671530007, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 1832.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 176, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 1, "checked_rollout_groups": 1, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 2.0417925939431036e-06, "max_kl": 1.7845242108738347e-11, "first_episode": 1401, "last_episode": 1408, "accepted": true}
+UPDATE {"episode": 1408, "reward": 6.877307224194352, "success": 0.8525771307041369, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1832.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 177, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 2, "checked_rollout_groups": 2, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 3.8936355695184943e-07, "max_kl": 3.188777706526991e-12, "first_episode": 1409, "last_episode": 1416, "accepted": true}
+UPDATE {"episode": 1416, "reward": 6.3378226836255545, "success": 0.8601560758082497, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1832.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 178, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 3, "checked_rollout_groups": 3, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 2.676155503283928e-06, "max_kl": 2.0417556998331238e-11, "first_episode": 1417, "last_episode": 1424, "accepted": true}
+UPDATE {"episode": 1424, "reward": 6.843665779747136, "success": 0.8405765676789896, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1832.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 179, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 3, "checked_rollout_groups": 3, "original_group_replay_error": 7.62939453125e-06, "max_probability_difference": 5.502401402512902e-06, "max_kl": 8.389879381796159e-11, "first_episode": 1425, "last_episode": 1432, "accepted": true}
+UPDATE {"episode": 1432, "reward": 6.369472672878871, "success": 0.8747327089174916, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1912.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 180, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 3.361701965332031e-05, "affected_samples": 4, "checked_rollout_groups": 4, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 6.0221249321701364e-06, "max_kl": 1.1637942414355352e-10, "first_episode": 1433, "last_episode": 1440, "accepted": true}
+VALIDATION {"local_return_per_mcs": 6.554763588834364, "charge_success_rate": 0.8680893058891308, "total_ev_charging_net_profit": 8170.98273467121, "avg_ev_charging_delay_min": 5.880462372711424, "mcs_success_events": 155.875, "fcs_success_events": 100.125, "indirect_fcs_credit_events": 0.1875, "episode": 1440, "scenario_count": 16}
+UPDATE {"episode": 1440, "reward": 6.89170628700483, "success": 0.862502338144299, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1912.0}
+UPDATE {"episode": 1448, "reward": 7.16440152797246, "success": 0.8451234727241439, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 1814.0}
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/run_training.py", line 153, in <module>
+    main()
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/run_training.py", line 107, in main
+    train.main(native_args)
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/num_aggre/train.py", line 67, in main
+    return base.main(argv)
+           ^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/train.py", line 175, in main
+    metrics = update(agent, buffer, cfg, index); metrics.update(update_index=index)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/ppo.py", line 99, in update
+    verify_numeric_replay(agent, buffer, cfg.microbatch, before['replay_error'], update_index)
+  File "/srv/AI_projects/zyongjay/PPO_v10/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/ppo.py", line 75, in verify_numeric_replay
+    raise RuntimeError('Batched policy differs materially from rollout grouping: ' +
+RuntimeError: Batched policy differs materially from rollout grouping: {'probability': 1.0849361644194033e-05, 'kl': 2.4441822678586487e-10}

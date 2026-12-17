@@ -1,0 +1,14 @@
+{
+  "model": "Static",
+  "checkpoint_episode": null,
+  "scenarios": 1,
+  "charge_success_rate": 0.6934306569343066,
+  "total_ev_charging_net_profit": 6685.350739468018,
+  "avg_fcs_idle_time_min": 645.0,
+  "avg_mcs_idle_time_min": 656.0,
+  "avg_mcs_movement_cost": 4.413664023326842,
+  "avg_mcs_ev_charging_revenue": 715.4047179858452,
+  "avg_ev_detour_distance_km": 1.7812348656171497,
+  "avg_ev_charging_delay_min": 9.817518248175183,
+  "legacy_avg_ev_detour_distance_km": 1.877201345447135
+}

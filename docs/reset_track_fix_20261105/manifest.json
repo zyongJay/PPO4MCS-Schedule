@@ -1,0 +1,31 @@
+{
+  "completed_at": "2026-11-05T14:08:49+08:00",
+  "changed_files": {
+    "demo/world.py": {
+      "before_sha256": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+      "after_sha256": "46516223e6b6f7064a6decba31989a44b864bb307030c4234372693f8f06e1b4"
+    },
+    "demo/environment.py": {
+      "before_sha256": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+      "after_sha256": "db2816cb77aaeca56478c45af164ca839dc30b2e73ff901dcd515697b5a1b248"
+    },
+    "experiments/local_outcome_v1/lo_env.py": {
+      "before_sha256": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506",
+      "after_sha256": "c18806af7bb8126de4582107707857d393e7c48a82e4c9aa9535ff7c0d41c8ef"
+    },
+    "experiments/local_outcome_v1/test_local.py": {
+      "before_sha256": "48b558626c28cd5011c6a655e9eda31dff6c322bf486b1dcf1e11ed4e4a83e56",
+      "after_sha256": "22c29a76491738b308dbc0e785bf752391ff042b47dcef8b4e09a3e945ddbedf"
+    }
+  },
+  "new_regression_test": "demo/test_verify_world_reset.py",
+  "regression_tests_passed": true,
+  "regression_test_methods": 4,
+  "route_identity_checks": 14,
+  "demo_and_OURS_200_step_smoke_passed": true,
+  "physical_parity_test_passed": true,
+  "historical_data_and_weights_not_modified": true,
+  "matching_formula_not_modified": true,
+  "no_training_updates": true,
+  "note": "Training entry points now retain constructor-sampled energy; old frozen source fingerprints are preserved."
+}

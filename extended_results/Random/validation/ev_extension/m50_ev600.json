@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-02T13:22:48+08:00",
+  "full_initial_state_equal_to_RL": true,
+  "metrics": {
+    "policy": "Random",
+    "num_fcs": 5,
+    "num_mcs": 50,
+    "num_ev": 600,
+    "scenario_seed": 4100,
+    "steps": 8,
+    "initial_world_sha256": "0096e4a9b815e46b5e963d801c7d497626a36dee90b697bd8c7d196dbbb68741",
+    "charge_success_rate": 0.84,
+    "total_ev_charging_net_profit": 1095.997963068769,
+    "avg_ev_charging_delay_min": 1.0,
+    "avg_mcs_idle_time_min": 27.6,
+    "avg_fcs_idle_time_min": 32.0,
+    "mcs_cost": 110.0844393739875,
+    "mcs_ev_charging_profit": 1093.7274446479546,
+    "fcs_ev_charging_profit": 108.97109990327795,
+    "mcs_nonservice_movement_cost": 106.70058148246352,
+    "success_count": 21,
+    "failure_count": 4,
+    "no_outcome_count": 575,
+    "mcs_success_count": 20,
+    "fcs_success_count": 1,
+    "active_unresolved_count": 535,
+    "normal_ev_count": 40,
+    "rollout_seconds": 0.6556787409354001
+  },
+  "generation": {
+    "version": "reference10_plus_nested_extra_mcs_v1",
+    "reference_mcs": 10,
+    "extra_seed_salt": 20261101,
+    "independent_axis_rng": true,
+    "exogenous_EV_FCS_preserved": true,
+    "physical_rules_unchanged": true
+  }
+}

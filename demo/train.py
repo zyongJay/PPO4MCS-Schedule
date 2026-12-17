@@ -12,6 +12,7 @@ import argparse
 import csv
 import json
 import random
+from collections import deque
 from pathlib import Path
 from typing import Dict, List
 
@@ -33,6 +34,7 @@ from config import (
     MCS_FEAT_DIM_tgt,
     MCS_HIGH_FEAT_DIM,
     MCS_RECHARGE_THRESHOLD,
+    POWER_UNIT,
     TOP_K_MCS_CANDIDATES,
     TRACK_DATA_PATH,
 )
@@ -85,6 +87,39 @@ DEFAULT_OUTPUT_DIR = SCRIPT_DIR.parent / 'training_results'
 world_module.TRACK_DATA_PATH = str((SCRIPT_DIR / TRACK_DATA_PATH).resolve())
 CHECKPOINT_SELECTION_WINDOW = 40
 CHECKPOINT_SUCCESS_TOLERANCE = 0.002
+PPO_DROPOUT_POLICY = 'disabled_during_rollout_and_ppo_update'
+
+
+def disable_ppo_dropout(agent) -> int:
+    """Use the same dropout-free network during sampling and PPO replay.
+
+    A fresh dropout mask changes action log probabilities even before an
+    optimizer step.  Disable only dropout, preserving other module modes,
+    autograd and stochastic categorical action sampling.  Reapply at both
+    boundaries because checkpoint/pretraining code may call ``train()``.
+    """
+    dropout_types = (
+        torch.nn.Dropout, torch.nn.Dropout1d, torch.nn.Dropout2d,
+        torch.nn.Dropout3d, torch.nn.AlphaDropout, torch.nn.FeatureAlphaDropout,
+    )
+    modules = set()
+    for name in ('high_actor', 'high_critic', 'low_actor', 'low_critic'):
+        network = getattr(agent, name, None)
+        if network is None:
+            continue
+        for module in network.modules():
+            if isinstance(module, dropout_types):
+                module.eval()
+                modules.add(module)
+    return len(modules)
+
+
+def load_recent_csv_rows(path: Path, limit: int) -> List[Dict]:
+    """Read only the trailing rows needed for rolling checkpoint selection."""
+    if not path.exists():
+        return []
+    with path.open(newline='', encoding='utf-8') as handle:
+        return list(deque(csv.DictReader(handle), maxlen=int(limit)))
 
 
 def critic_input(global_state: np.ndarray, high_state: np.ndarray) -> np.ndarray:
@@ -181,6 +216,7 @@ def ppo_update(
     max_grad_norm: float,
     train_high: bool = True,
 ) -> Dict[str, float]:
+    disable_ppo_dropout(agent)
     high_data = None
     high_advantages = None
     high_sample_count = len(high_buffer)
@@ -801,6 +837,7 @@ def collect_episode(
     episode: int,
 ) -> tuple[Dict, HighOptionRolloutBuffer, LowServeRolloutBuffer]:
     """Collect one complete scenario using batched MCS policy inference."""
+    disable_ppo_dropout(agent)
     scenario_seed = args.seed + episode - 1
     env = MultiAgentEnv(scenario_seed)
     env.world.verbose = False
@@ -808,13 +845,24 @@ def collect_episode(
     observations = env.reset()
     high_buffer = HighOptionRolloutBuffer(args.gamma, args.gae_lambda)
     low_buffer = LowServeRolloutBuffer(
-        args.low_gamma, args.low_gae_lambda
+        args.low_gamma,
+        args.low_gae_lambda,
+        share_low_graph_snapshots=bool(
+            getattr(args, 'share_low_graph_snapshots', False)
+        ),
+        low_self_state_shared_prefix_dim=int(
+            getattr(args, 'low_self_state_shared_prefix_dim', 0)
+        ),
     )
     episode_high_reward = 0.0
     episode_low_reward = 0.0
     next_high_option_serial = 1
     next_low_decision_serial = 1
     reward_component_names = (
+        'global_success_reward',
+        'global_failure_penalty',
+        'global_outcome_reward',
+        'movement_energy_kwh',
         'system_success',
         'system_failure',
         'attributed_mcs_success',
@@ -1614,6 +1662,12 @@ def collect_episode(
     total_mcs_energy_consumed = float(sum(
         mcs.total_energy_consumed for mcs in env.world.MCSs
     ))
+    total_ev_extra_distance_km = float(sum(
+        ev.total_extra_dist_km for ev in env.world.EVs
+    ))
+    total_ev_extra_energy_equivalent_kwh = float(
+        total_ev_extra_distance_km * float(POWER_UNIT)
+    )
     total_mcs_charged_kwh = float(sum(
         mcs.total_charged_kwh for mcs in env.world.MCSs
     ))
@@ -2056,6 +2110,13 @@ def collect_episode(
         'avg_mcs_cost': total_mcs_cost / mcs_count,
         'total_mcs_energy_consumed_kwh': total_mcs_energy_consumed,
         'avg_mcs_energy_consumed_kwh': total_mcs_energy_consumed / mcs_count,
+        'total_ev_extra_distance_km': total_ev_extra_distance_km,
+        'avg_ev_extra_distance_km': (
+            total_ev_extra_distance_km / max(len(env.world.EVs), 1)
+        ),
+        'total_ev_extra_energy_equivalent_kwh': (
+            total_ev_extra_energy_equivalent_kwh
+        ),
         'total_mcs_charged_kwh': total_mcs_charged_kwh,
         'avg_mcs_charged_kwh': total_mcs_charged_kwh / mcs_count,
         'total_mcs_idle_time_min': total_mcs_idle_time_min,
@@ -2074,6 +2135,13 @@ def collect_episode(
 
 def main() -> None:
     args = parse_args()
+    checkpoint_metric_name = str(getattr(
+        args, 'checkpoint_selection_metric_name',
+        'rolling40_success_then_profit',
+    ))
+    checkpoint_secondary_label = str(getattr(
+        args, 'checkpoint_selection_secondary_label', 'mcs_profit'
+    ))
     if args.resume is not None and args.high_checkpoint is not None:
         raise ValueError('--resume 与 --high-checkpoint 不能同时使用')
     if args.fixed_high_threshold:
@@ -2140,6 +2208,7 @@ def main() -> None:
         device=device,
     )
     start_episode = 1
+    start_update_index = 0
     log_rows: List[Dict] = []
     best_charge_success_rate = -float('inf')
     best_mcs_profit_within_success_tolerance = -float('inf')
@@ -2148,8 +2217,11 @@ def main() -> None:
     if args.resume is not None:
         metadata = agent.load(args.resume, load_optimizers=True)
         start_episode = int(metadata.get('episode', 0)) + 1
+        start_update_index = int(metadata.get('update_index', 0))
         if training_log_path.exists():
-            log_rows = pd.read_csv(training_log_path).to_dict('records')
+            log_rows = load_recent_csv_rows(
+                training_log_path, CHECKPOINT_SELECTION_WINDOW
+            )
         if 'best_charge_success_rate' in metadata:
             best_charge_success_rate = float(
                 metadata['best_charge_success_rate']
@@ -2191,6 +2263,7 @@ def main() -> None:
             'low_initialized_from_scratch=True'
         )
 
+    dropout_module_count = disable_ppo_dropout(agent)
     run_config = {
         key: str(value) if isinstance(value, Path) else value
         for key, value in vars(args).items()
@@ -2201,6 +2274,8 @@ def main() -> None:
         'cuda_device_name': cuda_name,
         'torch_version': torch.__version__,
         'torch_cuda_version': torch.version.cuda,
+        'ppo_dropout_policy': PPO_DROPOUT_POLICY,
+        'ppo_dropout_disabled_module_count': dropout_module_count,
         'low_reward_design_version': (
             'v10_compacted_explicit_immediate_iev_coverage_priority'
         ),
@@ -2300,12 +2375,19 @@ def main() -> None:
         args.gamma, args.gae_lambda
     )
     update_low_buffer = LowServeRolloutBuffer(
-        args.low_gamma, args.low_gae_lambda
+        args.low_gamma,
+        args.low_gae_lambda,
+        share_low_graph_snapshots=bool(
+            getattr(args, 'share_low_graph_snapshots', False)
+        ),
+        low_self_state_shared_prefix_dim=int(
+            getattr(args, 'low_self_state_shared_prefix_dim', 0)
+        ),
     )
     pending_episodes: List[tuple[
         int, Dict, HighOptionRolloutBuffer, LowServeRolloutBuffer
     ]] = []
-    update_index = 0
+    update_index = start_update_index
     final_episode = start_episode + args.episodes - 1
     last_checkpoint_episode = start_episode - 1
 
@@ -2329,6 +2411,9 @@ def main() -> None:
             continue
 
         update_index += 1
+        # Extension-specific maintenance (e.g. v15 CUDA cache throttling)
+        # needs the persisted, resume-stable update number.
+        agent._training_update_index = update_index
         if device == 'cuda':
             torch.cuda.reset_peak_memory_stats()
         loss_metrics = ppo_update(
@@ -2406,6 +2491,7 @@ def main() -> None:
             update_high_sample_count + update_low_sample_count
         )
 
+        completed_rows: List[Dict] = []
         for (
             completed_episode,
             row,
@@ -2423,12 +2509,15 @@ def main() -> None:
                 'update_charge_success_rate': update_charge_success_rate,
                 'update_mcs_profit': update_mcs_profit,
                 'checkpoint_selection_metric': (
-                    'rolling40_success_then_profit'
+                    checkpoint_metric_name
                 ),
                 'checkpoint_selection_score': (
                     checkpoint_charge_success_rate
                 ),
                 'checkpoint_selection_profit': checkpoint_mcs_profit,
+                'checkpoint_selection_secondary_label': (
+                    checkpoint_secondary_label
+                ),
                 'checkpoint_selection_window_size': len(checkpoint_rows),
                 'checkpoint_selection_window_ready': bool(
                     checkpoint_window_ready
@@ -2441,7 +2530,7 @@ def main() -> None:
                 'training_device': device,
                 'peak_cuda_memory_mb': peak_cuda_memory_mb,
             })
-            log_rows.append(row)
+            completed_rows.append(row)
             append_high_option_log(
                 high_option_log_path,
                 completed_episode,
@@ -2453,8 +2542,17 @@ def main() -> None:
                 completed_low_buffer,
             )
 
-        log_table = pd.DataFrame(log_rows)
-        log_table.to_csv(training_log_path, index=False)
+        # Episode rows are immutable after their PPO update.  Appending only
+        # the new group avoids repeatedly rewriting the growing training log.
+        pd.DataFrame(completed_rows).to_csv(
+            training_log_path,
+            mode='a',
+            header=not training_log_path.exists(),
+            index=False,
+        )
+        log_rows = (
+            log_rows + completed_rows
+        )[-CHECKPOINT_SELECTION_WINDOW:]
         persisted_log = pd.read_csv(training_log_path)
         plot_convergence(persisted_log, curve_path, args.plot_window)
 
@@ -2469,7 +2567,7 @@ def main() -> None:
                 selected_checkpoint_success_rate
             ),
             'selected_checkpoint_mcs_profit': selected_checkpoint_mcs_profit,
-            'checkpoint_selection_metric': 'rolling40_success_then_profit',
+            'checkpoint_selection_metric': checkpoint_metric_name,
             'checkpoint_selection_score': checkpoint_charge_success_rate,
             'checkpoint_selection_profit': checkpoint_mcs_profit,
             'config': run_config,
@@ -2492,7 +2590,7 @@ def main() -> None:
             f'samples={update_sample_count} '
             f'avg_reward={update_avg_reward:.4f} '
             f'charge_success={update_charge_success_rate:.4f} '
-            f'mcs_profit={update_mcs_profit:.2f} '
+            f'{checkpoint_secondary_label}={update_mcs_profit:.2f} '
             f'checkpoint40_success={checkpoint_charge_success_rate:.4f} '
             f'best={is_best} '
             f'actor_loss={loss_metrics["actor_loss"]:.4f} '
@@ -2503,7 +2601,14 @@ def main() -> None:
             args.gamma, args.gae_lambda
         )
         update_low_buffer = LowServeRolloutBuffer(
-            args.low_gamma, args.low_gae_lambda
+            args.low_gamma,
+            args.low_gae_lambda,
+            share_low_graph_snapshots=bool(
+                getattr(args, 'share_low_graph_snapshots', False)
+            ),
+            low_self_state_shared_prefix_dim=int(
+                getattr(args, 'low_self_state_shared_prefix_dim', 0)
+            ),
         )
         pending_episodes.clear()
 
@@ -2517,7 +2622,7 @@ def main() -> None:
         ),
         'selected_checkpoint_success_rate': selected_checkpoint_success_rate,
         'selected_checkpoint_mcs_profit': selected_checkpoint_mcs_profit,
-        'checkpoint_selection_metric': 'rolling40_success_then_profit',
+        'checkpoint_selection_metric': checkpoint_metric_name,
         'config': run_config,
     }
     agent.save(

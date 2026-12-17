@@ -1,0 +1,18 @@
+{
+  "source_sha256": {
+    "demo/config.py": "46d8434201d4e990367ab84229b5a57f2e1fb3b4c816f1bc3958025a30438915",
+    "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+    "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+    "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+    "experiments/baselines/common/environment.py": "67e08ff14c7a1b73cf14c286596537158406e7e2e8e8d31f85700e90a875557f",
+    "demo/metrics_v15_xorsgcn.py": "c6d8a4258d1330f740376c55f10ba8d5303f287f8355cf3bf9f72284b26ec2d6",
+    "experiments/baselines/nodeonly/self_feature/evaluation/metrics.py": "25897a074749776a2236abd4b3926ab9d37e7945138d8176b3e0ad94f9d53019"
+  },
+  "adaptations": [
+    "package relative imports",
+    "absolute trajectory path",
+    "World physical lifecycle retained; unused legacy observation/reward methods omitted",
+    "zero-valued compatibility hooks; no legacy reward computed",
+    "local copy of PhysicalMatcher and business KPI formulas"
+  ]
+}

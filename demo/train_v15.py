@@ -6,8 +6,11 @@ only graph construction and the Low Actor/Critic graph encoder.
 """
 from __future__ import annotations
 
+import gc
 import sys
 from pathlib import Path
+
+import torch
 
 import train as base_train
 import train_v14 as v14_train
@@ -29,6 +32,7 @@ from v15_signed_graph import V15SignedGraphMAPPOAgent
 GRAPH_HIDDEN_DIM = 10
 GRAPH_LAYERS = 2
 ATTENTION_HEADS = 2
+CUDA_CACHE_RELEASE_INTERVAL_UPDATES = 10
 
 
 class TrainV15Agent(V15SignedGraphMAPPOAgent):
@@ -60,6 +64,9 @@ class TrainV15Agent(V15SignedGraphMAPPOAgent):
             battery_capacity_kwh=float(MCS_BATTERY_CAPACITY),
             device=device,
         )
+        # The ablation evidence is collected already; do not retain or compute
+        # per-forward graph instrumentation during normal training.
+        self.set_graph_diagnostics_enabled(False)
 
 
 class V15MultiAgentEnv(v14_train.V14MultiAgentEnv):
@@ -112,21 +119,62 @@ def collect_episode_with_v15_metrics(agent, args, episode):
 _ppo_update = base_train.ppo_update
 
 
+def release_unused_cuda_cache(agent):
+    """Release inactive allocator blocks every fixed number of PPO updates."""
+    update_count = int(getattr(
+        agent,
+        '_training_update_index',
+        getattr(agent, '_v15_ppo_update_count', 0) + 1,
+    ))
+    agent._v15_ppo_update_count = update_count
+    device = getattr(agent, 'device', torch.device('cpu'))
+    if device.type != 'cuda':
+        return {
+            'cuda_cache_release_interval_updates': (
+                CUDA_CACHE_RELEASE_INTERVAL_UPDATES
+            ),
+            'cuda_cache_release_update_count': update_count,
+            'cuda_cache_release_triggered': 0,
+            'cuda_allocated_after_update_mb': 0.0,
+            'cuda_reserved_before_cache_release_mb': 0.0,
+            'cuda_reserved_after_cache_release_mb': 0.0,
+            'cuda_cache_released_mb': 0.0,
+        }
+
+    allocated = int(torch.cuda.memory_allocated(device))
+    reserved_before = int(torch.cuda.memory_reserved(device))
+    release = update_count % CUDA_CACHE_RELEASE_INTERVAL_UPDATES == 0
+    if release:
+        gc.collect()
+        torch.cuda.synchronize(device)
+        torch.cuda.empty_cache()
+        torch.cuda.synchronize(device)
+    reserved_after = int(torch.cuda.memory_reserved(device))
+    megabyte = 1024.0 ** 2
+    return {
+        'cuda_cache_release_interval_updates': (
+            CUDA_CACHE_RELEASE_INTERVAL_UPDATES
+        ),
+        'cuda_cache_release_update_count': update_count,
+        'cuda_cache_release_triggered': int(release),
+        'cuda_allocated_after_update_mb': float(allocated / megabyte),
+        'cuda_reserved_before_cache_release_mb': float(
+            reserved_before / megabyte
+        ),
+        'cuda_reserved_after_cache_release_mb': float(
+            reserved_after / megabyte
+        ),
+        'cuda_cache_released_mb': float(
+            max(reserved_before - reserved_after, 0) / megabyte
+        ),
+    }
+
+
 def ppo_update_with_v15_metrics(*args, **kwargs):
     agent = args[0]
-    low_buffer = args[2]
-    graph_parameters_before = agent.snapshot_graph_parameters()
     metrics = _ppo_update(*args, **kwargs)
-    clip_ratio = float(
-        kwargs.get('clip_ratio', args[6] if len(args) > 6 else 0.2)
-    )
-    metrics.update(agent.graph_parameter_update_diagnostics(
-        graph_parameters_before
-    ))
-    metrics.update(agent.graph_counterfactual_diagnostics(
-        low_buffer, clip_ratio
-    ))
-    metrics.update(agent.pop_training_diagnostics())
+    metrics['graph_training_diagnostics_enabled'] = 0
+    metrics.update(release_unused_cuda_cache(agent))
     return metrics
 
 
@@ -186,14 +234,9 @@ def main(argv=None):
         args.critic_global_state = 'unchanged_v10_20_dimensional_state'
         args.graph_actor_critic_share_encoder = False
         args.graph_auxiliary_loss = False
-        args.graph_training_diagnostics = [
-            'signed_edge_counts_density_degrees_components_isolates',
-            'positive_negative_attention_entropy_and_max_weight',
-            'positive_negative_message_norm_and_gate_mean',
-            'gradient_norm_and_parameter_updates',
-            'same_type_embedding_dispersion',
-            'all_edge_ablation_actor_and_critic_counterfactuals',
-        ]
+        args.graph_training_diagnostics = 'disabled_after_ablation_validation'
+        args.share_low_graph_snapshots = True
+        args.low_self_state_shared_prefix_dim = 1
         args.graph_counterfactual_ablation = (
             'zero_all_bit_packed_signed_edges_keep_nodes_and_candidates'
         )

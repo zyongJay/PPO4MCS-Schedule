@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-04T16:38:28+08:00",
+  "case": {
+    "model": "handcrafted(4prior)",
+    "ev": 500,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_episode": 1500,
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "historical_metrics_equal": false
+}

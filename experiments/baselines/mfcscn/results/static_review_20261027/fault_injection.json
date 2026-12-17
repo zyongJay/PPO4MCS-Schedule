@@ -1,0 +1,10 @@
+{
+  "checkpoint_episode": 2,
+  "pending_transitions": 16,
+  "faults": [
+    "uncommitted complete and partial training rows",
+    "uncommitted update rows",
+    "two uncommitted validation scene rows",
+    "zero-byte validation CSV before header"
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "generated_at": "2026-11-04T04:45:07+08:00",
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "group": "scale",
+  "inputs_sha256": {
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "cbca9109800f8e91d86a4eb5e241a7b045ca289913e8455c565fd38c940909f2",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "43e1c98acaa6d4f37bd55119dc52d12f447bbe3ca387ab702f598bab075731de",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "7fb28d78adda4355a6dfed3238d4c5f2c17a0900f87ac16a85201c0b136b3dfb",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs20_mean40_std16_wait20_low10/scenarios.csv": "f3fc73209d954c0564d22d6ff21ae37752e897f50f07efa08564e302a2fa629b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs20_mean40_std16_wait20_low10/summary.json": "302c088fda5e086c604b19cdb4cc61666dbaf63625909581c0e8ae73d2dd70b7",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs20_mean40_std16_wait20_low10/manifest.json": "25a385d087f44e8d115159db38adb54854a96d1c5e2b53d14edff7edadf1f1bf",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs30_mean40_std16_wait20_low10/scenarios.csv": "1cde28a4fdc9e8ac2cbfe3e8fb4a440a5627e800eaf945c079dad7d7cebbc407",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs30_mean40_std16_wait20_low10/summary.json": "3c85bcbb1e438be566a96d413670042f19febfe73f6013a47f21967803fa6dbc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs30_mean40_std16_wait20_low10/manifest.json": "2c664468a1b06649d7333b179b499816cffc8d9c32396e91ee8dd573d4a9e3c6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs40_mean40_std16_wait20_low10/scenarios.csv": "5641ed1a99fbae9ec8347a83d8971c7529ebee2992a1f805dea05fcef2f1acfe",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs40_mean40_std16_wait20_low10/summary.json": "f60f9d049de04e7cf14c5ad6aba2644feb6704dd1d3544161fa2908143b89c08",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs40_mean40_std16_wait20_low10/manifest.json": "faee7f986d30df30e67684ca9c0043d881d3e4b5a159c2d3e534785559f8d14e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs50_mean40_std16_wait20_low10/scenarios.csv": "dc3988c3bffdb708656bad774270c5d81de926e2c5bcc6d276d4673c72b176c0",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs50_mean40_std16_wait20_low10/summary.json": "6542b04797660f7264c68cba1353f90e3fef769251d931b4f7d86fd3968ee860",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs50_mean40_std16_wait20_low10/manifest.json": "ce4834e9fd5c558cd15607a3a7c9b17f1a983c8d22703bed690ea9dcd6d3188f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "82f35b8ca7d2ec7821c83e398d46d87b7b6fe17719f7de982926f452924841a2",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "c1c95285add628dd2631830292505bb183be4f9f205744bbcd44ad6d328886ce",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "9d5b8f1b9a839bd0f720ab9335092f177d834889286594afe47632031d16d765",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs20_mean40_std16_wait20_low10/scenarios.csv": "607947d7bb6e9bcb12602f28b2b27d3e6c145bf818c40b358209dd88b89348ba",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs20_mean40_std16_wait20_low10/summary.json": "ee1a006e1ba58373299c1efbe0bb0c69d756e6e6c804a784f2eaa3c1f76bbfcc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs20_mean40_std16_wait20_low10/manifest.json": "91fbd1ea61a80a3c7f170fce067c35ea91ed282acc5b8c58ecfac719e362b2f5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs30_mean40_std16_wait20_low10/scenarios.csv": "a7f09ef82e8af58c3173349efc016bdc1423a5fcc93e868a14cfb74bd8bbb5b5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs30_mean40_std16_wait20_low10/summary.json": "4e5b48bbc5be5434f95510d50c55303107c793173dff09ff4abe09c5d0a009a5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs30_mean40_std16_wait20_low10/manifest.json": "125579e3597b67efdaa06198af51d8ab8be0963e8202713ceee86851dc25abf6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs40_mean40_std16_wait20_low10/scenarios.csv": "1e4ae30dd1a457c870adafb70b6c426dc87cc6175b527f05bdad4a9366f6c415",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs40_mean40_std16_wait20_low10/summary.json": "09c512e29b43dff349d37ff581dff24f07c86e4c82b22165bee649294681dc81",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs40_mean40_std16_wait20_low10/manifest.json": "24f8c8f79480d57031f5d44b18eaf18e40a68b52815b0d0c82b5517466831209",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs50_mean40_std16_wait20_low10/scenarios.csv": "db1088389e3b674feb49b43ca4991502ecc6a5307eb843514bf13564b4c34ca6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs50_mean40_std16_wait20_low10/summary.json": "868f3e8bd004ca6c9f8fb9dd9e5a47997315010c9e9e95c669312b384f442353",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs50_mean40_std16_wait20_low10/manifest.json": "b1d903e8778d8288ad854ccca59255f523869b4a6ad6bf259fca75554b6ae84e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c7940403ee6f11ff4e9c7e81aff3bee1cc3c004f87c245da8edf0eed6f07f717",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "fa8275e207aaf6c349ac4011cf4695c114753856fa4e7cf281f6dceb8543a805",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "024c4d3fb749095acab31e3c869cbe3c9f3a7a389ddb1af02a293478a40574e3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10/scenarios.csv": "b936fe4bb5d75819fdb22199c6ef52328c4c2b55cf772fcfa3fe0e52ce3a462b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10/summary.json": "32865438c25d155643253bfa58a100db2068c57285540589ffff973ef1727b56",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10/manifest.json": "e4a1bf5812611ff27d6508f33c61ade144a37ba387883a2341bc82d520069e1a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10/scenarios.csv": "a6aed025c8ba195dd6347b78ea8e1660b97b967eb834326058e60cde29b53e88",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10/summary.json": "5caad5cf4edde225b3939ea2414bd11db50722c794b6df939c8d9af563eb1b76",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10/manifest.json": "13b8e9d3150f74e69b94cd53878b1ec9c2b145a6feced69c71d0fc52943d2ccb",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10/scenarios.csv": "deafb29e696fc8b7c45392d70c641ea591fd998b5f16926eb3f6018bf38caf7a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10/summary.json": "732dbc863e3e92f1b5ee85db0771ece93fd56b544163d5ce8b57963f5d0f5003",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10/manifest.json": "b08835a350f58d4c9d7d64c2b2994d4197046e2744abd9cb7377663be80bd193",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10/scenarios.csv": "093976e475054a4ec3abe417d48068f1ef1b4885011cb7e7d22d1789af9ce3c3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10/summary.json": "2cd35ae1e69d15f84fe57dd75a0731802b794a04387df554043b72ca09c68978",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10/manifest.json": "051c90bebce97162bae483715cee00f4704708150cccf87f4e6bce1b8632fd3b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "3b90253b660c665693739b991f72f4f8cd15bfd67384ee3d1137d3743a26f9ea",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "2668c428a3b0a062f27f6160a814ab6552667af491353bf529ee07da26e4d15b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "9d94d5a7adb87dd910640983df8f8aefb46aca34d2af9fba7e2edbdd725fb057",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs20_mean40_std16_wait20_low10/scenarios.csv": "e11ae86985dab1a2c876840525cbf2cf2909d38ccd5cd2b9065a74f623eaf719",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs20_mean40_std16_wait20_low10/summary.json": "766001d671ef06d910d68165188614982285ad30ed0c1f6e5e36254856b17f7d",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs20_mean40_std16_wait20_low10/manifest.json": "7e575c7c40acc5bb65820b530a5188f71e29fdc750b6d584a2aa2c08b40af2ef",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs30_mean40_std16_wait20_low10/scenarios.csv": "0c1b7e36737e2e236c8c4882b22eeafee9d869cbd368beaf15311a16f9474087",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs30_mean40_std16_wait20_low10/summary.json": "b91e6611e9ec13e722837f555d0578adf85fe44d04bb4845e42851487b7ed094",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs30_mean40_std16_wait20_low10/manifest.json": "5be3d5d2f51e07832398271b842f8c1fa58d808f2a66a2779b76e104214289ff",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs40_mean40_std16_wait20_low10/scenarios.csv": "71115c7e09bda90a3a22f0664dbdfb1a757f57d5fa19d99f613bed5cda76326f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs40_mean40_std16_wait20_low10/summary.json": "e1228306977132e68842f595747d42653bc2aeb1344308c425d573eaad4a9c0d",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs40_mean40_std16_wait20_low10/manifest.json": "30313c1dfe52d52af0a68de28558cd5af10836b9a2b9c8e0da5e502dcadfdca4",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs50_mean40_std16_wait20_low10/scenarios.csv": "75ce5cabd9d62f3002a71ccf91295314b02d86c1b36239b3e7211e3d58748e75",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs50_mean40_std16_wait20_low10/summary.json": "4deed33424208952b2a7f23395fb1d989768ad6738acb1e309a386af9ec78ee0",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs50_mean40_std16_wait20_low10/manifest.json": "9e4dddd4d1cbcece65cc3e4a47c62e4ff2b6c1cedc017483708ed82a1d94975e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c66b4ef618d1cbaf21a98d6f240816085044d0aa0038e166b650ecd87ff10901",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "fea95f2973fe62962e5433114258c76c972b146f53181398a1e7f63eb4a777d7",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "2f94163836de3e16cba5f069d0c6632db6300da387a561857417fa06d7ea9ef9",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs20_mean40_std16_wait20_low10/scenarios.csv": "c659e67c16710efd3a8c894a589644b361ee0dfe9687451566d33108f7f2058f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs20_mean40_std16_wait20_low10/summary.json": "8e15b670b751c36d6f22603fdf1ae8d1de335e3b713848158a7a66b070dd6d46",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs20_mean40_std16_wait20_low10/manifest.json": "b86c71303bac0d375ef70abd4f40e08c141410b9092682efe78a1360e8f014e6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs30_mean40_std16_wait20_low10/scenarios.csv": "a7ec965138d05a36a4b482e131679067b9bf6d48e9df581b9a91e1634988156f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs30_mean40_std16_wait20_low10/summary.json": "01e42441bbd8586dcc321d90766c36f376801906aed6602121d217a0bee6a715",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs30_mean40_std16_wait20_low10/manifest.json": "a866fc45f5b1c22a4ec17262c7a483a92a6105caed37531b7dd0e5501374ba71",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs40_mean40_std16_wait20_low10/scenarios.csv": "4c9fb0bf2ec58afdb77166ff33ba7f3b8ed208fb91a6030487e740b4791fd2f8",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs40_mean40_std16_wait20_low10/summary.json": "7443892dd3e2ca90dabdec1835c54b70f309a1410eac7d7127739b9fdfc5c1dc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs40_mean40_std16_wait20_low10/manifest.json": "b4b7f1e2f3da6f195f7f0f8933a51e16af92852ac0358b4f1c0c988628c56c5c",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs50_mean40_std16_wait20_low10/scenarios.csv": "92a05f1a434e3f1aaf437a11707b31f87f22a6ca99a116a384a98e84823fafc6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs50_mean40_std16_wait20_low10/summary.json": "a50ea88902468ad66f2a695062012c0534480865ae7ee01464a48a256d3535a7",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs50_mean40_std16_wait20_low10/manifest.json": "2c281d0ddd4ee39ca44de72b883f81aee9426e98966ffb912432c550f812fa3a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "e06651c903b61036237f4a33d5eee6ff259674dff4d343234b7c2be17e80d28b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "0b4daa84c245adaa4371d12abe8c327fc92a94a6b81dab0867ea1a77aac63805",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "4122e68138ea4d6d32947e70bc62c678b874809c60c89bea2aebe428f2f1095a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs20_mean40_std16_wait20_low10/scenarios.csv": "78e5cf4128e53412817183753b54df38dc4a48f7c79274060fd485453c135d77",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs20_mean40_std16_wait20_low10/summary.json": "368b74710e5429d55e35d353a1344e73ffe95be5b8afa4aca22a85656cfcecd9",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs20_mean40_std16_wait20_low10/manifest.json": "069812b08fec35682752ceaeb2cc0f2063f8e4a7a300fbad7cfa308acfd2835f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs30_mean40_std16_wait20_low10/scenarios.csv": "c69b87ddd983494d045b335df8e2b8130eb9baca9bceae2f5941635535f5e17e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs30_mean40_std16_wait20_low10/summary.json": "75f246b83833f7aa1c6ae08216a68e6675874e2e7fdb5ce754010412a0ef984b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs30_mean40_std16_wait20_low10/manifest.json": "1ffb19bcec04f32e3fb230be5f6123842d05c8db4da7f1d12b3c5c95b5907187",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs40_mean40_std16_wait20_low10/scenarios.csv": "7588cc6fd0e02fe4679694b3bfe13caff61370a4becf0c053e0425aa76c4099f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs40_mean40_std16_wait20_low10/summary.json": "8651c66cf22ec6f3d65678b422acb63436b3f01df2dbf8793cbb8deca17a610b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs40_mean40_std16_wait20_low10/manifest.json": "303b2f9acdf8a78c9cdc5bbe97ecc4e059fd9d63f8aa9d483e31e918f55e9be6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs50_mean40_std16_wait20_low10/scenarios.csv": "7814d9ec5c98eb155bc7e539e4d9eb6f6320a0dea59354e399ff681e0d88832a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs50_mean40_std16_wait20_low10/summary.json": "fb8589a806e7cc3f112d3293028a829dc9be7ea93a254523c4ea4a7d5ae0f9ab",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs50_mean40_std16_wait20_low10/manifest.json": "fe09e411bf149d08db6a0c22af4d688e5b438c1a422816df41922933685243a6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "db02b892b925db62bb4a6c34ab1c920a2dc65181b9be02d389d5d5c7f76f87bc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "ba1db2932d8c397f65db87a57bb4863477caecb2f43b3060db7cace1a37d623e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "ecbc0ffbd184a8e0f7959763230d2a63fe3aaa6bbed2939effb4e03f8ee980d3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs20_mean40_std16_wait20_low10/scenarios.csv": "9c337be0ef182774694d1645222805182c907e3a87cc0f40cadd146463515f04",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs20_mean40_std16_wait20_low10/summary.json": "eb42d948102a6f8d65e8c1cf7d538e4e249351f5240b7caf850895a02152fa83",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs20_mean40_std16_wait20_low10/manifest.json": "dac41bb97295c3bad609c6c6cb48e8cd36f2008df11209ad65754835d8d4d631",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs30_mean40_std16_wait20_low10/scenarios.csv": "292422f2acc82c76c6d64c538c24e7b8b0fa2028aeb646d947dd5e9a78093302",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs30_mean40_std16_wait20_low10/summary.json": "14d7a2c2b2f0f7cf89363f05f26f9f34439f7273f6066b5495b0bec27f846c71",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs30_mean40_std16_wait20_low10/manifest.json": "05c846f141505c5e34e027fdbfbc07ce4f5c3d7fd1c11c8b0a2246802e604d38",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs40_mean40_std16_wait20_low10/scenarios.csv": "e6d4497674e1c1cf241beae70441f32257a9f6758260b5539460f2ca55d710ce",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs40_mean40_std16_wait20_low10/summary.json": "96305482f1533318c6f8713054e5e345ff463266d1c725204fa1ae9ef61052fd",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs40_mean40_std16_wait20_low10/manifest.json": "02b25618ae876cc287fe76727406e78f37858a86fdbb700e79d2dfa2b42de7f0",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs50_mean40_std16_wait20_low10/scenarios.csv": "b133e235ca2e696f028e3ff0a4d58368e15ec0e529f3559b379f9f072812fab1",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs50_mean40_std16_wait20_low10/summary.json": "d0d1752ed875fe22381682a53f7d652f13a9a6d97078c3bedabe89d74c07f480",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs50_mean40_std16_wait20_low10/manifest.json": "7a5c5de76e677bc13cf8c5e98b07356b2ff502aef5b29daa559dba3a23cf4950"
+  },
+  "metrics": {
+    "charge_success_rate": {
+      "values": {
+        "10": [
+          0.9228751096626645,
+          0.8967821887853588,
+          0.8501873445600302,
+          0.7954523721587843,
+          0.7449404954610698,
+          0.6995429786781632,
+          0.6568055976202777
+        ],
+        "20": [
+          0.9391164341049835,
+          0.9505454650754376,
+          0.9356136723137068,
+          0.9057301034437211,
+          0.8707994963234842,
+          0.8323732652247974,
+          0.7890098484409216
+        ],
+        "30": [
+          0.9360625959340005,
+          0.9582606352697951,
+          0.9589759127528455,
+          0.9487415950792161,
+          0.9256830622740604,
+          0.8995697005108076,
+          0.8689850511593734
+        ],
+        "40": [
+          0.9380482246915197,
+          0.9570878606750937,
+          0.9612966422162944,
+          0.96340576769353,
+          0.9559373174660353,
+          0.9358681940719207,
+          0.9123598292295182
+        ],
+        "50": [
+          0.9414551704087905,
+          0.9580057750853697,
+          0.9622039540133323,
+          0.9661821540697904,
+          0.9661777270999496,
+          0.9600286712966799,
+          0.9423895058921726
+        ]
+      },
+      "files": {
+        "success_rate_vs_evs.png": "6bdf349a935d8732abaf25e08d8b582cda6215384728e2a38484ed7ee68f05db",
+        "success_rate_vs_evs.svg": "080ea5a74ad96fc8f4abcd812a841a55f9d86d5a872591cacca936825cf78f1c"
+      }
+    },
+    "total_ev_charging_net_profit": {
+      "values": {
+        "10": [
+          2405.877783685997,
+          5258.291574286599,
+          7784.966512111923,
+          9890.756397342837,
+          11682.988049352933,
+          13195.42892668408,
+          14454.155403018516
+        ],
+        "20": [
+          1791.2816752533604,
+          4828.112338048802,
+          7697.128244494441,
+          10309.135784081147,
+          12632.730067557308,
+          14649.913095605694,
+          16284.786906225983
+        ],
+        "30": [
+          1107.4476119656158,
+          4152.760187896331,
+          7184.299572991461,
+          10041.112174481346,
+          12666.519367433217,
+          15048.049719942957,
+          17094.03202004554
+        ],
+        "40": [
+          445.96530027437706,
+          3401.833912493382,
+          6470.92261040346,
+          9522.153483092783,
+          12368.77035792,
+          14966.734440775086,
+          17299.36230395401
+        ],
+        "50": [
+          -162.81755513136986,
+          2661.9377346956962,
+          5705.6566116463855,
+          8848.669232470364,
+          11863.88382865455,
+          14630.300746197445,
+          17229.532896419925
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_evs.png": "88d715e10b8ecd650d8754dfd0340b5d09727b7cf32b8d58f5d92f781a09af14",
+        "fcs_mcs_net_profit_vs_evs.svg": "1c01a0d6c50985c2f7e439f8c7d01985e94fd4dfeca2260cb945925e5674d2aa"
+      }
+    },
+    "avg_ev_charging_delay_min": {
+      "values": {
+        "10": [
+          2.872287892263911,
+          4.370715311357923,
+          6.229085025279219,
+          8.017419839002706,
+          9.437445646098068,
+          10.685287747430195,
+          11.799689826632079
+        ],
+        "20": [
+          2.1835208063817593,
+          1.9092439776354817,
+          2.8720641481623437,
+          4.151858940535427,
+          5.4631917862635815,
+          6.9670991274682486,
+          8.342770359164138
+        ],
+        "30": [
+          2.3114825393338925,
+          1.4971104059995732,
+          1.5857647226180334,
+          2.288424915760711,
+          3.3482166615095763,
+          4.387746765526042,
+          5.530855907227286
+        ],
+        "40": [
+          2.2794133677604123,
+          1.5483377758234187,
+          1.3565914544297981,
+          1.4218119636724458,
+          1.9694241705920943,
+          2.9696119925151434,
+          3.9508169022783113
+        ],
+        "50": [
+          2.157210768480422,
+          1.510819613020733,
+          1.3128354105641395,
+          1.1829959479079293,
+          1.2688227726442258,
+          1.7776283783989435,
+          2.7234768267823752
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_evs.png": "97c93761bcd51795daccff0690c9be108e6191bfbcd6346d258aa2105f8a9058",
+        "ev_waiting_time_vs_evs.svg": "34ea3bd1a51f401a888925de35d24ebc75d249ddf65165b902cc730dcd8038b4"
+      }
+    },
+    "avg_ev_detour_distance_km": {
+      "values": {
+        "10": [
+          1.6463450234699084,
+          1.7756782866605658,
+          1.8463102368045576,
+          1.8792391386708298,
+          1.909723427870635,
+          1.9078360667971206,
+          1.900966050955927
+        ],
+        "20": [
+          1.56439643333707,
+          1.545177016992548,
+          1.5563007105167082,
+          1.5938679303739312,
+          1.6154237092851582,
+          1.6202841555977772,
+          1.6181507373383395
+        ],
+        "30": [
+          1.5480550049107997,
+          1.4772808561639321,
+          1.4640132423510135,
+          1.4701221370200366,
+          1.4630977501921314,
+          1.4796405482952744,
+          1.4753279253971703
+        ],
+        "40": [
+          1.5422442617804613,
+          1.4529488275668572,
+          1.4106476652873006,
+          1.3912096637450402,
+          1.3850900532419685,
+          1.3806381266417198,
+          1.3856180804384022
+        ],
+        "50": [
+          1.5289536750415127,
+          1.4405399727601451,
+          1.3843676162833554,
+          1.3679463285920586,
+          1.3467894858394516,
+          1.3336394694615894,
+          1.320912870689414
+        ]
+      },
+      "files": {
+        "ev_detour_distance_vs_evs.png": "14690ee36af79866c8f29d844d0cf730128d492bd91abcdc2e0afc29bc502bb6",
+        "ev_detour_distance_vs_evs.svg": "4dd63b25b56f7cf4d8b59089d650f1f7dff2cc7395cd2921409820d1d8c08348"
+      }
+    },
+    "avg_mcs_idle_time_min": {
+      "values": {
+        "10": [
+          814.765,
+          687.33,
+          583.325,
+          519.33,
+          477.91,
+          444.57,
+          417.99
+        ],
+        "20": [
+          916.1525,
+          801.645,
+          716.4075,
+          643.945,
+          577.0525,
+          529.8125,
+          500.6225
+        ],
+        "30": [
+          944.505,
+          875.1683333333333,
+          789.6816666666667,
+          726.8616666666667,
+          672.8983333333333,
+          618.9566666666666,
+          575.4883333333332
+        ],
+        "40": [
+          958.27875,
+          910.805,
+          848.165,
+          782.935,
+          730.375,
+          689.22,
+          648.24375
+        ],
+        "50": [
+          966.2919999999998,
+          928.812,
+          885.5559999999998,
+          828.1970000000001,
+          775.7280000000001,
+          732.4209999999999,
+          697.438
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_evs.png": "98355919469e7213641cec6e2d828184d69ebe75c1f1f7c216a8b4d904239ee3",
+        "mcs_idle_time_vs_evs.svg": "f3822b543d0f52d88664ebc5ae020b43cbb14f15b047d7da1a4e78d867f6842e"
+      }
+    },
+    "avg_fcs_idle_time_min": {
+      "values": {
+        "10": [
+          842.01,
+          711.22,
+          591.95,
+          520.26,
+          472.12,
+          424.52,
+          382.2
+        ],
+        "20": [
+          901.77,
+          720.63,
+          660.02,
+          567.54,
+          481.55,
+          442.62,
+          414.47
+        ],
+        "30": [
+          909.52,
+          773.11,
+          638.01,
+          612.63,
+          554.82,
+          462.91,
+          413.18
+        ],
+        "40": [
+          909.05,
+          813.52,
+          660.85,
+          581.4,
+          572.3,
+          528.98,
+          456.0
+        ],
+        "50": [
+          915.52,
+          822.94,
+          714.51,
+          568.7,
+          523.66,
+          529.97,
+          499.21
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_evs.png": "718474940fae55cff3fa1712ca8fd085484d6b2f9fd75399bb43efce67c73c72",
+        "fcs_idle_time_vs_evs.svg": "4fd9172ea5bc854ebb9138303560ea4b02e31b11910b8596d7ab43d5037259d6"
+      }
+    },
+    "avg_mcs_movement_cost": {
+      "ylabel": "Average MCS movement cost (CNY/MCS)",
+      "definition": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+      "source_metric": "mcs_cost",
+      "plotted_metric": "avg_mcs_movement_cost",
+      "source_total_values": {
+        "10": [
+          458.3660559493942,
+          429.8887135609425,
+          395.58724454156584,
+          378.04766727281697,
+          363.8647403682811,
+          353.39017886724497,
+          343.690050926134
+        ],
+        "20": [
+          1080.475970949161,
+          993.0820297772868,
+          925.112596794362,
+          861.805234850773,
+          810.9881748308726,
+          775.6118554972167,
+          748.1241727835761
+        ],
+        "30": [
+          1747.4283264936093,
+          1662.282881594812,
+          1524.3161115482455,
+          1440.797280780278,
+          1349.6957335465756,
+          1268.210225213389,
+          1208.176022279576
+        ],
+        "40": [
+          2418.9274824361873,
+          2389.2144616699497,
+          2220.630555719782,
+          2052.3623865002805,
+          1952.137926862143,
+          1841.416512407291,
+          1750.5301111303017
+        ],
+        "50": [
+          3022.8681866112615,
+          3117.689686166096,
+          2974.594168829649,
+          2739.532503981312,
+          2587.290286732019,
+          2475.8635182651224,
+          2323.4865904386406
+        ]
+      },
+      "num_mcs_by_series": {
+        "10": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "20": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "30": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "40": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "50": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_evs.png": "229291c19a7b647d6ba83ee3b4c17ca14c4c8f89dd8d17482017beec684a6519",
+        "mcs_cost_vs_evs.svg": "9f3358a9e6274cee9cd8b9998e76bd8d5aa5dec5218ca29d3c70a0b1b3041ea3"
+      },
+      "derived_tables_sha256": {
+        "mcs_cost_vs_evs_data.csv": "a988e46cd1275b892b3870052d0e78753aaf9256871803045a0b877ebb12ddda",
+        "mcs_cost_vs_evs_scenarios.csv": "0fce19d7331c64aaf96556c9ce47a20f776fa62099329d90d7909549434d4653"
+      },
+      "values": {
+        "10": [
+          45.83660559493942,
+          42.98887135609425,
+          39.55872445415658,
+          37.804766727281695,
+          36.38647403682811,
+          35.3390178867245,
+          34.3690050926134
+        ],
+        "20": [
+          54.02379854745804,
+          49.65410148886434,
+          46.255629839718104,
+          43.09026174253865,
+          40.54940874154363,
+          38.780592774860835,
+          37.40620863917881
+        ],
+        "30": [
+          58.24761088312031,
+          55.40942938649373,
+          50.810537051608186,
+          48.026576026009266,
+          44.98985778488586,
+          42.27367417377964,
+          40.27253407598587
+        ],
+        "40": [
+          60.473187060904685,
+          59.73036154174874,
+          55.51576389299455,
+          51.30905966250701,
+          48.803448171553576,
+          46.03541281018228,
+          43.763252778257545
+        ],
+        "50": [
+          60.45736373222523,
+          62.35379372332192,
+          59.49188337659298,
+          54.79065007962624,
+          51.74580573464038,
+          49.517270365302444,
+          46.46973180877281
+        ]
+      }
+    }
+  },
+  "background": "white",
+  "paired_exogenous_scenarios": true,
+  "per_scene_equal_mean": true,
+  "plotting_source_sha256": "3fc078341297e739143fa8431ecc2392baeb2081f6881c046d517ba588b6f03a",
+  "detour_denominator": "matched EVs; includes reset matches, excludes unresolved/failed EVs",
+  "detour_definition": "actual-position extra route via charger to next waypoint, captured at matching; legacy pricing unchanged",
+  "profit_parts_saved": [
+    "mcs_ev_charging_net_profit",
+    "fcs_ev_charging_profit"
+  ],
+  "mcs_cost_total_plot_before_normalization": {
+    "values": {
+      "10": [
+        458.3660559493942,
+        429.8887135609425,
+        395.58724454156584,
+        378.04766727281697,
+        363.8647403682811,
+        353.39017886724497,
+        343.690050926134
+      ],
+      "20": [
+        1080.475970949161,
+        993.0820297772868,
+        925.112596794362,
+        861.805234850773,
+        810.9881748308726,
+        775.6118554972167,
+        748.1241727835761
+      ],
+      "30": [
+        1747.4283264936093,
+        1662.282881594812,
+        1524.3161115482455,
+        1440.797280780278,
+        1349.6957335465756,
+        1268.210225213389,
+        1208.176022279576
+      ],
+      "40": [
+        2418.9274824361873,
+        2389.2144616699497,
+        2220.630555719782,
+        2052.3623865002805,
+        1952.137926862143,
+        1841.416512407291,
+        1750.5301111303017
+      ],
+      "50": [
+        3022.8681866112615,
+        3117.689686166096,
+        2974.594168829649,
+        2739.532503981312,
+        2587.290286732019,
+        2475.8635182651224,
+        2323.4865904386406
+      ]
+    },
+    "files": {
+      "mcs_cost_vs_evs.png": "67655dcab714353157b8f0f9dae911847ef83ee056d92351422926381c91c622",
+      "mcs_cost_vs_evs.svg": "509c1e482c96486fdece0796acbc90016cd1797558800492da54b4c6c9ffadc2"
+    }
+  },
+  "mcs_cost_postprocessing": {
+    "source": "average_mcs_cost.py",
+    "source_sha256": "6cc59fef9e4ac1e2a52da3ddd87c7916b6c4a9e70bf33e29b1b7b0b78b4b6723",
+    "normalization": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+    "original_cell_data_unchanged": true
+  }
+}

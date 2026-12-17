@@ -1,0 +1,27 @@
+{
+  "recovered_at": "2026-10-27T20:53:43+08:00",
+  "restored_files": [
+    "training_log.csv",
+    "updates.csv",
+    "validation.csv",
+    "validation_scenarios.csv"
+  ],
+  "committed": {
+    "training_log.csv": {
+      "size": 1493,
+      "sha256": "e1cea046df39c10d577773a6ebfdde1de50cbe9e47a815b7004d67dfc0283eee"
+    },
+    "updates.csv": {
+      "size": 223,
+      "sha256": "446e5cdd900e838784b35abcbb124b40357fb59a927afeca3ca17105b9f4f484"
+    },
+    "validation.csv": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "validation_scenarios.csv": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

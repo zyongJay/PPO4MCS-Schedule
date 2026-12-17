@@ -1,0 +1,3 @@
+# Install to mfcscn/.deps; numpy/pandas/torch are supplied by the project venv.
+lightgbm==4.6.0
+scipy==1.16.3

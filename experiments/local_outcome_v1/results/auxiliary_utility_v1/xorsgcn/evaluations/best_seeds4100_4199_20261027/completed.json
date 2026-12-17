@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-10-27T19:43:59+08:00",
+  "scenarios": 100,
+  "initial_worlds_paired": true,
+  "training_engine_parity": true,
+  "profit_components_reconciled": true,
+  "source_data_checkpoint_unchanged": true,
+  "files_sha256": {
+    "REPORT.md": "4b09bb18e7fe393460d1cf93e69d9c692498680692fda53f29c9a799e5631382",
+    "evaluator.py": "4fc79889fe04cd0adb8baf678be770e4affae94b344c1760995b58ae591a117f",
+    "manifest.json": "0a0fb0726b1fa3b13397683f965f17fe7b1c26c1917706dfdc28712cf05f66aa",
+    "scenarios.csv": "3b61aca4175703545cd99aa5b17a21432ec4ae849ce7da6940589747609ed559",
+    "summary.csv": "66b512f57f35f5f885d1b98729d527719ee964bb7f50f61c5e5ed1cf6f66aa81",
+    "summary.json": "2d2af3a33db3db2a32528705af97f8fd0cee7d1c1dc2e0a154ffa1eefe53a27c"
+  }
+}

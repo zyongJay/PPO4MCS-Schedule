@@ -1,0 +1,605 @@
+{
+  "generated_at": "2026-11-03T22:45:11+08:00",
+  "model": "xor_attention_candidate_cross_channel",
+  "checkpoint_episode": 880,
+  "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+  "x_label": "Average residual electricity of EVs(kwh)",
+  "mean_values": [
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "deviation_values": [
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "legend": "Deviation=<standard deviation> kwh",
+  "hatches": {
+    "8": "////",
+    "10": "\\\\",
+    "12": "xxxx",
+    "14": "----",
+    "16": "||||"
+  },
+  "reference_style": "hatched grouped bars, white background, serif font",
+  "aggregation": "equal mean of100 scenarios; population std saved in tables",
+  "avg_mcs_revenue_definition": "EV payments to MCS /10; gross service revenue, NOT net profit",
+  "x_semantics": "configured normal mean, not realized finite-sample mean",
+  "image_formats": [
+    "png",
+    "svg"
+  ],
+  "metrics": {
+    "avg_mcs_ev_charging_revenue": {
+      "values_by_deviation": {
+        "8": [
+          783.3008579504584,
+          739.0551353838381,
+          691.8115135762828,
+          631.7085749644784,
+          559.8831551672962
+        ],
+        "10": [
+          843.8452298776862,
+          800.9956688268227,
+          739.2421008716851,
+          672.5837357432096,
+          598.747564831207
+        ],
+        "12": [
+          865.5119137493862,
+          840.846945997433,
+          792.2331411805582,
+          714.7135196399655,
+          628.358542120938
+        ],
+        "14": [
+          874.6578015479733,
+          860.0764448204242,
+          824.442269379681,
+          748.8014853368312,
+          663.9259030351759
+        ],
+        "16": [
+          863.9890811902983,
+          875.7883859980091,
+          841.387007607765,
+          775.8727170337074,
+          684.9224330797375
+        ]
+      },
+      "files": {
+        "avg_mcs_charging_revenue_vs_mean_electricity.png": "1e8da9c8cdc5cac3366d532b2ff9c63094f622c3320cb5062bfea94b985d7c03",
+        "avg_mcs_charging_revenue_vs_mean_electricity.svg": "0d470eff693586374e47188792a74f1ce2b4474656825022e85f6946d2a4b15d"
+      },
+      "ylabel": "Average charging revenue of MCSs (CNY/MCS)"
+    },
+    "charge_success_rate": {
+      "values_by_deviation": {
+        "8": [
+          0.7075621142217997,
+          0.7445949201978154,
+          0.7767897018360954,
+          0.8054663032686302,
+          0.8301542320865043
+        ],
+        "10": [
+          0.7392476469355241,
+          0.7769552076371872,
+          0.8038061344971347,
+          0.8296422526162849,
+          0.8532727101838198
+        ],
+        "12": [
+          0.757389578921602,
+          0.795470288062507,
+          0.8259710759588448,
+          0.8522709472876444,
+          0.8706501994231434
+        ],
+        "14": [
+          0.7627719793192967,
+          0.8090999051591625,
+          0.8435631237449176,
+          0.866679785888799,
+          0.8841905006911263
+        ],
+        "16": [
+          0.7603869728139149,
+          0.8116615243820039,
+          0.8501873445600302,
+          0.8777120840661038,
+          0.8907404447201916
+        ]
+      },
+      "files": {
+        "success_rate_vs_mean_electricity.png": "80eac1852e858d04ae434baab09d431ed88ade4ade607738c99410e74f32ecf4",
+        "success_rate_vs_mean_electricity.svg": "3791f91675d88133b92077c2918495443578a551aa49305953496e6c68aefa80"
+      },
+      "ylabel": "Proportion of successfully charged EVs"
+    },
+    "total_ev_charging_net_profit": {
+      "values_by_deviation": {
+        "8": [
+          8569.586051832692,
+          7916.779787288443,
+          7153.603934205822,
+          6323.37542195096,
+          5405.283310817491
+        ],
+        "10": [
+          8892.220660023544,
+          8270.269348202552,
+          7419.891420588381,
+          6540.098686616548,
+          5575.966210500226
+        ],
+        "12": [
+          9014.214723558805,
+          8421.583436881552,
+          7615.048633609199,
+          6728.316637550845,
+          5746.112706169972
+        ],
+        "14": [
+          8928.91326055157,
+          8515.123063716932,
+          7758.382322202664,
+          6866.126313865648,
+          5862.491669569363
+        ],
+        "16": [
+          8736.38230046596,
+          8394.825689030467,
+          7784.966512111923,
+          6956.343894514857,
+          5961.425737360743
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_mean_electricity.png": "07f7434ae31c2d906693f69d73ca6222b34d36f8b6943b262e0c6472169171db",
+        "fcs_mcs_net_profit_vs_mean_electricity.svg": "1417a8375eeb4914d39d019a7abe26e1c3f0068b5f7b66199600ff45fc8d2c42"
+      },
+      "ylabel": "Total net profit of FCSs and MCSs (CNY)"
+    },
+    "avg_ev_charging_delay_min": {
+      "values_by_deviation": {
+        "8": [
+          10.59436980300966,
+          9.622836566567873,
+          8.79282563439471,
+          7.995013400376561,
+          7.281741346546457
+        ],
+        "10": [
+          9.62145689620325,
+          8.723549881113373,
+          7.9675315851415895,
+          7.205161145214056,
+          6.485719568223183
+        ],
+        "12": [
+          8.853535055726502,
+          8.048420731041118,
+          7.3063386287869525,
+          6.485663323504047,
+          5.867247616252282
+        ],
+        "14": [
+          8.243609815139894,
+          7.353972368465261,
+          6.638216427673569,
+          5.951646578359448,
+          5.486985538887027
+        ],
+        "16": [
+          7.720143405776271,
+          6.931507210587297,
+          6.229085025279219,
+          5.547836576713786,
+          5.160106585631061
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_mean_electricity.png": "0a4c11ed33527c95c02fef909c4c59b8cf141a317336e27514d518431e9669da",
+        "ev_waiting_time_vs_mean_electricity.svg": "51e0b8b5daf6dbfde59f6c76689161d2e610b56599119870f43f8759a5687d19"
+      },
+      "ylabel": "Average EV waiting time (min)"
+    },
+    "avg_mcs_idle_time_min": {
+      "values_by_deviation": {
+        "8": [
+          626.01,
+          645.83,
+          663.17,
+          687.96,
+          715.02
+        ],
+        "10": [
+          590.67,
+          609.54,
+          638.87,
+          666.99,
+          697.265
+        ],
+        "12": [
+          577.565,
+          586.915,
+          608.305,
+          644.675,
+          683.78
+        ],
+        "14": [
+          573.325,
+          577.72,
+          590.05,
+          627.05,
+          665.385
+        ],
+        "16": [
+          578.565,
+          570.235,
+          583.325,
+          612.735,
+          656.3
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_mean_electricity.png": "079cdd9bd80dc2ebce237c18b705fc69c12818465176d0494a9f95df171d5244",
+        "mcs_idle_time_vs_mean_electricity.svg": "8c040ba4dde4cdf90fee989319911887f5d03609df8a20f5c1c31b81f0c10b5f"
+      },
+      "ylabel": "Average MCS idle time (min)"
+    },
+    "avg_fcs_idle_time_min": {
+      "values_by_deviation": {
+        "8": [
+          623.74,
+          642.41,
+          660.71,
+          686.16,
+          709.16
+        ],
+        "10": [
+          590.73,
+          605.62,
+          636.3,
+          664.91,
+          694.94
+        ],
+        "12": [
+          578.07,
+          591.2,
+          613.82,
+          645.07,
+          678.8
+        ],
+        "14": [
+          575.87,
+          576.0,
+          593.2,
+          629.03,
+          667.08
+        ],
+        "16": [
+          576.87,
+          576.28,
+          591.95,
+          619.65,
+          658.81
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_mean_electricity.png": "64adb50a2641e29d91f3f717dc107c68248675a253f2e13d78d7d29f5306aa7e",
+        "fcs_idle_time_vs_mean_electricity.svg": "b51b4c5b13174073e94e345fea1c61d01a3dfa5fd6c9d255c518fc9b1adefea5"
+      },
+      "ylabel": "Average FCS idle time (min)"
+    },
+    "avg_mcs_movement_cost": {
+      "ylabel": "Average MCS movement cost (CNY/MCS)",
+      "definition": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+      "source_metric": "mcs_cost",
+      "plotted_metric": "avg_mcs_movement_cost",
+      "source_total_values": {
+        "8": [
+          285.37614262007486,
+          354.41550727340467,
+          419.98960214996185,
+          472.24736491704977,
+          530.5714992487577
+        ],
+        "10": [
+          298.20899019295183,
+          348.6873970612935,
+          401.93134210041336,
+          455.296856542842,
+          516.7693940686239
+        ],
+        "12": [
+          311.63093738923703,
+          349.04790706072765,
+          392.02395728671405,
+          446.9480612575639,
+          504.38640165994747
+        ],
+        "14": [
+          323.13443031297885,
+          353.2064455209597,
+          392.86183486489904,
+          435.2205066095174,
+          488.82959830529967
+        ],
+        "16": [
+          340.8535566804528,
+          363.04289501894186,
+          395.58724454156584,
+          435.77604348812775,
+          475.912825909057
+        ]
+      },
+      "num_mcs_by_series": {
+        "8": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "10": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "12": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "14": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "16": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_mean_electricity.png": "78c174a0ebd3651f26d485ba0e6d371f869fe5240ecbd19e93032c105a31e866",
+        "mcs_cost_vs_mean_electricity.svg": "6eb2b5f82535b04e800e4e999d45b059a80ec1548352f2b58eed5686aece044a"
+      },
+      "derived_tables_sha256": {
+        "mcs_cost_vs_mean_electricity_data.csv": "a1511dc1d62da9367997c930f8e6e9ece97029be2af65077bdb38b519436385b",
+        "mcs_cost_vs_mean_electricity_scenarios.csv": "a3f808fa6bab8f449ec72d89ea61543df5bc45deafcfd2d19860a3d0fb2d3c9e"
+      },
+      "values_by_deviation": {
+        "8": [
+          28.537614262007487,
+          35.44155072734047,
+          41.99896021499619,
+          47.224736491704974,
+          53.05714992487577
+        ],
+        "10": [
+          29.820899019295183,
+          34.86873970612935,
+          40.193134210041336,
+          45.5296856542842,
+          51.67693940686239
+        ],
+        "12": [
+          31.163093738923703,
+          34.90479070607277,
+          39.202395728671405,
+          44.69480612575639,
+          50.43864016599475
+        ],
+        "14": [
+          32.313443031297886,
+          35.32064455209597,
+          39.286183486489904,
+          43.522050660951734,
+          48.88295983052997
+        ],
+        "16": [
+          34.08535566804528,
+          36.30428950189419,
+          39.55872445415658,
+          43.57760434881278,
+          47.5912825909057
+        ]
+      }
+    }
+  },
+  "input_sha256": {
+    "result_mean_30_std_8/summary.json": "2b64a6662bc36e1edf0d84b88914db0c727c02b6a7584442a2529954d00ba57f",
+    "result_mean_30_std_8/scenarios.csv": "e4e6be74187e2c10e9e2f45981e457670b9223a1071b6bd94adf19978eb2f342",
+    "result_mean_30_std_8/manifest.json": "6c047f3b41f246eb67d6a0977c23f5a6b1aa06d05409d3137b34ba231cc422f7",
+    "result_mean_30_std_8/completed.json": "0aea39ea9d3566ac6b1b5bfda23d88c455f6f5a9f88bec193ec947cc838d4f4a",
+    "result_mean_30_std_8/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_30_std_10/summary.json": "d94e1266316379532b9dd1a2414525427a885e98b2d57b1a4f5f78cb2f72b8f3",
+    "result_mean_30_std_10/scenarios.csv": "c1a76c0a5e73fd11fd9c0e8d2bc51f49f5bbf324b536f51ddde96f79a2135cc5",
+    "result_mean_30_std_10/manifest.json": "4003e1d3920928c03279af1dda0a8c17d6cba28c23217257350509bf66cb850b",
+    "result_mean_30_std_10/completed.json": "fbb2afbc7cf5134298e31184a1c3b1006582aa3993fde657404271370db0731f",
+    "result_mean_30_std_10/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_30_std_12/summary.json": "a00db1f5441fbaa0587777d03e7d35376fadf4b73e31d7a71a78ea77c1cf06e9",
+    "result_mean_30_std_12/scenarios.csv": "9bc8e9c7092b1e0c44d565933eda19ba89c591f923606b016061422ceeb380a1",
+    "result_mean_30_std_12/manifest.json": "8716d031a293ae00b535d81a49be6d345e790df38c3666415a27a1bd7403e1d5",
+    "result_mean_30_std_12/completed.json": "98b1fcba534cce5f22e8efbba8a044aa766d5d25b591cdc5af4f37c53906e3a9",
+    "result_mean_30_std_12/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_30_std_14/summary.json": "06af77144ad5dd9aaaf64da39398460b139ebf2d9f9ae404cd74f3ca7be958a3",
+    "result_mean_30_std_14/scenarios.csv": "41447475b42ce1dce6219913bc44b291337eae626bec4048f1bc9c2bfcfb17a0",
+    "result_mean_30_std_14/manifest.json": "29203051fc8c1fb3636cae4c9e94c1d1d3d742ec38c9cdd754e8a7ca9803b4c7",
+    "result_mean_30_std_14/completed.json": "bc766fec4b948bcfff55538b42cfa035ff4c884a0effdece90081edec01c276a",
+    "result_mean_30_std_14/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_30_std_16/summary.json": "30e23c3801a812e5f0516e391f8cc087f048f5a874841f8e1b978766a5ba047d",
+    "result_mean_30_std_16/scenarios.csv": "f5b6f1d7985fd0aa319a2c9b844372d1117056e32e0ac50a17df50900d11a50b",
+    "result_mean_30_std_16/manifest.json": "84f426e7a6c8f67540a8c2fd8e0d69fc7e89032125f7a94f9f9b66a59d4c768d",
+    "result_mean_30_std_16/completed.json": "adc3f18e1d8b6f810e735d041603a595c53956973a2cf3121459cbbac1d37b0d",
+    "result_mean_30_std_16/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_35_std_8/summary.json": "0345dab0bb99b07768ab5a888bea8249a3fb1dde750a616d94756ce9993ba7e4",
+    "result_mean_35_std_8/scenarios.csv": "57cefb42fc7444bac733de9277f7fc0400cf1fc9ece83670eed256443714eb10",
+    "result_mean_35_std_8/manifest.json": "838d29365d0f75aa630c2e242a4f9e9c37c0c1ae4ee5a06db04201836adeaf47",
+    "result_mean_35_std_8/completed.json": "cd22d0e57d7777de3465d75fa4d3d2e664ccf96558408c4dfade18de391fa8dc",
+    "result_mean_35_std_8/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_35_std_10/summary.json": "46b969eed2790498a3455f509b64f84282594c3aa1d97fc3af84ba9f2fc94b5e",
+    "result_mean_35_std_10/scenarios.csv": "4d20579b53e31470b783fdd2a80ce95e7b7733c05c5779f886f9eac504a826a9",
+    "result_mean_35_std_10/manifest.json": "97da06a1645bd7527d52836f440e22713755747ea32e7cc03ea86ceaf949f16c",
+    "result_mean_35_std_10/completed.json": "0bf172711c2efe2a864bd93e6ece2072e4af5d343caa1913ff43127a9b25aa35",
+    "result_mean_35_std_10/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_35_std_12/summary.json": "a71e4a23dd0403af7cd583ca3b0e167f26a92cdfc7357de7b99873e1e146a878",
+    "result_mean_35_std_12/scenarios.csv": "2e6ebaedd6a8019442b05d0c81f3e52752d6479ea5f29f306d7d6e7da640c72f",
+    "result_mean_35_std_12/manifest.json": "379ce7d7850604251463343a5fde407aa27531d44bcfec8374fe906ca90ae1e2",
+    "result_mean_35_std_12/completed.json": "a9e3ff6011b4e562637a9ef66bc400a0c2f1a28edcae341d827d2f343baab8d6",
+    "result_mean_35_std_12/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_35_std_14/summary.json": "1bcfb30e677270d9a18738c73ac34db610dfc0d6ad3ff1c861ee7759254a0d8c",
+    "result_mean_35_std_14/scenarios.csv": "b3d4543b59eac09814e20b1988c9f06565837cc33b54333e64b3c1a4a0823d04",
+    "result_mean_35_std_14/manifest.json": "ac21771e0f7b2e0361d0c2a132925d065313c148871f5546bfc2a97cc85e9fb3",
+    "result_mean_35_std_14/completed.json": "e88af072b9033a0e1d11fa2287ad4d7047ee2daa65be9add10bd43435c6aadb0",
+    "result_mean_35_std_14/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_35_std_16/summary.json": "9f19f154b4e3dce819f3f1602b2c344a125802089f288bc92aaebe5f570687fa",
+    "result_mean_35_std_16/scenarios.csv": "73313347987b2a08d1dbea996f7c887cfa92acd29e4624a0ace97ad304400256",
+    "result_mean_35_std_16/manifest.json": "20329abe8e7068bc9738a91496468f72c92f8166b2e6aadb013128da21b84c5e",
+    "result_mean_35_std_16/completed.json": "6e11a52afec7cd42106db8fe7e00eb0132a3d031b860d5b94e0892194befa30b",
+    "result_mean_35_std_16/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_40_std_8/summary.json": "528c981e2d4cccb468cc0700b56a1f79430579e7efaec4d820a315116c2cbb2c",
+    "result_mean_40_std_8/scenarios.csv": "a1c2ae7537658a1817c3a03d04c83a8e8e98389005bcb5f30418cafc3ae17f48",
+    "result_mean_40_std_8/manifest.json": "1c44595d28315238bdcd93fd41d9e78f01f7773fe8f1bba678797ff0ec4fa833",
+    "result_mean_40_std_8/completed.json": "5301347eafc52a3de3bd6c10a0ea73cdd6b1ec1cc8922cdefcfe666e52b7f759",
+    "result_mean_40_std_8/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_40_std_10/summary.json": "c47b64ff5458031161ba609b58bac1941f51aa6313128802be5a78c442f9359e",
+    "result_mean_40_std_10/scenarios.csv": "a01fd167afb2b0eb55bcbfe5c0e0e970b6c77bf63121678b43d119cfdb72daf9",
+    "result_mean_40_std_10/manifest.json": "1904a747dc6bab6b30a9dd69a0629b379c359ccb14e7275a0ccf697db3ace0eb",
+    "result_mean_40_std_10/completed.json": "6a5429fc9e89bd0fdd0f56ab9aee4c57f730d85b0b6645507140f7bdbceb6805",
+    "result_mean_40_std_10/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_40_std_12/summary.json": "6e9ef4c5e63851b66bfed688179402a21114825316627376124d7f509e56f7a5",
+    "result_mean_40_std_12/scenarios.csv": "7b25b7529e017b509c63d263b054ae29b1576c5ca567676df919d01ffbd39216",
+    "result_mean_40_std_12/manifest.json": "e865ef81426f7701f94d623b51929210f2a0aa1ff78aef6f5f7d70a89b49a21f",
+    "result_mean_40_std_12/completed.json": "e67ac4121999ce4eb8a155073017e9efe425948cc6b4fe60864645a3492d1fa8",
+    "result_mean_40_std_12/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_40_std_14/summary.json": "b71b9e7aaf7816bdf5944da2c71b938ef5b69befcf48deaddd4e2c8a4284a767",
+    "result_mean_40_std_14/scenarios.csv": "6600332f8c1b8562b8f8531cbfa844cad75c50fe5ae4c9a7c6d6c33929bad67d",
+    "result_mean_40_std_14/manifest.json": "96491fcc3e4761aef02dca7439cd02c33729448d970da0005efdeb53394d8b4b",
+    "result_mean_40_std_14/completed.json": "a043b419f367e82a096c668aa69c4d51e3c9a89e007c0622a14cc34f63b02a34",
+    "result_mean_40_std_14/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_40_std_16/summary.json": "61018c31e3027148bba7b24d0d272983e99ae60d5dc3bda26b7eb6197d83ecdc",
+    "result_mean_40_std_16/scenarios.csv": "48b98aa26364f77d7f77a42bda8f4971a757a4b67fd3cfaf6999564d15d2cc87",
+    "result_mean_40_std_16/manifest.json": "58d010a815d066ba303103d0b5f5943a8d2b36e873ee6dd8e484db3264c17670",
+    "result_mean_40_std_16/completed.json": "134d4575e148df980b27729b7117d6e92fe0bb64656da1c2301a4e0378999dc5",
+    "result_mean_40_std_16/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_45_std_8/summary.json": "7e19b976978ba8c4667df43f32810d553ee708fa7368df73bb14bcba7cff9126",
+    "result_mean_45_std_8/scenarios.csv": "782c6e57120ece8c5c63a28c0153687b1392923f8be116db0ce85f8fcbe8e592",
+    "result_mean_45_std_8/manifest.json": "eb4455b5707e832371cf27d44dd7bcfe38736068a3f26c91ac3c7c85dc46e7c7",
+    "result_mean_45_std_8/completed.json": "e9a86aff467fd3c2402f79ee00570dbd1c95d035db856c3da9c04ec8e9ececaa",
+    "result_mean_45_std_8/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_45_std_10/summary.json": "8fcdd2f5f0d70cbabe9400e5611e35a213ca615bf8c49ea9017863d854e372b8",
+    "result_mean_45_std_10/scenarios.csv": "7bf592180a939e77a8bb1aebda27717dd5557f7e8cf16cbf1dd2a8ec35c8e9f3",
+    "result_mean_45_std_10/manifest.json": "d924cdfaed30babdb79c2b125e8c0b9ff26d0f9eddd852c0fc6a897352b537c2",
+    "result_mean_45_std_10/completed.json": "f59d9c60ac6a667a223865c8f161a6a6545900324d9c52d17e4ee6d368002085",
+    "result_mean_45_std_10/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_45_std_12/summary.json": "bcf242543d53756039717451146ef8835dcb70ffbc258c7a04f82c87233d6513",
+    "result_mean_45_std_12/scenarios.csv": "f7f39e77954b1b756b3c99e8d8f842739ae3fb9be8d41adbe17f8173f4000a59",
+    "result_mean_45_std_12/manifest.json": "9f067f86ad94d16a2960d2b6bd09abdf523bf46181b7b10a68e0210be76ca8ec",
+    "result_mean_45_std_12/completed.json": "5ffe3a147ee4d0f4cd2c4e3dd8ca065cd44a39407103a60f1708568a22b053ca",
+    "result_mean_45_std_12/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_45_std_14/summary.json": "5eab0153c78fa75ab349d7f70ab6aebef66c2bb97634f2b74a288a8c0e791fba",
+    "result_mean_45_std_14/scenarios.csv": "fa728db05c86456c70ef68f4733a6372da54724da5a67e6b6cf8fc75410d00f7",
+    "result_mean_45_std_14/manifest.json": "cae0a4734738c9f479d4d9868c6e1c6c5a1a65709ddaa7a07e85d20cbe8a95a9",
+    "result_mean_45_std_14/completed.json": "11bbdacf1b6619788911e255d2012773a9d06fe6024d522626d79693857c4cd7",
+    "result_mean_45_std_14/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_45_std_16/summary.json": "305b3f04cef124ad9f3d91caf6729c2ed21aef47ee6caa34ecf41311fb8e63df",
+    "result_mean_45_std_16/scenarios.csv": "da03f53ffc03f409aad924fbae66c44420d004f0167a153cbec9316b1b549828",
+    "result_mean_45_std_16/manifest.json": "29eda50f37b18e0ae0b3982c8455dfc05982588b7b7340ce2b3be5039f4e7560",
+    "result_mean_45_std_16/completed.json": "1a6951ea286c5db37302e463d69469b460aa927abd4a868a3cbbd3f73eb6feea",
+    "result_mean_45_std_16/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_50_std_8/summary.json": "cf8cbbba800d71e8c94e9542d528cd9d2c64f5a0aea9ea75828856447ed30a6e",
+    "result_mean_50_std_8/scenarios.csv": "8cc02f407c6458c4ca2c9982675fd831728d0f0c923b0104b41db78d66a4cdf3",
+    "result_mean_50_std_8/manifest.json": "d12d3eb8ab655a63d23f141dfd09638a092a295b281ceacdbd2687a67bfaa24d",
+    "result_mean_50_std_8/completed.json": "20140eac1dfa65b8cd0161b133a2ca9f510f3ffccdd514aed3b7a88aecb1be4d",
+    "result_mean_50_std_8/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_50_std_10/summary.json": "d1539a2ac12ff12ac214a463e774ce1f30c96668487df82d723c38c725d5d2a9",
+    "result_mean_50_std_10/scenarios.csv": "00ccdf0645848ebfe1dfd3d998a21ccb7d228d15cfadb48cc59d20e6b4c2a903",
+    "result_mean_50_std_10/manifest.json": "ea9eaf9703cb997318748fe30d282d768d9dc27f15ad28c71d112113a31cafe8",
+    "result_mean_50_std_10/completed.json": "252ab25698c85ecf9cb4a7bef3d927c53c05606d9494374ea940e683e802354e",
+    "result_mean_50_std_10/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_50_std_12/summary.json": "79defe5b5f9ab5980657300863667a4ed1db956f855390693cc972c10ab9004f",
+    "result_mean_50_std_12/scenarios.csv": "946dd5c3ba6026c6ec19b4e02819db6c9418bba8d82b188283387fbd7a2fd946",
+    "result_mean_50_std_12/manifest.json": "f060381871d38ee2a08881d464b4acdb00bf167a21f8cf064c3d91cac8a1cbc2",
+    "result_mean_50_std_12/completed.json": "5ada5011745adc2a96a04df6239f2dc3b3c86b10e5cbf037b8076a7b729d3903",
+    "result_mean_50_std_12/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_50_std_14/summary.json": "ebe5119f44ed26dbbee24fd7d73d44e3eafddbcc7a36bfc99575fcd9f273c884",
+    "result_mean_50_std_14/scenarios.csv": "8e5df6f6bbcf4eda2c8be01c90ca227d7b5886766a9017d2b041223f62b4afba",
+    "result_mean_50_std_14/manifest.json": "4b2985105af9fb8d0324547e4690f6ea27cb442dd3f97bdc5c2dfdae5301254a",
+    "result_mean_50_std_14/completed.json": "ae1de9f738af9f06f5acb8e97a2f1fce6453636224bfef6988553b32e22ded77",
+    "result_mean_50_std_14/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128",
+    "result_mean_50_std_16/summary.json": "f6d7907618dcf42ae57456466dd5288e65515753138244fe746be2153cd403fc",
+    "result_mean_50_std_16/scenarios.csv": "d813d0cf51ac2f2562d6fe8c7e5a2e7934358eef997a4207230598ad6f676162",
+    "result_mean_50_std_16/manifest.json": "ece1ee1438b06e8b31f2b383bcd690511241f71b736b75bfb9f4ed2dbbb4abed",
+    "result_mean_50_std_16/completed.json": "5453b8df783367cdfb40d125952c5053efb633b9ce40462822a835cb8d980b0e",
+    "result_mean_50_std_16/scene_identities.json": "4c95856b34132af7af17bbb5ab031f278f9bb139bb6409b9651b195ca1acf128"
+  },
+  "mcs_cost_total_plot_before_normalization": {
+    "values_by_deviation": {
+      "8": [
+        285.37614262007486,
+        354.41550727340467,
+        419.98960214996185,
+        472.24736491704977,
+        530.5714992487577
+      ],
+      "10": [
+        298.20899019295183,
+        348.6873970612935,
+        401.93134210041336,
+        455.296856542842,
+        516.7693940686239
+      ],
+      "12": [
+        311.63093738923703,
+        349.04790706072765,
+        392.02395728671405,
+        446.9480612575639,
+        504.38640165994747
+      ],
+      "14": [
+        323.13443031297885,
+        353.2064455209597,
+        392.86183486489904,
+        435.2205066095174,
+        488.82959830529967
+      ],
+      "16": [
+        340.8535566804528,
+        363.04289501894186,
+        395.58724454156584,
+        435.77604348812775,
+        475.912825909057
+      ]
+    },
+    "files": {
+      "mcs_cost_vs_mean_electricity.png": "07917829fbb1af5e8b6be837330fce220247829fb0d47ce6ae3d0595dff9e8f6",
+      "mcs_cost_vs_mean_electricity.svg": "c14fd593b78ac62497443e10f7aa034d888b64741a625c5ff44d55a7062ea9e8"
+    },
+    "ylabel": "Total MCS movement cost (CNY)"
+  },
+  "mcs_cost_postprocessing": {
+    "source": "average_mcs_cost.py",
+    "source_sha256": "6cc59fef9e4ac1e2a52da3ddd87c7916b6c4a9e70bf33e29b1b7b0b78b4b6723",
+    "normalization": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+    "original_cell_data_unchanged": true
+  }
+}

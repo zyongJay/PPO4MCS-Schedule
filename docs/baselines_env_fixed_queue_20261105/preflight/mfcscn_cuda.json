@@ -1,0 +1,140 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-06T15:50:37+08:00",
+  "key": "mfcscn",
+  "device": "cuda",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_startup_gpu_20261105_234449/ppo",
+  "episodes": 2,
+  "steps_per_episode": 16,
+  "actual_optimizer_update": true,
+  "checkpoint_saved_and_loaded": true,
+  "model_identity_verified": true,
+  "source_hashes_verified": true,
+  "initial_energy_and_tracks_preserved": true,
+  "world_checks": [
+    {
+      "event": "init",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 43,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 43,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    }
+  ],
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "experiments.baselines.mfcscn.train",
+    "--device",
+    "cuda",
+    "--output-dir",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_startup_gpu_20261105_234449/ppo",
+    "--model",
+    "mfcscn",
+    "--episodes",
+    "2",
+    "--seed",
+    "42",
+    "--max-steps",
+    "16",
+    "--episodes-per-update",
+    "1",
+    "--epochs",
+    "1",
+    "--minibatch",
+    "32",
+    "--microbatch",
+    "16",
+    "--actor-lr",
+    "0.0003",
+    "--critic-lr",
+    "0.0005",
+    "--gamma",
+    "0.99",
+    "--gae-lambda",
+    "0.95",
+    "--success-gamma",
+    "0.99",
+    "--success-coef",
+    "0.0",
+    "--auxiliary-objective",
+    "none",
+    "--utility-scale",
+    "1.0",
+    "--utility-huber-delta",
+    "1.0",
+    "--clip",
+    "0.2",
+    "--entropy-coef",
+    "0.01",
+    "--max-grad-norm",
+    "0.5",
+    "--eval-every",
+    "1",
+    "--eval-seed",
+    "4000",
+    "--eval-count",
+    "1",
+    "--checkpoint-every",
+    "1",
+    "--torch-threads",
+    "1",
+    "--forecaster",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/forecaster"
+  ],
+  "smoke_weights_reused": false
+}

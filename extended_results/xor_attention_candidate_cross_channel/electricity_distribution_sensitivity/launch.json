@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-11-03T20:48:24+08:00",
+  "unit": "ppo-xor-best880-energy-20261103-204824.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-xor-best880-energy-20261103-204824",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=15",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/run.py",
+    "--workers",
+    "2"
+  ],
+  "status": "MainPID=4054926\nExecMainStatus=0\nActiveState=active\nSubState=running\n",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/suite.log",
+  "checkpoint_episode": 880,
+  "counts": {
+    "ev": 300,
+    "mcs": 10,
+    "fcs": 5
+  },
+  "cells": 25,
+  "scenarios": 2500,
+  "workers": 2,
+  "device": "cpu",
+  "automatic_followup": false
+}

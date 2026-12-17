@@ -1,0 +1,14 @@
+{
+  "completed_at": "2026-11-06T19:23:42+08:00",
+  "checkpoints": 8,
+  "scenarios_per_checkpoint": 100,
+  "total_scenarios": 800,
+  "files_sha256": {
+    "summary.csv": "fca39569a2d889c6939bc1d6daf8590c51fc849c4288004d1b7bfd1c0fae1b92",
+    "summary.json": "d3ba40ac69fe5c816f9683cfc172c477f81be2e2d6da136bb6fdf0334ecb67a9",
+    "scenarios.csv": "225eca847ab6fbddc8040d8ff4ee1bb2f255ae29f06d347f9390f82a2125ee27",
+    "latest_minus_best.csv": "9ad9244763b557d65a5e5fe3baf0cf02cae179571c5c57827c89d05e883b237e",
+    "provenance.json": "7f661ad98d3bef5264092a9edd40b2940112b86dacfaa56a07ec49fddc8802a8",
+    "REPORT.md": "eb81c29c2ffd8e5b451f8d6011956578770de838f0b096cdb29dfec19b3b0f8f"
+  }
+}

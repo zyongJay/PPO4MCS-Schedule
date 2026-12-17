@@ -1,0 +1,19 @@
+{
+  "stage": "formal_training",
+  "entropy_coef": 0.1,
+  "pid": 1714362,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/run_training.py",
+    "--entropy-coef",
+    "0.1",
+    "--device",
+    "cuda"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/runs/entropy_coef_0.1/formal_training.log",
+  "started_at": "2026-11-07T17:09:35+08:00",
+  "returncode": 0,
+  "finished_at": "2026-11-07T19:29:17+08:00"
+}

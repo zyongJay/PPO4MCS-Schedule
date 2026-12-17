@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-10-22T17:36:01.293042+08:00",
+  "unit_tests_passed": 2,
+  "checkpoints": 2,
+  "scenes_per_checkpoint": 100,
+  "steps_per_scene": 200,
+  "initial_scene_references": [
+    "static",
+    "random"
+  ],
+  "max_profit_reconstruction_error": 1.8189894035458565e-12,
+  "summaries_recomputed": true,
+  "individual_cost_parts_saved": false,
+  "training_sources_unchanged": 187,
+  "evaluator_sources_unchanged": 3,
+  "checkpoint_and_dataset_unchanged": true
+}

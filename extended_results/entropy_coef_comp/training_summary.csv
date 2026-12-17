@@ -1,0 +1,5 @@
+entropy_coef,actor_lr,critic_lr,status,episode,best_episode,best_validation_success_rate,best_validation_net_profit,output
+0.1,0.0003,0.0005,completed,1500,640,0.8701726626039071,8205.271866145882,/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.1
+0.05,0.0003,0.0005,completed,1500,240,0.8664449310902111,8164.834083636224,/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.05
+0.005,0.0003,0.0005,completed,1500,400,0.8714400864552236,8205.65251172527,/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.005
+0.001,0.0003,0.0005,completed,1500,240,0.8685373364234248,8166.180842889717,/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.001

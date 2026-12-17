@@ -1,0 +1,21 @@
+{
+  "stage": "gpu_startup_check",
+  "model": "MFCSCN",
+  "started_at": "2026-11-06T01:01:26+08:00",
+  "pid": 2060242,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py",
+    "--key",
+    "mfcscn",
+    "--device",
+    "cuda",
+    "--forecaster",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/forecaster"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/mfcscn/gpu_startup_check.log",
+  "returncode": 1,
+  "finished_at": "2026-11-06T01:01:27+08:00"
+}

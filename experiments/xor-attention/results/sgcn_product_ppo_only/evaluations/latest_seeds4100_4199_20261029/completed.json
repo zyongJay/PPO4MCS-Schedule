@@ -1,0 +1,7 @@
+{
+  "scenarios": 100,
+  "checkpoint_episode": 1500,
+  "initial_worlds_paired": true,
+  "source_data_checkpoint_unchanged": true,
+  "completed_at": "2026-10-29T13:27:49+08:00"
+}

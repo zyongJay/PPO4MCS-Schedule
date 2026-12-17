@@ -1,0 +1,12 @@
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 1, "total": 100, "success": 0.9105691056910569}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 10, "total": 100, "success": 0.9013333333333333}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 20, "total": 100, "success": 0.8722826086956522}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 30, "total": 100, "success": 0.914364640883978}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 40, "total": 100, "success": 0.8986666666666666}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 50, "total": 100, "success": 0.9351351351351351}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 60, "total": 100, "success": 0.9186351706036745}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 70, "total": 100, "success": 0.9108108108108108}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 80, "total": 100, "success": 0.8807588075880759}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 90, "total": 100, "success": 0.903485254691689}
+{"policy": "random", "mcs": 40, "evs": 400, "complete": 100, "total": 100, "success": 0.8835978835978836}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/Random/result_5_40_400

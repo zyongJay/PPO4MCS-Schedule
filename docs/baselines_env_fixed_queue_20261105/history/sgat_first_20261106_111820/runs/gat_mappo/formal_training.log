@@ -1,0 +1,1 @@
+START {"model": "gat_mappo", "device": "cuda", "first_episode": 1, "target": 1500, "auxiliary_objective": "none"}

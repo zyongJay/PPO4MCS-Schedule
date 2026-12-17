@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-11-07T17:10:19+08:00",
+  "formal_pid": 1714362,
+  "current_entropy_coef": 0.1,
+  "target_per_run": 1500,
+  "order": [
+    0.1,
+    0.05,
+    0.005,
+    0.001
+  ],
+  "device": "cuda",
+  "actor_lr": 0.0003,
+  "critic_lr": 0.0005,
+  "layers": 2,
+  "four_cpu_smoke_checks_passed": true,
+  "first_gpu_smoke_passed": true,
+  "formal_config_verified": true,
+  "replay_enforcement": "advisory_user_requested",
+  "source_hashes_verified": true
+}

@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "finished_at": "2026-11-06T18:50:55.551806+08:00",
+  "latest_test_output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505/evaluations/fixed100_latest1500_envfixed_20261106_184726",
+  "comparison_output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/env_fixed_sgat_xorsgat_fixed100_20261106_184726"
+}

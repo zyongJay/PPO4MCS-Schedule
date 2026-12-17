@@ -1,0 +1,33 @@
+{
+  "started_at": "2026-11-03T20:14:29+08:00",
+  "unit": "ppo-extended-best880-20261103-201429.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-extended-best880-20261103-201429",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/suite_best880.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/run_best880.py",
+    "--workers",
+    "2"
+  ],
+  "status": "MainPID=4027716\nExecMainStatus=0\nActiveState=active\nSubState=running\n",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/suite_best880.log",
+  "checkpoint_episode": 880,
+  "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+  "workers": 2,
+  "cells": 60,
+  "scenarios": 6000,
+  "device": "cpu",
+  "automatic_followup": false
+}

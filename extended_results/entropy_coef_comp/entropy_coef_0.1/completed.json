@@ -1,0 +1,11 @@
+{
+  "episode": 1500,
+  "updates": 188,
+  "selection": {
+    "max_success": 0.8701726626039071,
+    "selected_success": 0.8701726626039071,
+    "selected_profit": 8205.271866145882,
+    "selected_episode": 640
+  },
+  "completed_at": "2026-11-07T19:29:17.582568+08:00"
+}

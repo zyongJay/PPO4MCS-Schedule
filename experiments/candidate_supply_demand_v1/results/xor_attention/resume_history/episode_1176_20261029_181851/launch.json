@@ -1,0 +1,29 @@
+{
+  "unit": "ppo-candidate-supply-demand-resume1500-20261029-181851.service",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention",
+  "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention/checkpoints/resume_episode_1176_numeric_guard_v1.pt",
+  "archive": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention.stdout.log",
+  "status": "MainPID=2490839\nExecMainStatus=0\nActiveState=active\nSubState=running\nInvocationID=eba4928944484e9e9fe21ad18c2c30b4\n",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-candidate-supply-demand-resume1500-20261029-181851",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/train.py",
+    "--device",
+    "cuda",
+    "--episodes",
+    "1500",
+    "--resume",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention/checkpoints/resume_episode_1176_numeric_guard_v1.pt"
+  ],
+  "automatic_followup": false
+}

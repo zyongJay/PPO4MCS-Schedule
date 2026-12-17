@@ -1,0 +1,5 @@
+START {"first_episode": 1489, "target": 1500, "device": "cuda", "model": "product_attention_candidate_cross_channel", "auxiliary": "none"}
+UPDATE {"episode": 1496, "reward": 6.676843320128924, "success": 0.8418575808249722, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 936.0}
+VALIDATION {"local_return_per_mcs": 6.687991030879843, "charge_success_rate": 0.8647489815043433, "total_ev_charging_net_profit": 8099.775540622808, "avg_ev_charging_delay_min": 5.8180885389778005, "mcs_success_events": 156.6875, "fcs_success_events": 98.3125, "indirect_fcs_credit_events": 0.4375, "episode": 1500, "scenario_count": 16}
+UPDATE {"episode": 1500, "reward": 7.253338914739558, "success": 0.8516666666666667, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 936.0}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505

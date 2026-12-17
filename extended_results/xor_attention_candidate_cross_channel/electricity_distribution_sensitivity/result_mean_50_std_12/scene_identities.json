@@ -1,0 +1,502 @@
+[
+  {
+    "scenario_seed": 4100,
+    "exogenous_sha256": "6d26b73333c102e978ce40f91ec9596a33fe7bd91d5afa7ce7103d1ce3d2e82d",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4101,
+    "exogenous_sha256": "494fefeeacba688c8ac0d85a35d6edc5992619edfae811b3549f7c403edbbaf9",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4102,
+    "exogenous_sha256": "62a6598d6ec4264f0db461cf7c3c5877068a733ac662e1600096ca22c8d6de88",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4103,
+    "exogenous_sha256": "67e4d183a985aaec5306d621d6a891b54472f5d678e09b1c5210092dace412a8",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4104,
+    "exogenous_sha256": "b3e40351276580dfaa64b4a866c81f7ea71a036eb1455d42691bc126ffbae122",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4105,
+    "exogenous_sha256": "907493a9ea61a3f632c0daff00f6cb3d07ffa5ddda2baf95890f15b8dd14f58e",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4106,
+    "exogenous_sha256": "cad3a51e2dfdd6d7dd6a34cfcd4c7419c9b64cc4e26cf9b2d93eff0f10c2042a",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4107,
+    "exogenous_sha256": "1cdc4c0f40dcc1382bc901504dddd9ff394f615768fde814bf2ab1ae6ff12d8f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4108,
+    "exogenous_sha256": "96df384356eb41bd7c1d5514519a87f39d2908a5f964c2fb46b041a7ac877e38",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4109,
+    "exogenous_sha256": "096851cc7d7854fe8b70e715698a0a61e4557c7814e806a2087f17e6f0e6c411",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4110,
+    "exogenous_sha256": "6372345752321f440f8d8740be2833eeeebc50f6a57aee64dd532d43ac565087",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4111,
+    "exogenous_sha256": "bf79fe436a047e8db05c5f7099b8395594913ba0f37a0dabd13df270488cd457",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4112,
+    "exogenous_sha256": "8417097f39ad326f9173800126706069be4cb919d3cb851649f8ef7fee5c3453",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4113,
+    "exogenous_sha256": "c83deef11e594542dbe57f40bb14e0d82484567104c1c63e8200b475c65d37bb",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4114,
+    "exogenous_sha256": "01b88e2fa39b871baa68e00879df3cf9fcc2d7d0b1701f462c16932e79e7322b",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4115,
+    "exogenous_sha256": "8ce35962f801a1e8b0c190c9eafd8af0919bc80732d236fe4f8d303afb36ec99",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4116,
+    "exogenous_sha256": "45d615b1236b9bd84fe4a2dbb1722300db2cd994cfb928d3d8605a5188ee235d",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4117,
+    "exogenous_sha256": "a50a4d6a40e198af92cdec9ad892aeb55c2c4b29e7d38c06daa72a9ca85f4134",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4118,
+    "exogenous_sha256": "9969ce4089a774e93135d928f0e6504072b4228c1920a1e8678cd48db145d228",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4119,
+    "exogenous_sha256": "f5a3a4d3f01a96d23716b6974481f4dda4dad73b3c205b11b66569dd73d59e0b",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4120,
+    "exogenous_sha256": "55eff4e3b02bc2f8892737a5e71dfe83ed5aff80a903bfb316a6040ee798b6e5",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4121,
+    "exogenous_sha256": "c4aa0dc9285c759b5e9e91031a49dad99826156de0b2843d7d5b544c7812adfe",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4122,
+    "exogenous_sha256": "1eb9ffb86c278f2376edecc7e3ca153f18865984619a6b7c998f425706ae8619",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4123,
+    "exogenous_sha256": "10c5ef8235f3f4c0c77b931a43323b62d103c2fd476237b8c1f95e87b1114968",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4124,
+    "exogenous_sha256": "6cb3d9d3a5bf7bcc976d1eef350be48f04361ff8b6d3b2ce553c02a23bdd3def",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4125,
+    "exogenous_sha256": "432849bfc2a0f4140feb084481834667e41cacd1e58ba15d4093e0f53fb22750",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4126,
+    "exogenous_sha256": "c389e717babbae7aa049f2fb9f9a74d14cb2aeb1f584ab81559b9bf103097d65",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4127,
+    "exogenous_sha256": "b258b66f6a418c6979af41e0b5aa0ef790715c12d671fe2baf5a5a3fea5a25f8",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4128,
+    "exogenous_sha256": "f907e47fe372b4be9ebc0902c8ce573be50262b4c71dbec4e5ecf8390d7047d3",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4129,
+    "exogenous_sha256": "407c74a301842d238c1934033a4f1a7c362cdf748bc10954ab2bf6ac63c07238",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4130,
+    "exogenous_sha256": "436cae3cd25982b1c6fab013a3b05a7e3d8ac4a47d6a75971e8f266dc771dc44",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4131,
+    "exogenous_sha256": "8ea0dda266e827a573ca4ac5dd0711a37ca57ee293fa8da80702c291aa3a7bd5",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4132,
+    "exogenous_sha256": "85c5d5b9dd7b5d7f61f373110e2ac17e16e15d2b030d750b2493bcf8ec8e9481",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4133,
+    "exogenous_sha256": "a2389bd6e25c0e8adbac381facd5b2b05e21bfb5c40a79b42db7761b818acce8",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4134,
+    "exogenous_sha256": "dacbc2dca8bfbab50cb9fcd1a0a7e13ca29713291f06f604aef8328a15c06bed",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4135,
+    "exogenous_sha256": "554bb256d141bcc990663116cc2d5d0d0fd5d26ec7bbf6e4e0bcc01a5a48ee69",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4136,
+    "exogenous_sha256": "b14191f8d4d74a4426468bcb41105591d97a2edc93bd31d6ba1faa82ce0c672b",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4137,
+    "exogenous_sha256": "44195b681129295c49ef983ffa2dbf037094bab6a54e31fce73b74be4cf67a29",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4138,
+    "exogenous_sha256": "b90c6a1da2d8951eed92e8b063935554ac04a0a1caf80163799b1d381b9c93e7",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4139,
+    "exogenous_sha256": "170b771db5ca2325b4b7e95fe20763330db54b905c18d219d1571901d6319b5b",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4140,
+    "exogenous_sha256": "14ccb9907b09a492a774cf8d617ccdc2baab0759d3e765d55cdc42a70f23777c",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4141,
+    "exogenous_sha256": "73c18437d2d4880fbe210c4e35f026a9ad1339666f85fb635e37e3b09091bda5",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4142,
+    "exogenous_sha256": "3074253af15502de657b536b2c2bd0d486bdfd75a26e49091d1fb6698d85fc96",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4143,
+    "exogenous_sha256": "29a9118f78ab1a614ad135162d632d6503af23a442844c4072431b7d40ff6d22",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4144,
+    "exogenous_sha256": "d9a1ed95969eaf19bdbdb49c58afc85ae774848e303499f10ba86441a7347f1d",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4145,
+    "exogenous_sha256": "fde0c90d2eea9e6e859d521962aad5d231b9b865a524a8993ff10a5cd0d4b2c0",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4146,
+    "exogenous_sha256": "1460f4d006582e890d5138ecde2827a81c7db72d977354d58effa59386516548",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4147,
+    "exogenous_sha256": "a00fd6eaf9bafd9e03440b885b4aa5cc46f3abf46e71e271291a8b026b696acc",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4148,
+    "exogenous_sha256": "d79c6b53d9f07e7b684bf905e3ca6d3b0a6839020b6eaa612b1e9c02e3d8e630",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4149,
+    "exogenous_sha256": "220fed47991dba42b6393be05c950a82bfe39592f5fbc362bb558a8345de4831",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4150,
+    "exogenous_sha256": "a0d84f0cab9c1a3a1aa3cd331615934005024016a44a37245d7423c421e0bdfd",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4151,
+    "exogenous_sha256": "b6cf7e7f0ff53018a9e756df243913a24757f5f5a47488399d873cbc70f192aa",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4152,
+    "exogenous_sha256": "df485908aed7c417a7e8b79c689daa4a265dce4f8fb9b84702ca46d6f45a1ebb",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4153,
+    "exogenous_sha256": "d9e07f88287ebf854dc3d59fd27d0834a98ef1df332934c469202174bdf94f66",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4154,
+    "exogenous_sha256": "45ed0001be15c273ec868df55d2a11ea4985aa58b814f9f55aa93fa7624f50ed",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4155,
+    "exogenous_sha256": "c25033c0b7dd99c6b38c48177cf12ab528c1476a0b93da698b07cb1ffdd42b85",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4156,
+    "exogenous_sha256": "609bf598152c2b0fdc41fb558cb2ac4ba2074978efafff4a2808913ffe902371",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4157,
+    "exogenous_sha256": "98b33619289b8c588fa627ec3c286608c62f5aa6aba232d5d11d7e59143cb73f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4158,
+    "exogenous_sha256": "b4151dc82274cad07ccd2b6f7db6ac16653ee1850eac10d34a795737a188a601",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4159,
+    "exogenous_sha256": "da5481c2657c24c26910fd43f3318fb85bde6376607f1d7e667f1cb511fb6b4f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4160,
+    "exogenous_sha256": "517da09932d46db917c247f497d52e145211e61b4863675616fefe5829c3969f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4161,
+    "exogenous_sha256": "316af64a12254a18e0a1f98b6d7f94124609a08ebec08437fed90ca42a1dd1a5",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4162,
+    "exogenous_sha256": "6a304996c8559f0203393323b3d80798d148c1013a5af1e102fd990173d6ebd6",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4163,
+    "exogenous_sha256": "5f76773f3562efc2360770e3d904c57ddeed68804afe7915df9321fe2b82518a",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4164,
+    "exogenous_sha256": "cdac65bd9d7a2ac9cf1cc25a831d2fb12f195dae2eaa5e47b440b92f5c6fef7f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4165,
+    "exogenous_sha256": "77af041095908c2b7f7352c5123f62c03c47b1f7b2150d7e9bd8406ea10e371d",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4166,
+    "exogenous_sha256": "b3b0b2736a2cd4a0eec1a571924cc1236dc3fb720b6a3eece7088bb37e6f12d1",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4167,
+    "exogenous_sha256": "933b77e872df2b4d302bd5888eb158c5f312c2c4e54d398013cde184de885be6",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4168,
+    "exogenous_sha256": "d3a0e4f6218d93a0c572a84a532be0faf92a62ff15ad6d2f493c15207eedc62e",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4169,
+    "exogenous_sha256": "5b7cb906110c5c8d695481e6b4f51d77b5085999ca83d15b26f376a4138b0473",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4170,
+    "exogenous_sha256": "8626e84524b034e1136535bf2d29db5ab40003b45569df18e6a49840183f473d",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4171,
+    "exogenous_sha256": "bdc6f96c9b852147b70bee8d9257c0b07f9ba0cfc5812723a097488359af4856",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4172,
+    "exogenous_sha256": "f2cadb7905bb90f79a176383e9dabb34f93cb794c9aba1dea39d7e7c4a138ea4",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4173,
+    "exogenous_sha256": "30470d76259a57e187729e8700982ef3c806e82b74d0f6f29616b53140334340",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4174,
+    "exogenous_sha256": "5c70cae011c609ac9aec57734f512b9857f8c6b79c62f476755e803913c2e49b",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4175,
+    "exogenous_sha256": "df2c684a9f9f6b43fd6a7255a92ef550ac54d571b5ebca1ea553744d07ce46e3",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4176,
+    "exogenous_sha256": "b2f56dc71a4824297d9e4ae4d10351841187b96d0942f8e964fcd989c1fb5ab3",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4177,
+    "exogenous_sha256": "04b7acebf9272e54179de663434e536005d10d94a4041f595f2687c8fa0c69af",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4178,
+    "exogenous_sha256": "7b32e9407efe3d6a98bba614ce19b0ab56fb0aee8cdff7c558df611c0fc9d5d3",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4179,
+    "exogenous_sha256": "690b4e53f01002d70843b428c1a610f77f7d632014d1fbc569ede2bf7828907f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4180,
+    "exogenous_sha256": "297b9abe8b4325891635e3f835e36eca77cf0bf9a82e1a20f6694efc4e4712c0",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4181,
+    "exogenous_sha256": "04f506cd96f7a1913168853e3db9d00ec0749a0e0941b435e7c5f869ae22961e",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4182,
+    "exogenous_sha256": "e50dec23d91d735df4219f820b321e9b846702a8c54f0f115440b2d4e5e92ec1",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4183,
+    "exogenous_sha256": "3fb2a7f583b9c3932e7b55097b501cda97e981eaf84e1b236390df95d8812f66",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4184,
+    "exogenous_sha256": "67da179f966a7257e4c18f4e643d1779edf156d1d88d049eb812a55d933cb4d5",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4185,
+    "exogenous_sha256": "bc955891dce994ca933ca99a94bc5f591397d3c6605f686930a2b856e07fec71",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4186,
+    "exogenous_sha256": "21fb5e5c015c46b651203702dfda6182a51d8e0ea59ecb9fc12e759dfa4dd362",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4187,
+    "exogenous_sha256": "cf4db31cc03b66f62008ac1e514154d258d11ae44a0ac48dcd056c1f777959d3",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4188,
+    "exogenous_sha256": "785c2b06118e171ddfbf307937dfbefe7027eb2a6e41435a38716c39cc9f7185",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4189,
+    "exogenous_sha256": "9893b7580de67d887474f3050a3a0adace0956cd5637bf14cccc82c403805a3f",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4190,
+    "exogenous_sha256": "46c71fd8fc21089db2e6e80096295b470ed13e111c2a08496a1ae1386b4d3f93",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4191,
+    "exogenous_sha256": "eec7b65759d67555ecf27e9d97cd1f077ccee7fb687e64ed26237c69460b81b0",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4192,
+    "exogenous_sha256": "e92955ab35b1987512c03e860b27e9a68b0cffb1dace4328f5500185e6041ef2",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4193,
+    "exogenous_sha256": "21b44b54043038e36aa39dc22b32c2d324a758d0f0d088b0369e4cde2ae047b1",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4194,
+    "exogenous_sha256": "341792309e736298be3a1ce79e9c45236013d2fd61e3bc5274935ed5a25e4990",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4195,
+    "exogenous_sha256": "772dc7fd7ca73b38ac1f101dc66ebdb3670775a17cdab7172715271087fe046a",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4196,
+    "exogenous_sha256": "c5ac10e24840ead10f2c4e1a74737984e44f37be270e224b7b99bc5f6ff0c76c",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4197,
+    "exogenous_sha256": "654a320c9089d2e10ddc276aefc90ec15cf1470f46aa4e0d60752a6209711cd6",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4198,
+    "exogenous_sha256": "5feed7b16aa83b3489a1fe5dd65dd7e4ad2c15ac46584b886e95639e37419c83",
+    "paired_standard_normal_samples": true
+  },
+  {
+    "scenario_seed": 4199,
+    "exogenous_sha256": "bd19e3f210e544c1aa79df38c2559a7ea1262ab8454e888431702e5895824ba4",
+    "paired_standard_normal_samples": true
+  }
+]

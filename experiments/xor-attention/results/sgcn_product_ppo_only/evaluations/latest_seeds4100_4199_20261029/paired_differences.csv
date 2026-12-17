@@ -1,0 +1,17 @@
+contrast,metric,mean,low,high
+product-XOR,charge_success_rate,-0.0015322705089823097,-0.005106440117557074,0.0020980991667102203
+product-XOR,total_ev_charging_net_profit,40.40552951049338,-2.5394649918583,83.59766387830994
+product-XOR,avg_ev_charging_delay_min,0.07571685818939462,-0.005918623587703123,0.15811976714034814
+product-XOR,avg_mcs_idle_time_min,10.235,6.624625,13.835125
+product-XOR,avg_fcs_idle_time_min,-4.59,-8.89025,-0.39
+product-XOR,mcs_cost,-12.304241206451627,-17.6728835192363,-6.9112478566786475
+product-XOR,mcs_ev_charging_profit,-92.8694259564466,-124.25711920188387,-61.71158273388352
+product-XOR,fcs_ev_charging_profit,121.36663419501492,68.16224921496597,174.26861319917558
+product-XOR,mcs_nonservice_movement_cost,-11.908321271925074,-17.33941932072688,-6.415359037533632
+product-XOR,success_count,-0.41,-1.41,0.6
+product-XOR,failure_count,0.41,-0.61,1.41
+product-XOR,no_outcome_count,0.0,-0.03,0.03
+product-XOR,mcs_success_count,-2.58,-3.71,-1.46
+product-XOR,fcs_success_count,2.17,0.93,3.4
+product-XOR,active_unresolved_count,0.0,-0.03,0.03
+product-XOR,normal_ev_count,0.0,0.0,0.0

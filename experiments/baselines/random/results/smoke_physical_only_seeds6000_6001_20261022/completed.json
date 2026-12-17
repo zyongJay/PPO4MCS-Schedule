@@ -1,0 +1,18 @@
+{
+  "policy": "random",
+  "scenarios": 2,
+  "evaluations_complete": true,
+  "sources_unchanged": true,
+  "graph_construction": false,
+  "neural_forward": false,
+  "observations_constructed": false,
+  "reward_computation": false,
+  "learning_records": false,
+  "completed_at": "2026-10-22T12:54:55+08:00",
+  "files_sha256": {
+    "manifest.json": "31bac203aa1084d75d27f00fccc5197c2b582c13430bee3195cdfd31ed928d72",
+    "scenarios.csv": "944f73f2cc935de5a4384ba3f3824312836d2ca756eb9e421bf325e89bb8ea8b",
+    "summary.csv": "115a3c5cf5c7e1cfd802ba02d65c7dac0b8ea9a60bf372657562979231c45a14",
+    "summary.json": "2e4857456945032f0669d031dc55d73ff0a112058fe4244755085b8706e7c994"
+  }
+}

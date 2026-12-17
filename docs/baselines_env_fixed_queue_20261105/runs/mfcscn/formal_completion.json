@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-06T17:27:36+08:00",
+  "episode": 1500,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+  "selection": {
+    "max_success": 0.8092374937337732,
+    "selected_success": 0.8092374937337732,
+    "selected_profit": 7515.0769733824345,
+    "selected_episode": 1360
+  },
+  "historical_files_preserved": true
+}

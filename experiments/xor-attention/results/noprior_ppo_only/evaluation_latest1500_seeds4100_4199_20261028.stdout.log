@@ -1,0 +1,23 @@
+{
+  "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/noprior_ppo_only/checkpoints/latest_model.pt",
+  "episode": 1500,
+  "best_latest_identical": true,
+  "fixed_seeds": [
+    4100,
+    4199
+  ],
+  "scenarios": 100
+}
+PARITY {"model": "ppo_only", "seed": 4100, "steps": 200, "decisions": 1164, "inputs_actions_physics_equal": true}
+{"policy": "ppo_only", "complete": 1, "total": 100, "seed": 4100, "success": 0.8357664233576643, "net_profit": 7756.958870261508}
+{"policy": "ppo_only", "complete": 10, "total": 100, "seed": 4109, "success": 0.833922261484099, "net_profit": 7796.413585475975}
+{"policy": "ppo_only", "complete": 20, "total": 100, "seed": 4119, "success": 0.8178571428571428, "net_profit": 6712.019187415961}
+{"policy": "ppo_only", "complete": 30, "total": 100, "seed": 4129, "success": 0.8088235294117647, "net_profit": 7251.556838872754}
+{"policy": "ppo_only", "complete": 40, "total": 100, "seed": 4139, "success": 0.8535714285714285, "net_profit": 7589.497076432332}
+{"policy": "ppo_only", "complete": 50, "total": 100, "seed": 4149, "success": 0.8861209964412812, "net_profit": 8351.524916858649}
+{"policy": "ppo_only", "complete": 60, "total": 100, "seed": 4159, "success": 0.8794326241134752, "net_profit": 7996.933593525061}
+{"policy": "ppo_only", "complete": 70, "total": 100, "seed": 4169, "success": 0.8561151079136691, "net_profit": 7617.584251195711}
+{"policy": "ppo_only", "complete": 80, "total": 100, "seed": 4179, "success": 0.8093525179856115, "net_profit": 7036.01491798546}
+{"policy": "ppo_only", "complete": 90, "total": 100, "seed": 4189, "success": 0.8362989323843416, "net_profit": 7779.214044125785}
+{"policy": "ppo_only", "complete": 100, "total": 100, "seed": 4199, "success": 0.9042553191489362, "net_profit": 8718.366696062993}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/noprior_ppo_only/evaluations/latest_seeds4100_4199_20261028

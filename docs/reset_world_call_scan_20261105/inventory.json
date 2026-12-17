@@ -1,0 +1,3488 @@
+{
+  "counts": {
+    "current_files": 17,
+    "current_call_sites": 13,
+    "frozen_files": 485,
+    "frozen_call_sites": 399
+  },
+  "calls": [
+    {
+      "path": "demo/centralized_env.py",
+      "line": 116,
+      "category": "current",
+      "code": "self.world.reset_world()",
+      "kind": "runtime_entry"
+    },
+    {
+      "path": "demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "current",
+      "code": "self.world.reset_world()",
+      "kind": "runtime_entry"
+    },
+    {
+      "path": "demo/test_verify_world_reset.py",
+      "line": 118,
+      "category": "current",
+      "code": "world.reset_world()",
+      "kind": "test_or_diagnostic"
+    },
+    {
+      "path": "demo/test_verify_world_reset.py",
+      "line": 133,
+      "category": "current",
+      "code": "world.reset_world()",
+      "kind": "test_or_diagnostic"
+    },
+    {
+      "path": "docs/reset_track_audit_20261105/historical_source/8ef562d/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "docs/reset_track_audit_20261105/historical_source/ef0052d/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "docs/reset_track_audit_20261105/reproduce.py",
+      "line": 83,
+      "category": "current",
+      "code": "instance.reset_world()",
+      "kind": "test_or_diagnostic"
+    },
+    {
+      "path": "docs/reset_track_fix_20261105/before/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "docs/reset_track_fix_20261105/before/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "docs/reset_track_fix_20261105/before/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "current",
+      "code": "self.world.reset_world()",
+      "kind": "runtime_entry"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "current",
+      "code": "world.reset_world()",
+      "kind": "runtime_entry"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/continuous/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/forecast_data/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/forecaster/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/resumed/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/forecaster/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/forecast_data/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/forecaster/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/forecaster/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecast_data/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecaster/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/ppo/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/continuous/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/continuous_final/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery_final/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/forecaster/source_snapshot/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "current",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "runtime_entry"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_geometry/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_geometry/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_ppo_only/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_ppo_only/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_utility/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_utility/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_utility/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_utility/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_utility/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/withprior_ppo_only/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xor-attention/results/withprior_ppo_only/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "current",
+      "code": "super().reset_world()",
+      "kind": "evaluation_wrapper"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/rule_baselines/paired_world.py",
+      "line": 37,
+      "category": "current",
+      "code": "with reference_generation(): super().reset_world()",
+      "kind": "evaluation_wrapper"
+    },
+    {
+      "path": "extended_results/rule_baselines/source_snapshot/paired_world.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "with reference_generation(): super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/best880_source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/world_adapter.py",
+      "line": 22,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/world_adapter.py",
+      "line": 22,
+      "category": "current",
+      "code": "super().reset_world()",
+      "kind": "evaluation_wrapper"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/ev_extension/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "current",
+      "code": "super().reset_world()",
+      "kind": "evaluation_wrapper"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/mcs_extension/source_snapshot/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/centralized_env.py",
+      "line": 116,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/collect_v15_xorsgcn.py",
+      "line": 37,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/environment.py",
+      "line": 27,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/common/environment.py",
+      "line": 90,
+      "category": "frozen",
+      "code": "self.world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/mfcscn/environment/engine.py",
+      "line": 51,
+      "category": "frozen",
+      "code": "world.reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/nodeonly/environment.py",
+      "line": 20,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/local_outcome_v1/lo_env.py",
+      "line": 71,
+      "category": "frozen",
+      "code": "self.world.reset_world(); self.world.obs_builder.invalidate()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/local_outcome_v1/test_local.py",
+      "line": 316,
+      "category": "frozen",
+      "code": "baseline.reset_world(); baseline.match_and_get_neibor()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 138,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/analysis_environment_changes/compare.py",
+      "line": 105,
+      "category": "current",
+      "code": "self.reset_world()",
+      "kind": "test_or_diagnostic"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/waiting_limit_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 52,
+      "category": "frozen",
+      "code": "super().reset_world()",
+      "kind": "frozen_snapshot_or_backup"
+    }
+  ],
+  "definitions": [
+    {
+      "path": "demo/world.py",
+      "line": 180,
+      "category": "current"
+    },
+    {
+      "path": "docs/reset_track_audit_20261105/historical_source/8ef562d/world.py",
+      "line": 176,
+      "category": "frozen"
+    },
+    {
+      "path": "docs/reset_track_audit_20261105/historical_source/ef0052d/world.py",
+      "line": 176,
+      "category": "frozen"
+    },
+    {
+      "path": "docs/reset_track_fix_20261105/before/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/handcrafted/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "current"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/continuous/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/forecast_data/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/forecaster/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_20261027/resumed/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/forecaster/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/forecast_data/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/forecaster/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/forecaster/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/full_training/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecast_data/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecaster/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/ppo/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/continuous/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/continuous_final/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery_final/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/results/static_review_20261027/forecaster/source_snapshot/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xor-attention/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xor-attention/results/noprior_utility/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/Static/metrics_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "current"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/evaluation_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/rule_baselines/paired_world.py",
+      "line": 34,
+      "category": "current"
+    },
+    {
+      "path": "extended_results/rule_baselines/source_snapshot/paired_world.py",
+      "line": 34,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/best880_source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/world_adapter.py",
+      "line": 17,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/world_adapter.py",
+      "line": 17,
+      "category": "current"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/ev_extension/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "current"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/mcs_extension/source_snapshot/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py",
+      "line": 180,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/evaluation_v2/loaders.py",
+      "line": 136,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    },
+    {
+      "path": "extended_results/xor_attention_candidate_cross_channel/waiting_limit_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py",
+      "line": 47,
+      "category": "frozen"
+    }
+  ],
+  "parse_errors": [],
+  "scope": {
+    "root": "/srv/AI_projects/zyongjay/PPO_v10",
+    "date": "2026-11-05",
+    "method": "rg --no-ignore --hidden text search; Python AST call and definition extraction; manual import/inheritance tracing",
+    "excluded": [
+      ".git",
+      "__pycache__",
+      ".venv"
+    ],
+    "symlinks": "Compatibility symlink not followed; canonical files counted once",
+    "interpretation": "Static call sites; does not imply these jobs are currently running. Snapshot paths are separate, not presumed unreachable."
+  },
+  "source_sha256": {
+    "demo/centralized_env.py": "d97f1fa603d345c47a6cdd25eba2339ae86546e82b1e93ffd0468d910e49d4f4",
+    "demo/collect_v15_xorsgcn.py": "1d68e629481403d7af12ef4d4a7d2c4cfcf269e2bd69af30308742b5930f0ab2",
+    "demo/test_verify_world_reset.py": "691e2947ca1350ca692a972f91cdc17c3bbda3830630a30e6be746b8c2ed0d38",
+    "docs/reset_track_audit_20261105/reproduce.py": "a2412e87bc89ad718db9b40c1d2b3f01da78a0fe6a28b5a5f1c4d082c556935c",
+    "experiments/baselines/common/environment.py": "67e08ff14c7a1b73cf14c286596537158406e7e2e8e8d31f85700e90a875557f",
+    "experiments/baselines/mfcscn/environment/engine.py": "8096037505fd669a6a31151d2dde92953ac4ffc1cd3e968b776bf843bfb08cad",
+    "experiments/baselines/nodeonly/environment.py": "aee6edabffdbf300973bf46f6c49ed94606e783a07e93671e0fcdbab2873ec20",
+    "extended_results/evaluation_v2/loaders.py": "4890a4126e3143c8b0a00d197f59182199463ecbb7c74967e8d1777395a90a56",
+    "extended_results/rule_baselines/paired_world.py": "a7add077ac312026ad22ae0a4027a4c672e797975a91ab15c3263184a43cbe28",
+    "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/world_adapter.py": "d5b533e8ca04718a4c4e4bd02a308e9ef09e273ce1c32da98d4234f2b1151367",
+    "extended_results/xor_attention_candidate_cross_channel/mcs_extension/paired_world.py": "2a13159623f9909b5a2576bb82d2767d6f3fb4a2e159acb07c1f08dd93e550e9",
+    "extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/analysis_environment_changes/compare.py": "ed16a99123312d58b3d213ac4284d28fd76b6680c22e035700799ab345930edb"
+  }
+}

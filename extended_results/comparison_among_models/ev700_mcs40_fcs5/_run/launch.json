@@ -1,0 +1,32 @@
+{
+  "started_at": "2026-11-04T12:52:24+08:00",
+  "unit": "ppo-compare-ev700-mcs40-20261104-125224.service",
+  "status": "MainPID=593385\nExecMainStatus=0\nActiveState=active\nSubState=running\n",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-compare-ev700-mcs40-20261104-125224",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev700_mcs40_fcs5/code/experiment.py",
+    "--workers",
+    "4"
+  ],
+  "models": 7,
+  "total_scenarios": 700,
+  "workers": 4,
+  "device": "cpu",
+  "automatic_monitor": false,
+  "automatic_tables_and_figures": true,
+  "old_results_preserved": true
+}

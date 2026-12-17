@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-07T04:04:29+08:00",
+  "episodes": 1500,
+  "updates": 188,
+  "num_aggre": 1,
+  "selection": {
+    "max_success": 0.8712484568247626,
+    "selected_success": 0.8712484568247626,
+    "selected_profit": 8199.753278547067,
+    "selected_episode": 560
+  },
+  "actor_parameters": 58053,
+  "critic_parameters": 75553,
+  "max_cuda_reserved_mib": 648.0,
+  "total_ppo_seconds": 1611.2750493593048
+}

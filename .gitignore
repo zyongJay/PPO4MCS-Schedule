@@ -13,8 +13,27 @@ __pycache__/
 # summaries under version control, but not reconstructible environments, model
 # binaries, or per-option raw rollouts (some individual files exceed GitHub's
 # 100 MB file limit).
-training_results*/**/*.pt
-training_results*/**/*rollout*.csv
+training_results*/
+test_results*/
 visual_results*/
 *.bak_*
+.deps/
+.matplotlib/
+*.lock
+*.jsonl
+**/source_snapshot/
+**/source_revisions/
+**/best880_source_snapshot/
+**/source_history/
+
+# Keep frozen final checkpoints in extended_results/compared_models_checkpoints/
+# (split into <90MB .part files for >100MB checkpoints), ignore raw/intermediate .pt elsewhere
+experiments/**/*.pt
+extended_results/lr_comp/**/*.pt
+extended_results/entropy_coef_comp/**/*.pt
+extended_results/num_aggre_comp/**/*.pt
+extended_results/_manual_continue_*/
+extended_results/compared_models_checkpoints/sa-madrl-m_latest_ep1500.pt
+extended_results/compared_models_checkpoints/gat-d3qn-original_latest_ep1500.pt
+
 

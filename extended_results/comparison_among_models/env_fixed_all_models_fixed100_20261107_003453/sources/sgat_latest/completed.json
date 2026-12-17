@@ -1,0 +1,28 @@
+{
+  "completed_at": "2026-11-06T18:50:54+08:00",
+  "scenarios": 100,
+  "steps": 200,
+  "checkpoint_episode": 1500,
+  "initial_states_match_fixed100_reference": true,
+  "deterministic_repeat_passed": true,
+  "source_dataset_weights_unchanged": true,
+  "primary_metrics": [
+    "charge_success_rate",
+    "total_ev_charging_net_profit",
+    "avg_fcs_idle_time_min",
+    "avg_mcs_idle_time_min",
+    "avg_mcs_movement_cost",
+    "avg_mcs_ev_charging_revenue",
+    "avg_ev_detour_distance_km",
+    "avg_ev_charging_delay_min"
+  ],
+  "max_detour_difference_km": 0.0,
+  "files_sha256": {
+    "manifest.json": "853578429474e9be60600f4240edffb07a59db14a55eb443af8eb07476ee1b12",
+    "scenarios.csv": "b765e3762d4e9d76ce47afd76db07ca70689b33a2c3d2df69815dc595798c534",
+    "summary.csv": "dd8f2e2722343d848fe918f6e9f25caee03bb2bf03e161c91fb42a2521395144",
+    "summary.json": "5f247d7d2f3c494d53d3dd431b7041112c205ef16728f7d7fb4d3a111eba541c",
+    "matching_events.csv": "1850d3a99d23fac682fbf9644692a54197cb40559f5c6ef4df70424bf1e6090a",
+    "REPORT.md": "6b3e9080190bc8fe63a863b27969fad489fc9da7d2a0effc2cfb0b0c4ab77fd0"
+  }
+}

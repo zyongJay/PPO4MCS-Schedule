@@ -1,0 +1,6 @@
+{
+  "scenarios": 200,
+  "checkpoint_episode": 1500,
+  "checkpoint_sha256": "bd6a43c175e4fbfa159ced57b037b136422df8dc1d9070fa12c2be353adeb78e",
+  "completed_at": "2026-10-25T19:08:29.458857+08:00"
+}

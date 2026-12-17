@@ -1,0 +1,114 @@
+{
+  "charge_success_rate": {
+    "mean": 0.6428571428571428,
+    "std": 0.02380952380952378
+  },
+  "total_ev_charging_net_profit": {
+    "mean": 1489.754268863106,
+    "std": 181.28044285507622
+  },
+  "avg_ev_charging_delay_min": {
+    "mean": 11.495535714285715,
+    "std": 1.5997023809523805
+  },
+  "avg_mcs_idle_time_min": {
+    "mean": 130.0,
+    "std": 8.5
+  },
+  "avg_fcs_idle_time_min": {
+    "mean": 171.0,
+    "std": 8.0
+  },
+  "mcs_cost": {
+    "mean": 41.06421687000585,
+    "std": 3.290712455940099
+  },
+  "mcs_ev_charging_profit": {
+    "mean": 1091.0799997502522,
+    "std": 96.00833267572887
+  },
+  "fcs_ev_charging_profit": {
+    "mean": 434.37278488370913,
+    "std": 82.11353653906616
+  },
+  "mcs_nonservice_movement_cost": {
+    "mean": 35.698515770855145,
+    "std": 3.1585736402812117
+  },
+  "success_count": {
+    "mean": 29.0,
+    "std": 3.0
+  },
+  "failure_count": {
+    "mean": 16.0,
+    "std": 0.0
+  },
+  "no_outcome_count": {
+    "mean": 255.0,
+    "std": 3.0
+  },
+  "mcs_success_count": {
+    "mean": 22.5,
+    "std": 1.5
+  },
+  "fcs_success_count": {
+    "mean": 6.5,
+    "std": 1.5
+  },
+  "active_unresolved_count": {
+    "mean": 232.5,
+    "std": 6.5
+  },
+  "normal_ev_count": {
+    "mean": 22.5,
+    "std": 3.5
+  },
+  "cumulative_reward": {
+    "mean": -10.957768693754414,
+    "std": 1.1460955779943864
+  },
+  "mean_workload_std": {
+    "mean": 0.2739442173438604,
+    "std": 0.028652389449859664
+  },
+  "deployment_distance_km": {
+    "mean": 148.74381571189645,
+    "std": 13.16072350117176
+  },
+  "forecast_mae": {
+    "mean": 0.17632414610786798,
+    "std": 0.02801967599477942
+  },
+  "forecast_rmse": {
+    "mean": 0.2560966323776875,
+    "std": 0.028321336534499142
+  },
+  "persistence_mae": {
+    "mean": 0.15384615384615385,
+    "std": 0.0034188034188034344
+  },
+  "persistence_rmse": {
+    "mean": 0.26898805933359643,
+    "std": 0.003177467642312193
+  },
+  "deployments_fcs_1": {
+    "mean": 90.0,
+    "std": 3.0
+  },
+  "deployments_fcs_2": {
+    "mean": 47.5,
+    "std": 7.5
+  },
+  "deployments_fcs_3": {
+    "mean": 29.5,
+    "std": 5.5
+  },
+  "deployments_fcs_4": {
+    "mean": 72.5,
+    "std": 11.5
+  },
+  "deployments_fcs_5": {
+    "mean": 20.5,
+    "std": 0.5
+  }
+}

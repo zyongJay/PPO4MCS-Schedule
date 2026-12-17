@@ -1,0 +1,373 @@
+{
+  "generated_at": "2026-11-02T12:15:14+08:00",
+  "policy": "Static",
+  "image_formats": [
+    "png",
+    "svg"
+  ],
+  "styles": {
+    "10": {
+      "color": "black",
+      "linestyle": "-",
+      "marker": "s"
+    },
+    "20": {
+      "color": "red",
+      "linestyle": "--",
+      "marker": "o"
+    },
+    "30": {
+      "color": "blue",
+      "linestyle": "--",
+      "marker": "^"
+    },
+    "40": {
+      "color": "#e377c2",
+      "linestyle": "--",
+      "marker": "v"
+    },
+    "50": {
+      "color": "green",
+      "linestyle": "--",
+      "marker": "D"
+    }
+  },
+  "metrics": {
+    "charge_success_rate": {
+      "values_by_mcs": {
+        "10": [
+          0.8233040277844677,
+          0.7595385388543106,
+          0.7113235444858,
+          0.668601775870421,
+          0.6310269210985426
+        ],
+        "20": [
+          0.9043036186165938,
+          0.8687591074373634,
+          0.8162973187928428,
+          0.7757141357391012,
+          0.735152421896608
+        ],
+        "30": [
+          0.9254341013227743,
+          0.9140998770941193,
+          0.8799724499274673,
+          0.8473523577673538,
+          0.8113498920440353
+        ],
+        "40": [
+          0.9315345781242392,
+          0.9295722302079578,
+          0.9146299448717558,
+          0.8921255140523476,
+          0.8648950382103908
+        ],
+        "50": [
+          0.934527591148032,
+          0.9366563924304886,
+          0.9308797167894961,
+          0.9195569422202418,
+          0.8990978732879908
+        ]
+      },
+      "files": {
+        "success_rate_vs_evs.png": "f04d702a49f8a7222f1b8ddc8b3f5890b52a7bbf9dde4025766d27d96e32e114",
+        "success_rate_vs_evs.svg": "5013111de08221624d147bf1fbabdb5000c4525e4cd400ade30ff60844279e50"
+      }
+    },
+    "total_ev_charging_net_profit": {
+      "values_by_mcs": {
+        "10": [
+          2574.127636432453,
+          4856.032858161181,
+          6903.750035017653,
+          8731.905286160236,
+          10387.723551894149
+        ],
+        "20": [
+          2653.9731979221815,
+          5161.148036226969,
+          7375.240560337708,
+          9466.97540405803,
+          11314.451762314806
+        ],
+        "30": [
+          2658.760881938769,
+          5272.322229136206,
+          7682.382497263496,
+          9949.21690466185,
+          12035.794022738446
+        ],
+        "40": [
+          2652.3902163705325,
+          5299.2751578877205,
+          7840.908120944606,
+          10275.596819578592,
+          12538.106089195368
+        ],
+        "50": [
+          2646.6702977716077,
+          5305.674724629643,
+          7922.422773519653,
+          10474.632345798607,
+          12874.09041329001
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_evs.png": "ec1dbcb0653a3720ed6cb0425acb7cf78bcff5256f7f03320f2abed0fa349ef2",
+        "fcs_mcs_net_profit_vs_evs.svg": "a3ec6eb46e027f8bc6d8156140d0c2b3c3e9530b86d73bab4d17812cd5733a62"
+      }
+    },
+    "avg_ev_charging_delay_min": {
+      "values_by_mcs": {
+        "10": [
+          6.221554930446452,
+          8.161666753629786,
+          9.567127101461306,
+          10.755711255393757,
+          11.799895122247598
+        ],
+        "20": [
+          3.2325468972648093,
+          4.705507349366007,
+          6.446137425310287,
+          7.752684193744394,
+          9.008442252516621
+        ],
+        "30": [
+          2.3030917524023,
+          2.8429391799972343,
+          4.169823065723766,
+          5.410448134797701,
+          6.64374123086908
+        ],
+        "40": [
+          2.012544369383714,
+          2.097649025557082,
+          2.770873572364794,
+          3.7252850789794847,
+          4.76982229186783
+        ],
+        "50": [
+          1.8723705259941397,
+          1.8411030764624028,
+          2.0818859504441054,
+          2.6386666679068127,
+          3.489087369188366
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_evs.png": "38132692e0273257200b0b41d3d54d56b28d88015b7790aa08e43fa2720bbaed",
+        "ev_waiting_time_vs_evs.svg": "7cea441ec11859f37e85e73fccc769cf7d3c8d120a71c2f1f0fe861d0cc215b1"
+      }
+    },
+    "avg_mcs_idle_time_min": {
+      "values_by_mcs": {
+        "10": [
+          854.295,
+          747.23,
+          670.285,
+          615.775,
+          578.795
+        ],
+        "20": [
+          911.275,
+          814.865,
+          743.6775,
+          686.4825,
+          642.135
+        ],
+        "30": [
+          939.03,
+          867.7266666666667,
+          798.4216666666667,
+          741.2016666666667,
+          695.99
+        ],
+        "40": [
+          953.87375,
+          903.2825,
+          842.015,
+          787.07,
+          741.7025
+        ],
+        "50": [
+          962.752,
+          923.738,
+          875.785,
+          826.21,
+          781.1460000000001
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_evs.png": "5f870ac4b1501add864c437ba852cc54a75623938f9fecc95605c2d88f845e99",
+        "mcs_idle_time_vs_evs.svg": "b61feae39374e0504da72e4724015c47a08f6ba836af9e144c1934a4f4709c9f"
+      }
+    },
+    "avg_fcs_idle_time_min": {
+      "values_by_mcs": {
+        "10": [
+          869.86,
+          744.22,
+          650.58,
+          580.08,
+          516.47
+        ],
+        "20": [
+          925.71,
+          793.75,
+          708.87,
+          629.04,
+          564.23
+        ],
+        "30": [
+          960.11,
+          846.78,
+          746.17,
+          672.51,
+          603.16
+        ],
+        "40": [
+          975.98,
+          901.72,
+          782.13,
+          698.91,
+          633.63
+        ],
+        "50": [
+          983.08,
+          934.11,
+          825.62,
+          731.2,
+          659.66
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_evs.png": "d8ef5c2b2f317d880081e7401cf111eff2321167e6ca0574ad893c594189331d",
+        "fcs_idle_time_vs_evs.svg": "1a42dc726035739cffaa395a2767c45d82d64432b9fc1cb4d739701f99da67c3"
+      }
+    },
+    "mcs_cost": {
+      "values_by_mcs": {
+        "10": [
+          17.169861705285154,
+          31.325426811078373,
+          42.52692773671842,
+          50.49967790286958,
+          56.680583238498166
+        ],
+        "20": [
+          17.452034204594153,
+          42.87350449706833,
+          62.45864451052948,
+          78.83202029853128,
+          92.51997425080008
+        ],
+        "30": [
+          15.091849095604744,
+          40.702233135336385,
+          69.06877898929031,
+          93.02071540627567,
+          113.767294584583
+        ],
+        "40": [
+          13.515426158910998,
+          33.158296408757835,
+          66.10972142179305,
+          96.53338977498179,
+          122.9107126277732
+        ],
+        "50": [
+          12.512503543148089,
+          28.533950742197554,
+          57.28056687770462,
+          91.37686526752238,
+          124.1267831237533
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_evs.png": "0c90980e9395296a905c21e6e64bf393e12aa0587c9b66cf363ea5b5ac8c8798",
+        "mcs_cost_vs_evs.svg": "9667bd8ebecb37a3f73e9d29c1e968aa41e36e662a9c63bf6d6871672edc10da"
+      }
+    }
+  },
+  "input_sha256": {
+    "extended_results/Static/result_5_10_100/summary.json": "ea984768a2b80c9e544a258407b4a5c06bab4462187a9d6b69c2714fb76d964c",
+    "extended_results/Static/result_5_10_100/scenarios.csv": "f6b7aed69e131dbb5c9ddb685a9dc99dec26d9670e9db47b60ebde7b09759880",
+    "extended_results/Static/result_5_10_100/completed.json": "9c84bee2ea81d18dbce074f6b222384eedd0b1fd29a896a70c675ceff0f1c16f",
+    "extended_results/Static/result_5_10_200/summary.json": "04d0671cc31605a47002b85497f5e9f8341450b352b483496f90a1271d80b359",
+    "extended_results/Static/result_5_10_200/scenarios.csv": "82ca89038300bbc0fd6cc36c2022173fc5e0e594fdea84ff2a2675b362acc54c",
+    "extended_results/Static/result_5_10_200/completed.json": "c68e40af4b150c1d61cf849eb2f133e897120a425bbb5f5dfcea613711c37b85",
+    "extended_results/Static/result_5_10_300/summary.json": "d98f6d7b2d164bf5614159e8a4dacca97189506b517429371fef2927d6b58169",
+    "extended_results/Static/result_5_10_300/scenarios.csv": "e53eec5ea9376c041e13d4bfba5d09675558f8082183b2977f4c141a30524e9d",
+    "extended_results/Static/result_5_10_300/completed.json": "1fec9428d3afc032048bccc30104e9f805fc81fb88faaa895274c74dc97cc048",
+    "extended_results/Static/result_5_10_400/summary.json": "01dc033f6a81ee65b93aa62a15a1d801a24195c6a9c954a8e754077f68c96fa5",
+    "extended_results/Static/result_5_10_400/scenarios.csv": "b6d71e97743d1ed720972c1c3b17d7f7eaa1b01bee04ad0187d08aac277eb6c9",
+    "extended_results/Static/result_5_10_400/completed.json": "e16e5e60df786faf4d26f922622383f9cc00945b436543e62b6548bf41a4ce3c",
+    "extended_results/Static/result_5_10_500/summary.json": "375d1b92e1d618d2d77bddb93af26ece4e8f3834e7b55c13d3a1f70f24e52187",
+    "extended_results/Static/result_5_10_500/scenarios.csv": "1ebd8ee805fbdd67df9254520277f241c3d7f1c228ad4563748337b064ae8d98",
+    "extended_results/Static/result_5_10_500/completed.json": "8108cf199bc525e21d1be7b38554f5d987b7b0ef097992d6c19c3be575458070",
+    "extended_results/Static/result_5_20_100/summary.json": "a66bfc483a0a6a495e3f87ab1c7a387188fa5de7eeaa063aabeca38c4a043ad6",
+    "extended_results/Static/result_5_20_100/scenarios.csv": "1c370f27eb7f830d90cbf44ec914412839a6df345bde3c36434909c3363fab45",
+    "extended_results/Static/result_5_20_100/completed.json": "890b90457380b3473636671b947b07ec6014f96ddab4d8657736bdb435a12984",
+    "extended_results/Static/result_5_20_200/summary.json": "00c8d454e065368d10a0afbee950298ac8c393c0ae6222c971a574e98b3aa550",
+    "extended_results/Static/result_5_20_200/scenarios.csv": "69f65a212061c2f508d418b424baacf3358c6a7b026ba982e6c426266845793c",
+    "extended_results/Static/result_5_20_200/completed.json": "ddd432b49b246f4ea28c7be917edd81ad688b8d9e3739f750dd777996e321068",
+    "extended_results/Static/result_5_20_300/summary.json": "b3da1129b42a52109f00c0954551e036e444ba22afbde445e729d747fb1f2615",
+    "extended_results/Static/result_5_20_300/scenarios.csv": "bd22ade1c108bdfdd150914e5c568e10b2fefb9eecda6f0295454383d77d09f6",
+    "extended_results/Static/result_5_20_300/completed.json": "7dcc2b17be4484b3f66001c112ef9e0f14310583725cf2282c8aa7364864132e",
+    "extended_results/Static/result_5_20_400/summary.json": "5b44e6f5438bd753f94a3c165b45a2ad8020da054fd9a41fb1dd63747837033b",
+    "extended_results/Static/result_5_20_400/scenarios.csv": "3ea20c02afbf645af039d0f309bd6edeed85808ca669eaa3ada70810363e9f08",
+    "extended_results/Static/result_5_20_400/completed.json": "d03ead2761f23d37fc93cbcc331268a3b12c47ba2c65b61d3c7b3662054f1e18",
+    "extended_results/Static/result_5_20_500/summary.json": "d01a459549a7dc1566e722355db4e2add9a6f79ca6899b71fbdf055a6d7f48ff",
+    "extended_results/Static/result_5_20_500/scenarios.csv": "042f0b85937ac426ec7a4872111e43dd57cbeef0edd2ed7db25ce50ebf6317ae",
+    "extended_results/Static/result_5_20_500/completed.json": "a872a99a89836a7da1b16142cb3c619f499867391a3718b5c4262284d6cc102f",
+    "extended_results/Static/result_5_30_100/summary.json": "85de71c37a4f9c63fba5bb523dcb45618f96917d0eb2b4c4425c9f47044ec65c",
+    "extended_results/Static/result_5_30_100/scenarios.csv": "a4605096c6302882f72db33190db1f273f3470d39b3dcc7188c545d595ff2c64",
+    "extended_results/Static/result_5_30_100/completed.json": "fc74d452d8ef70341e1aaaa23efca492fd8c2e2080b3ef5623b443d209e21084",
+    "extended_results/Static/result_5_30_200/summary.json": "0675e6c83ef4bac8edf0f4d3a0a1449fce3d76c1c760fa326836462fdf6ea513",
+    "extended_results/Static/result_5_30_200/scenarios.csv": "65750818e33f1e7b5cbf57fcdd3c8d64aec8de43e37415a40f460f9632639445",
+    "extended_results/Static/result_5_30_200/completed.json": "03dd47c3a86b2db51728414cc0a8459788c73991e6a31b12e53b6187f56d0914",
+    "extended_results/Static/result_5_30_300/summary.json": "309687cb9b4bd6cf58114442073edcfb1dc2b35e20660586b67985996bd65083",
+    "extended_results/Static/result_5_30_300/scenarios.csv": "2e7e97dbabec796b967a63658a72aff4496820486693b72b1b1620bef29da503",
+    "extended_results/Static/result_5_30_300/completed.json": "e75e7ac3b6672ac64c6376b9ac7fe4cf0c04ac6ff90509daddabcdde7079ea48",
+    "extended_results/Static/result_5_30_400/summary.json": "5499a856bcc3267462ccd2c09b0fc1075d33324b92c1aa087eb139f71a01b78b",
+    "extended_results/Static/result_5_30_400/scenarios.csv": "72bb6db2bde71eee248b6241edac212b68a70eb34471a18a8c83db618c3bab9b",
+    "extended_results/Static/result_5_30_400/completed.json": "41c2dff20a7781dbf12cda44b320440d75e949783b564f9a3921973e7e3d0e4e",
+    "extended_results/Static/result_5_30_500/summary.json": "c6bdff77f37dcdeb5511bc9c50f06438669fc58eb4dcc2d2c6ead65b81d2f7f4",
+    "extended_results/Static/result_5_30_500/scenarios.csv": "3ae72ed2048b4c025570185ce6b3d9acbbbef9383eadefad519566d83bc80007",
+    "extended_results/Static/result_5_30_500/completed.json": "6a4a9399f2951d982b66cf2bcb9cedb40921d01be911c8dd40d6865f0e4073d3",
+    "extended_results/Static/result_5_40_100/summary.json": "5c9d6c0e20ab5ad0a9ff86f2b1e96458507c6019f3368bf08e9b096e50c1a97a",
+    "extended_results/Static/result_5_40_100/scenarios.csv": "1959f676c5ebd1460ff801ee0c4e4ad17bbff2bc7135f53d36f8fd877e36f4a1",
+    "extended_results/Static/result_5_40_100/completed.json": "e3aa60aa2e2305c69a8ea566d6ff788dc94fd44f413064858c47b6aab4c75ab5",
+    "extended_results/Static/result_5_40_200/summary.json": "ea8f2ac5d1129e75b10ed55883ccab4e6541fa78e5b5977c4cfcc1914c13cfe7",
+    "extended_results/Static/result_5_40_200/scenarios.csv": "42ec27baf876880456c2f2341bcd3d7111589de2db81a84ee984ec9d540b329a",
+    "extended_results/Static/result_5_40_200/completed.json": "0f36afe6484bcf923832913df3929c15cc51fbd408c8aba45e7bfddb278346bb",
+    "extended_results/Static/result_5_40_300/summary.json": "d823d1dc44ecb3072167270443918e23c2392c8fc61e50d08783a427ee25234b",
+    "extended_results/Static/result_5_40_300/scenarios.csv": "80ea34e24e7b9242df7e6e1776d04574813fcab2e5519a0e6d1b81567ed0cb68",
+    "extended_results/Static/result_5_40_300/completed.json": "77aad07f7a43ec29fe2c24987c65de44d5540e2beefea8161e7216213c990f51",
+    "extended_results/Static/result_5_40_400/summary.json": "41cdcd04bd9a94cec6b0a4c398acaa6ffa505c4372e1b7b28b03a3785f1fadbc",
+    "extended_results/Static/result_5_40_400/scenarios.csv": "61b2193e6ca2deedacdcecbc7da59f7bc59ed1fa5f5c9860f7e14a2b80fe0c01",
+    "extended_results/Static/result_5_40_400/completed.json": "05f3feff995386b967f2ee74c4468e891b6e4fd6ce61166d2506abe9370659c2",
+    "extended_results/Static/result_5_40_500/summary.json": "b789d9baeda7ed5638b18a17e42674abd10935ac073f45fcbc1002250e2bf2b2",
+    "extended_results/Static/result_5_40_500/scenarios.csv": "7b47926a38ebe42fcc3459e04737ca42669dea39b7575269a7a7ab6b91fc98f9",
+    "extended_results/Static/result_5_40_500/completed.json": "0918f56b34dffd354775469f32d235dc9606b7fbee24932c817abf1bd0f8e1a3",
+    "extended_results/Static/result_5_50_100/summary.json": "98221e4f963079ed696c1ae7246599203d65c439dbbb6b36e0ddb4afff7c995a",
+    "extended_results/Static/result_5_50_100/scenarios.csv": "c94435d8dea1b7a1ffcc737210396adbb54402bd2046d5f5de67b006f38287d8",
+    "extended_results/Static/result_5_50_100/completed.json": "45170c4f16860733c1f9d57b1af419d8bda5242c12f086b0c5ec22e027f1c7b8",
+    "extended_results/Static/result_5_50_200/summary.json": "3ceb09360f558c8f8e6a5c5ccb164e68be746f0881212d1cc41a9d511190b23a",
+    "extended_results/Static/result_5_50_200/scenarios.csv": "8d4b7bbb7543f7bb44801f49fe01f6f82beca4631063b9d828e21346fe3de89e",
+    "extended_results/Static/result_5_50_200/completed.json": "93bdb78ad5461aada7b58f235a81177d2fd079d1490366a7ac37d1ab9699f79b",
+    "extended_results/Static/result_5_50_300/summary.json": "6ce6a0367289aff893ab4073dd50514e7345cc875f862288c958ab731b48b11f",
+    "extended_results/Static/result_5_50_300/scenarios.csv": "15780b747d1d8f493936248d6e834b2b3b2bc6079f89a1a510b8d9650f5ccd2b",
+    "extended_results/Static/result_5_50_300/completed.json": "73b1450655179dfdc7d9ad4a6ddf5bb352250a930148e76b904e5a98974b0630",
+    "extended_results/Static/result_5_50_400/summary.json": "a3fe334118f41faad03b740b161566d6ff0e5d6ce4c3fa71b7e00abcaa59ee83",
+    "extended_results/Static/result_5_50_400/scenarios.csv": "6ea3dca2aff1544084aac0f83be23df8261418a3dec04ee9e9d8b20d01acdc1a",
+    "extended_results/Static/result_5_50_400/completed.json": "d6471277fe21edf8539435d047da2b59b49a64dbbc58c04aa77316f2988323de",
+    "extended_results/Static/result_5_50_500/summary.json": "4f7c5fdf760fc759d391fce43005745b30e8fc333971b91e5f0f74bc244714b7",
+    "extended_results/Static/result_5_50_500/scenarios.csv": "d03a53e67976d3c3fe1d81e6f606c5377f5f77a5c55c452cd68514627618725c",
+    "extended_results/Static/result_5_50_500/completed.json": "984dab4715f835962e585e45f8ae7e6b4ba9131bf9a15b0cafb3aef5789bcf73"
+  },
+  "aggregation": "equal arithmetic mean of100 per-scene metrics"
+}

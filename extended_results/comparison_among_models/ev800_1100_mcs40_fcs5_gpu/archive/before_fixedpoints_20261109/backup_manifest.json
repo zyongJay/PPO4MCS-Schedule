@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-11-09T09:15:10+08:00",
+  "original_files_sha256": {
+    "figures/avg_mcs_charging_revenue_vs_evs.png": "d2c8d3232fe6ca88e89febf4f8f171ca20f00cf02005319ddc33d853e012ed7a",
+    "figures/avg_mcs_charging_revenue_vs_evs.svg": "6913f5019dfd931d5b92d1ccf9320bb0fdf26d30de4ec14836e595d8d4ce0447",
+    "figures/ev_detour_distance_vs_evs.png": "207874b75e25e34a95b21e56e05b70a2a910068e83a1d652f07454be91b5a6c6",
+    "figures/ev_detour_distance_vs_evs.svg": "e86545c46d6b1b6e416ab5f796a400aee36781cffa8173754ac169c6a98bc58c",
+    "figures/ev_waiting_time_vs_evs.png": "5a3f55c035350a9b97021e17bde7886576f21bb902949c9cf264905195f097f2",
+    "figures/ev_waiting_time_vs_evs.svg": "c5c6aa2a55e4379af8fdcedca7160a704e1ff80433aa87eeeb3d64073717a97b",
+    "figures/fcs_idle_time_vs_evs.png": "ba6cc8d664d60c97e6c8c68338bf61b9befcc399779fe3e525429c848103006b",
+    "figures/fcs_idle_time_vs_evs.svg": "ad94cbe5cdfd573b4976e3f6fdf160f309db8dc8481e74049304d49da5f224da",
+    "figures/fcs_mcs_net_profit_vs_evs.png": "2304ffa6555b6ffa84e323daa6db4585e41a43278faf7d454f00f0b5b0b1243a",
+    "figures/fcs_mcs_net_profit_vs_evs.svg": "d203c935188c57acca630789ac8e19c11758cc7daa60bbb1ebc0dee0e38e542c",
+    "figures/mcs_cost_vs_evs.png": "7324d0fd21e27c8206132bdffd77add5fd8ce36b7f68833173b3ef55bf3ab6cd",
+    "figures/mcs_cost_vs_evs.svg": "31e28380be7b8ce625c2df2fc315949b3c50428d491125309fc7f2e2780094f9",
+    "figures/mcs_idle_time_vs_evs.png": "fa152fc8060890245bdf74b59c598c63356a9449494bdae6a84320191f926592",
+    "figures/mcs_idle_time_vs_evs.svg": "113b7b2c96fc98d6ceca33b3f1aa5dfccc0cd70d74cc8c088dac420a22f9d24d",
+    "figures/success_rate_vs_evs.png": "cb4a50e9abfafeb68c843d7279f23a037b511c3ed01ad96e12feadb023e71871",
+    "figures/success_rate_vs_evs.svg": "8309dc7aa8c85b3d9bf5e59fa61c6b2a4f35cf8122be1a30d0e9e0b66bac9f92",
+    "tables/all_scenarios.csv": "2dbea5dd181c18479aa77eb613847d320ddf99d665ab4bc654b6897dc120d7a3",
+    "tables/combined_summary.json": "ce2739ff00d868a0683917a74a144b0e3d474f7a4baacefecb31081fa24fbb70",
+    "tables/comparison_data.csv": "5ac84e630620ea3893611068c206b29c9e7ee707fec573548d52e7f4563a8d86",
+    "tables/supplement_summary.csv": "b13907fa9b1b7a89b3319257fbcc66c877c587a31db19ba71234bfb0daa9c48c",
+    "results_manifest.json": "1dc20d24622ec6a57cd5b76aeca2c2fe398b4b6ce550b953280185e4df4a9229"
+  },
+  "reason": "add independently evaluated fixed-point latest policy to existing eight-model plots"
+}

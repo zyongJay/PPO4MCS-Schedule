@@ -106,6 +106,11 @@ class V15SignedGraphMAPPOAgent(V14GlobalGraphMAPPOAgent):
         })
         return result
 
+    def set_graph_diagnostics_enabled(self, enabled: bool) -> None:
+        """Disable only instrumentation, never graph/message computation."""
+        self.low_actor.set_diagnostics_enabled(enabled)
+        self.low_critic.graph_encoder.set_diagnostics_enabled(enabled)
+
     def save(self, path, metadata=None):
         torch.save({
             'checkpoint_version': self.CHECKPOINT_VERSION,

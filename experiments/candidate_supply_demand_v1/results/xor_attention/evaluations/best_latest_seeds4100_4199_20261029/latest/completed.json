@@ -1,0 +1,16 @@
+{
+  "scenarios": 100,
+  "checkpoint_episode": 1500,
+  "kind": "latest",
+  "source_data_checkpoint_unchanged": true,
+  "parity": {
+    "seed": 4100,
+    "steps": 200,
+    "decisions": 1079,
+    "all_five_context_fields_equal": true,
+    "native_Agent_actions_equal": true,
+    "observations_and_physics_equal": true,
+    "nonzero_neighbor_counts_observed": true
+  },
+  "completed_at": "2026-10-30T00:09:06+08:00"
+}

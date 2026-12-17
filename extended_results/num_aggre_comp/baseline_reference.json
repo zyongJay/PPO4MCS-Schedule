@@ -1,0 +1,13 @@
+{
+  "num_aggre": 2,
+  "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431",
+  "actor_lr": 0.0003,
+  "critic_lr": 0.0005,
+  "config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/config.json",
+  "initial_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/initial_model.pt",
+  "best_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/best_model.pt",
+  "latest_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/latest_model.pt",
+  "new_two_layer_matches_original": true,
+  "retrain_two_layer": false,
+  "note": "真实基线为Actor=0.0003/Critic=0.0005；层数实验保持该配置。"
+}

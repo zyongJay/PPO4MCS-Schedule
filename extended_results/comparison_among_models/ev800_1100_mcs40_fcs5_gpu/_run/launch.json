@@ -1,0 +1,29 @@
+{
+  "started_at": "2026-11-08T14:57:39+08:00",
+  "unit": "ppo-compare-ev800-1100-mcs40-20261108-145739.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-compare-ev800-1100-mcs40-20261108-145739",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev800_1100_mcs40_fcs5_gpu/_run/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "--setenv=CUDA_VISIBLE_DEVICES=0",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev800_1100_mcs40_fcs5_gpu/code/experiment.py"
+  ],
+  "models": 8,
+  "new_cells": 32,
+  "new_scenarios": 3200,
+  "environment": "legacy_before_reset_fix",
+  "automatic_monitor": false,
+  "startup": "old CPU contract, all32 preflights, then formal tests automatically"
+}

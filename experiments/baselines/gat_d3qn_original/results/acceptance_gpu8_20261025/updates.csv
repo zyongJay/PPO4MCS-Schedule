@@ -1,0 +1,2 @@
+episode,td_loss,gradient_norm,learner_steps,replay_size,epsilon,auxiliary_loss,learning_seconds,update_index,total_gradient_steps
+8,103.72609972889916,170.034105271101,64,9530,0.9696,0.0,11.439928488005535,1,64

@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "completed_at": "2026-11-06T19:13:22+08:00",
+  "checkpoints": 8,
+  "results": [
+    {
+      "key": "gat_mappo",
+      "kind": "best",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557"
+    },
+    {
+      "key": "gat_mappo",
+      "kind": "latest",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557"
+    },
+    {
+      "key": "nodeonly",
+      "kind": "best",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557"
+    },
+    {
+      "key": "nodeonly",
+      "kind": "latest",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557"
+    },
+    {
+      "key": "mfcscn",
+      "kind": "best",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_best_envfixed_20261106_190557"
+    },
+    {
+      "key": "mfcscn",
+      "kind": "latest",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_latest_envfixed_20261106_190557"
+    },
+    {
+      "key": "sa_madrl_m_optimized",
+      "kind": "best",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557"
+    },
+    {
+      "key": "sa_madrl_m_optimized",
+      "kind": "latest",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557"
+    }
+  ]
+}

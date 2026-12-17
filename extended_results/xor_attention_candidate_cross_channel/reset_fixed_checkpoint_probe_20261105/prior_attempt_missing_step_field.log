@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/evaluate.py", line 253, in <module>
+    main()
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/evaluate.py", line 224, in main
+    print(json.dumps({k: row[k] for k in ('run_id', 'steps', 'matched_EV_count',
+                         ~~~^^^
+KeyError: 'steps'

@@ -1,0 +1,38 @@
+test_delayed_prediction_errors_never_use_current_target (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_delayed_prediction_errors_never_use_current_target) ... ok
+test_ev_slots_count_recharge_slots_do_not_enter_numerator (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_ev_slots_count_recharge_slots_do_not_enter_numerator) ... ok
+test_future_labels_and_reset_history (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_future_labels_and_reset_history) ... ok
+test_protected_seed_partitions (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_protected_seed_partitions) ... ok
+test_virtual_queue_unique_stable_and_removed_on_resolution (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_virtual_queue_unique_stable_and_removed_on_resolution) ... ok
+test_global_gae_terminal_and_rollout_bootstrap (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_global_gae_terminal_and_rollout_bootstrap) ... ok
+test_joint_probability_and_forced_components (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_joint_probability_and_forced_components) ... ok
+test_no_import_dependency_on_other_baseline_or_legacy_rl (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_no_import_dependency_on_other_baseline_or_legacy_rl) ... ok
+test_observation_and_actual_ppo_update (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_observation_and_actual_ppo_update) ... ok
+test_bounded_deployment_cost_and_no_slot_reservation (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_bounded_deployment_cost_and_no_slot_reservation) ... ok
+test_full_fcs_remains_deployment_target_and_busy_is_forced (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_full_fcs_remains_deployment_target_and_busy_is_forced) ... ok
+test_low_energy_uses_recharge_instead_of_deployment (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_low_energy_uses_recharge_instead_of_deployment) ... ok
+test_reference_static_200_steps_and_all_kpis (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_reference_static_200_steps_and_all_kpis) ... ok
+test_reward_uses_actual_post_step_pressure (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_reward_uses_actual_post_step_pressure) ... ok
+test_scene_creation_preserves_policy_random_generators (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_scene_creation_preserves_policy_random_generators) ... ok
+test_forecaster_rejects_changed_physics_or_statistics_with_same_feature_names (experiments.baselines.mfcscn.tests.test_mfcscn.RecoveryAndProvenanceTests.test_forecaster_rejects_changed_physics_or_statistics_with_same_feature_names) ... ok
+test_recovery_checks_every_committed_prefix_before_modifying_files (experiments.baselines.mfcscn.tests.test_mfcscn.RecoveryAndProvenanceTests.test_recovery_checks_every_committed_prefix_before_modifying_files) ... ok
+test_recovery_restores_all_logs_and_preserves_interrupted_tails (experiments.baselines.mfcscn.tests.test_mfcscn.RecoveryAndProvenanceTests.test_recovery_restores_all_logs_and_preserves_interrupted_tails) ... ok
+test_collection_resumes_committed_scenes_and_repairs_partial_csv (experiments.baselines.mfcscn.tests.test_pipeline.PipelineTests.test_collection_resumes_committed_scenes_and_repairs_partial_csv) ... FORECAST_DATA 1 / 4 seed 42
+FORECAST_DATA 2 / 4 seed 43
+FORECAST_DATA 3 / 4 seed 44
+FORECAST_DATA 4 / 4 seed 45
+ok
+test_failed_stage_blocks_ppo_and_resume_skips_completed_data (experiments.baselines.mfcscn.tests.test_pipeline.PipelineTests.test_failed_stage_blocks_ppo_and_resume_skips_completed_data) ... [1/3] collect: /srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python -u -m experiments.baselines.mfcscn.forecasting.collect --output-dir /tmp/tmppszyv1qa/forecast_data --seed-start 42 --scenario-count 1500 --max-steps 200
+[2/3] lightgbm: /srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python -u -m experiments.baselines.mfcscn.forecasting.fit --output-dir /tmp/tmppszyv1qa/forecaster --data-dir /tmp/tmppszyv1qa/forecast_data --threads 1 --holdout-fraction 0.2
+[1/3] collect: verified, skipping completed stage
+[2/3] lightgbm: /srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python -u -m experiments.baselines.mfcscn.forecasting.fit --output-dir /tmp/tmppszyv1qa/forecaster --data-dir /tmp/tmppszyv1qa/forecast_data --threads 1 --holdout-fraction 0.2
+[3/3] ppo: /srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python -u -m experiments.baselines.mfcscn.train --output-dir /tmp/tmppszyv1qa/ppo --forecaster /tmp/tmppszyv1qa/forecaster --device cuda --episodes 1500 --seed 42 --max-steps 200 --history-steps 6 --forecast-horizon 2 --grid-size 5 --hidden 64 --learning-rate 0.0003 --gamma 0.99 --gae-lambda 0.95 --clip 0.2 --rollout-steps 2048 --minibatch 64 --epochs 10 --entropy-coef 0.0 --value-coef 0.5 --max-grad-norm 0.5 --eval-every 50 --checkpoint-every 100 --torch-threads 1
+ok
+test_formal_plan_requires1500_scenes_and1500_ppo_episodes (experiments.baselines.mfcscn.tests.test_pipeline.PipelineTests.test_formal_plan_requires1500_scenes_and1500_ppo_episodes) ... ok
+test_lock_rejects_parallel_pipeline_and_is_released (experiments.baselines.mfcscn.tests.test_pipeline.PipelineTests.test_lock_rejects_parallel_pipeline_and_is_released) ... ok
+test_partial_fit_is_preserved_and_collection_uses_resume_flag (experiments.baselines.mfcscn.tests.test_pipeline.PipelineTests.test_partial_fit_is_preserved_and_collection_uses_resume_flag) ... Preserved incomplete stage at /tmp/tmpu9m2jfrp/recovery/lightgbm_restart_4tt477df
+ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 17.299s
+
+OK

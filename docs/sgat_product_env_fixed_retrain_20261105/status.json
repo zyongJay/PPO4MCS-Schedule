@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-05T21:37:43.141476+08:00",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505",
+  "config_matches_original_hyperparameters": true,
+  "source_snapshot_verified": true,
+  "device": "cuda",
+  "episodes_logged": 0,
+  "updates_logged": 0,
+  "latest_training": null,
+  "latest_validation": null,
+  "checkpoints": [],
+  "completed": false,
+  "unit": "ppo-sgat-product-env-fixed-20261105-213505.service"
+}

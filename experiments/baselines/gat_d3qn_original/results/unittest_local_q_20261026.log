@@ -1,0 +1,17 @@
+test_checkpoint_replay_and_optimizer_resume (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_checkpoint_replay_and_optimizer_resume) ... ok
+test_five_fields_degrees_and_candidate_parity_without_local_reward (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_five_fields_degrees_and_candidate_parity_without_local_reward) ... ok
+test_full_200_steps_physics_and_topk_identical (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_full_200_steps_physics_and_topk_identical) ... ORIGINAL_PARITY seed43 steps200 decisions=1313
+ok
+test_global_rewards_use_exact_reference_serve_boundaries_and_discount (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_global_rewards_use_exact_reference_serve_boundaries_and_discount) ... ok
+test_legacy_v1_weights_have_separate_read_only_inference (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_legacy_v1_weights_have_separate_read_only_inference) ... ok
+test_local_q_includes_three_relations_and_excludes_disconnected_non_candidates (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_local_q_includes_three_relations_and_excludes_disconnected_non_candidates) ... ok
+test_mcs_rendezvous_uses_slower_arrival_and_no_future_track (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_mcs_rendezvous_uses_slower_arrival_and_no_future_track) ... ok
+test_only_raw_features_and_reward_differ_from_reference (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_only_raw_features_and_reward_differ_from_reference) ... ok
+test_protocol_and_source_isolation (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_protocol_and_source_isolation) ... ok
+test_reward_is_max_scheduled_finish_not_clock_or_total_latency (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_reward_is_max_scheduled_finish_not_clock_or_total_latency) ... ok
+test_td_trains_gat_and_dueling_heads_with_frozen_target (experiments.baselines.gat_d3qn_original.test_original.OriginalTests.test_td_trains_gat_and_dueling_heads_with_frozen_target) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 7.678s
+
+OK

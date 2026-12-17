@@ -1,0 +1,13 @@
+{
+  "model_sha256": "20a998d76fa6c4a71192933db34669cc95318f85103e76dff65a3081b35c8d1f",
+  "attempts": {
+    "collect": 1,
+    "lightgbm": 1,
+    "ppo": 1
+  },
+  "logs": {
+    "collect.log": "404f25e9777624c652b203c8f1dcd7d3c41385fcdb5c1dbf1abd918d606162d6",
+    "lightgbm.log": "c3612fefba333e1ffadb99b99f04e9cd38b90d3bd2f57009ad96b112a1870352",
+    "ppo.log": "0f4db21d5224f427184ac0481df921dad6eddcfde325b159559eda0cd32c7091"
+  }
+}

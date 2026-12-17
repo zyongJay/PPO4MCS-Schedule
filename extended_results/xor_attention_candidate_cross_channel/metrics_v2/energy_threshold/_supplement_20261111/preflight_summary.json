@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "completed_at": "2026-11-11T16:45:17+08:00",
+  "cells": 17,
+  "full200_steps": true,
+  "exogenous_states_match_old_grid": true
+}

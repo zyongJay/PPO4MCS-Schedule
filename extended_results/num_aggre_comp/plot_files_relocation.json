@@ -1,0 +1,48 @@
+{
+  "relocated_at": "2026-11-08T14:27:04+08:00",
+  "original_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/training_curves_lr_num_aggre",
+  "group": "num_aggre",
+  "plotted_rows": 25504,
+  "original_manifest_sha256": "22ad9b3b4fa6179780f088665606dabc8d86900b2a75e7a8dd3990e63a323c79",
+  "original_plotting_script_sha256": "cf1645c3b3b09c05ba43880101182b7845be3167beb772f646ed911e4f13966f",
+  "original_joint_data_sha256": "33fb87816f543af60864c85f3aaf65ce524a69928be9fb566558bdb85375d58e",
+  "original_startup_readme_sha256": "3f9a3be53d27655e107d1e360ccd6e74c904e39e4a5f46ffa83e00d9fac7bca4",
+  "figures_before": {
+    "num_aggre_training_curves.png": "3d5c6d1934b9a3c03490d600184c9dbe9f3ab86119f19c11d189e11d84abc7f8",
+    "num_aggre_training_curves.pdf": "3a7175d2473220ed416f80313f372d3d41bf707aede099b08f84af4e4e4e5d14"
+  },
+  "input_hashes": {
+    "baseline": {
+      "config.json": "c28c57ceb5948c47b802f35de1edea3681bed75b76b2569063cb178441aff48d",
+      "training_log.csv": "d305fee309e6920be5fd53da711d23e63704856fcc7dc81ac9e22463c3ba815c",
+      "updates.csv": "accbde70e00783fb505a5b782de09b3d6f2024a6d1162af0b0770c7e3c81067f",
+      "completed.json": "09e33c5fb7eebfedbf2b85e939a768f78367de45dbab1cfe027b1894cc933464"
+    },
+    "num_aggre_1": {
+      "config.json": "cf2c3acdc19682119d58316ed5362ef0ba0933c98ad1bdeaca5a0ecb3afdd649",
+      "training_log.csv": "26a65be8a5303d60a9b4bf4e1231c86c56c2113daf21627fe156967541e258d2",
+      "updates.csv": "9c9233e5b98b3aac5aa16a88ec6a4f39b9eaac9ea03cd3cd007d08725bac13d7",
+      "completed.json": "aa2aa23b012d4cefb9f60a0184677621a14daa434131da366bf851819833279a"
+    },
+    "num_aggre_3": {
+      "config.json": "c4c1d84f6e295f58950956fbc851e8c9ca69081d261c8579856c34f18277b904",
+      "training_log.csv": "5402cee832fbd4b1a838a1aa5c3bce0f1996a4a0a885d5ff56b42f4dc2c6a758",
+      "updates.csv": "c1b67cc0a70fbc6589bb94cc51b282f200c1837243d75dae4c18e0d28f7f1347",
+      "completed.json": "4a95436e77727bfc88638d104085fae02940eb4893989271cbf112e197392185"
+    },
+    "num_aggre_4": {
+      "config.json": "481c32f43860ce5b1501f1368308f481a21805b0eb9f121bc502f4b3c186ac25",
+      "training_log.csv": "38db7a8f9f45aa6a93f6223a2bc4b925cf0bc710690b7a2960edf947fdfb13c6",
+      "updates.csv": "ae01a9bfba097c81c9893c62333864da5e3bfcdec49cc9a63d75971bcd565b73",
+      "completed.json": "ed794c0bc1bc735591229129be4b393dc38d5530265681e9354cd2c4a920c2d4"
+    }
+  },
+  "note": "Only plotting files reorganized. Native training data and checkpoints unchanged.",
+  "verified": {
+    "curve_data_identical_to_original_subset": true,
+    "png_byte_identical": true,
+    "training_inputs_unchanged": true,
+    "historical_preview_images_unchanged": true,
+    "curve_rows": 25504
+  }
+}

@@ -8,8 +8,15 @@ alongside hand-designed spatial reward shaping.
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
+
+# Must be set before importing torch through the training stack.
+os.environ.setdefault(
+    'PYTORCH_CUDA_ALLOC_CONF',
+    'expandable_segments:True,garbage_collection_threshold:0.8',
+)
 
 import train as base_train
 import train_v15 as v15_train
@@ -137,13 +144,14 @@ def main(argv=None):
         args.graph_actor_critic_share_encoder = False
         args.graph_auxiliary_loss = False
         args.graph_training_diagnostics = [
-            'signed_edge_counts_density_degrees_components_isolates',
-            'positive_negative_attention_entropy_and_max_weight',
-            'positive_negative_message_norm_and_gate_mean',
-            'gradient_norm_and_parameter_updates',
-            'same_type_embedding_dispersion',
-            'all_edge_ablation_actor_and_critic_counterfactuals',
+            'disabled_after_ablation_validation'
         ]
+        args.share_low_graph_snapshots = True
+        args.low_self_state_shared_prefix_dim = 1
+        args.cuda_allocator_config = os.environ.get(
+            'PYTORCH_CUDA_ALLOC_CONF', ''
+        )
+        args.cuda_cache_release = 'every_10_complete_ppo_updates'
         args.graph_counterfactual_ablation = (
             'zero_all_bit_packed_signed_edges_keep_nodes_and_candidates'
         )

@@ -1,0 +1,14 @@
+
+ATTEMPT_STARTED 2026-11-04T02:44:36+08:00
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 1, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 10, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 20, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 30, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 40, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 50, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 60, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 70, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 80, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 90, "total": 100}
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 100, "total": 100}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/Greedy-gap/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10

@@ -1,0 +1,21 @@
+{
+  "started_at": "2026-11-08T13:27:57+08:00",
+  "unit": "ppo-sgat-old-best240-envfixed-fixed100-20261108-132757.service",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/evaluations/fixed100_oldbest240_envfixed_20261108",
+  "startup_state": {
+    "MainPID": "2391053",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "workers": 4,
+  "device": "cpu",
+  "scenes": 100,
+  "steps_per_scene": 200,
+  "models": [
+    "sgat_old_best240"
+  ],
+  "live_monitoring": false,
+  "launch_metadata_recovered_at": "2026-11-08T13:28:36+08:00",
+  "launch_metadata_error": "Launch service succeeded; primary_metrics field missing only in launch-record writer; corrected without relaunching."
+}

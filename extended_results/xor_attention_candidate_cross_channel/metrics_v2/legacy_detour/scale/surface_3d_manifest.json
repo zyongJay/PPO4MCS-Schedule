@@ -1,0 +1,112 @@
+{
+  "group": "scale",
+  "plot_type": "3d_surface",
+  "x_field": "ev",
+  "y_field": "mcs",
+  "z_field": "legacy_avg_ev_detour_distance_km",
+  "x_values": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700
+  ],
+  "y_values": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "z_grid": [
+    [
+      1.7730755235623812,
+      1.9074043614686542,
+      1.9921050192513792,
+      2.0329219175576894,
+      2.07793570323326,
+      2.0789859440119254,
+      2.07824779282496
+    ],
+    [
+      1.7146966644744892,
+      1.700137012371101,
+      1.7236638808210605,
+      1.763660760681189,
+      1.7994409303075585,
+      1.8046236430086653,
+      1.8071232848495913
+    ],
+    [
+      1.7094293496906554,
+      1.6430224381241154,
+      1.6426094344417206,
+      1.6457889604769378,
+      1.6508970518264645,
+      1.6659055692946165,
+      1.6640465725682931
+    ],
+    [
+      1.7152835168477305,
+      1.6275507470746304,
+      1.5965269386625769,
+      1.5726205036798035,
+      1.5757961233116426,
+      1.5682925582119185,
+      1.5752413426496605
+    ],
+    [
+      1.7042920081701982,
+      1.6173564691708036,
+      1.5718330834768883,
+      1.5520335635956874,
+      1.5380439757350581,
+      1.5197025288261787,
+      1.5075914846899943
+    ]
+  ],
+  "z_min": 1.5075914846899943,
+  "z_max": 2.0789859440119254,
+  "original_grid_points": 35,
+  "scenarios_per_point": 100,
+  "colormap": "low_purple_high_red",
+  "colors_low_to_high": [
+    "#8000ff",
+    "#004bff",
+    "#00d9ff",
+    "#20ed58",
+    "#fff000",
+    "#ff0000"
+  ],
+  "camera_elevation": 28,
+  "camera_azimuth": -135,
+  "x_axis_limits": [
+    100,
+    700
+  ],
+  "y_axis_limits": [
+    50,
+    10
+  ],
+  "view": "restored original rising-face-toward-viewer presentation",
+  "surface": "bilinear interpolation only for displaying the mesh; no extrapolation or additional test observations",
+  "formula": "per-scene legacy_ev_detour_total_km / detour_ev_count, then equal mean of valid scenes",
+  "legacy_bias_warning": "legacy values retain initialization/track-index bias and negatives; no clipping or absolute value",
+  "source_sha256": {
+    "ev_detour_distance_vs_evs_legacy.svg": "afcc9415c411519717b5e79011e1ca6c009f5261f99ea1748dd655a21270560c",
+    "summary.csv": "5bc38ec55793b0ce8912988694aaf2b7891e61c04a2064cff47e964dc3b2993e",
+    "scenarios.csv": "44f8ad8cebcba04e2855d0e846d531d3a97ce7aa5835c747dcbe12814b7135c6",
+    "manifest.json": "0be000498d7e6e5afeb012d31b5347bc6a5d3b16811582a65bf10ee965c17583",
+    "ev_detour_distance_vs_evs_legacy.png": "d54aa8ec82a232867f30cd9dce2137905314a63d046881635f270b02ad362da0"
+  },
+  "files": {
+    "ev_detour_distance_vs_evs_3d_legacy.png": "94d83945ff5b291e2b0e758f54e57235b8f3c688ee1a3563d1d3fed14ecb1996",
+    "ev_detour_distance_vs_evs_3d_legacy.svg": "c8d98a9732130aa7ad1f65f4113449abe7ba53a8ef0d387b350629da2ec1cf57"
+  },
+  "grid_csv_sha256": "f76ea8a799c5480901d4576183be7f783f677524faa959ddd6f88873206e1a21",
+  "plotting_source_sha256": "8c0c43fe320aa56845dc8622b20e18700b9d1e2d4e6b41c5d574c7154c307f39",
+  "original_line_charts_unchanged": true,
+  "no_new_simulation": true
+}

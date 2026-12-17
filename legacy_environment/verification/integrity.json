@@ -1,0 +1,17 @@
+{
+  "native_source_files": 344,
+  "original_training_sources": {
+    "XORSGAT": 203,
+    "gat-mappo": 212,
+    "handcrafted(4prior)": 182,
+    "MFCSCN": 235,
+    "sa-madrl-m": 210,
+    "gat-d3qn-original": 213
+  },
+  "all_old_checkpoint_hashes_verified": true,
+  "frozen_forecaster_hashes_verified": true,
+  "datasets": {
+    "/srv/AI_projects/zyongjay/PPO_v10/data/track/20140803.csv": "382d95eb5f60472b6b28b2f87157dae53022beb3be2b93ca994d2a1d114b5657"
+  },
+  "registry_sha256": "3257c0a4daa8c8b0d251924d8045242b79b60dd3179806aeebc8ee60eb3d79e4"
+}

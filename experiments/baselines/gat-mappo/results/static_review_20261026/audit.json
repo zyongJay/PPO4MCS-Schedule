@@ -1,0 +1,194 @@
+{
+  "scope": "Static AST/source/config review only; no simulations, tests or training executed",
+  "strict_only_graph_module_differs_vs_current_XORSGCN_noprior": false,
+  "material_additional_difference": {
+    "auxiliary_loss": {
+      "xorsgcn": "signed_edge_geometry_v1",
+      "xorsgcn_lambda": 0.01,
+      "gat_mappo": "none",
+      "gat_mappo_lambda": 0.0
+    }
+  },
+  "default_config_comparison": {
+    "model": {
+      "gat_mappo": "gat_mappo",
+      "xorsgcn_noprior": "xorsgcn",
+      "equal": false
+    },
+    "episodes": {
+      "gat_mappo": 1500,
+      "xorsgcn_noprior": 1500,
+      "equal": true
+    },
+    "seed": {
+      "gat_mappo": 42,
+      "xorsgcn_noprior": 42,
+      "equal": true
+    },
+    "max_steps": {
+      "gat_mappo": 200,
+      "xorsgcn_noprior": 200,
+      "equal": true
+    },
+    "episodes_per_update": {
+      "gat_mappo": 8,
+      "xorsgcn_noprior": 8,
+      "equal": true
+    },
+    "epochs": {
+      "gat_mappo": 5,
+      "xorsgcn_noprior": 5,
+      "equal": true
+    },
+    "minibatch": {
+      "gat_mappo": 512,
+      "xorsgcn_noprior": 512,
+      "equal": true
+    },
+    "microbatch": {
+      "gat_mappo": 128,
+      "xorsgcn_noprior": 128,
+      "equal": true
+    },
+    "actor_lr": {
+      "gat_mappo": 0.0003,
+      "xorsgcn_noprior": 0.0003,
+      "equal": true
+    },
+    "critic_lr": {
+      "gat_mappo": 0.0005,
+      "xorsgcn_noprior": 0.0005,
+      "equal": true
+    },
+    "gamma": {
+      "gat_mappo": 0.99,
+      "xorsgcn_noprior": 0.99,
+      "equal": true
+    },
+    "gae_lambda": {
+      "gat_mappo": 0.95,
+      "xorsgcn_noprior": 0.95,
+      "equal": true
+    },
+    "success_gamma": {
+      "gat_mappo": 0.99,
+      "xorsgcn_noprior": 0.99,
+      "equal": true
+    },
+    "success_coef": {
+      "gat_mappo": 0.0,
+      "xorsgcn_noprior": 0.0,
+      "equal": true
+    },
+    "utility_scale": {
+      "gat_mappo": 1.0,
+      "xorsgcn_noprior": 1.0,
+      "equal": true
+    },
+    "utility_huber_delta": {
+      "gat_mappo": 1.0,
+      "xorsgcn_noprior": 1.0,
+      "equal": true
+    },
+    "clip": {
+      "gat_mappo": 0.2,
+      "xorsgcn_noprior": 0.2,
+      "equal": true
+    },
+    "entropy_coef": {
+      "gat_mappo": 0.01,
+      "xorsgcn_noprior": 0.01,
+      "equal": true
+    },
+    "max_grad_norm": {
+      "gat_mappo": 0.5,
+      "xorsgcn_noprior": 0.5,
+      "equal": true
+    },
+    "eval_every": {
+      "gat_mappo": 80,
+      "xorsgcn_noprior": 80,
+      "equal": true
+    },
+    "eval_seed": {
+      "gat_mappo": 4000,
+      "xorsgcn_noprior": 4000,
+      "equal": true
+    },
+    "eval_count": {
+      "gat_mappo": 16,
+      "xorsgcn_noprior": 16,
+      "equal": true
+    },
+    "checkpoint_every": {
+      "gat_mappo": 40,
+      "xorsgcn_noprior": 40,
+      "equal": true
+    },
+    "torch_threads": {
+      "gat_mappo": 1,
+      "xorsgcn_noprior": 1,
+      "equal": true
+    },
+    "auxiliary_objective": {
+      "gat_mappo": "none",
+      "xorsgcn_noprior": "signed_edge_geometry_v1",
+      "equal": false
+    },
+    "reward": {
+      "gat_mappo": {
+        "event_weight": 0.75,
+        "wait_weight": 0.25,
+        "base_credit": 0.2,
+        "marginal_weight": 0.8,
+        "failure_penalty": 1.5,
+        "profit_weight": 0.15,
+        "profit_reference": 40.0,
+        "wait_base": 0.03,
+        "wait_streak": 0.05,
+        "wait_normalizer": 10.0,
+        "safety_penalty": 2.0,
+        "responsibility_decay": 0.92,
+        "responsibility_age": 12
+      },
+      "xorsgcn_noprior": {
+        "event_weight": 0.75,
+        "wait_weight": 0.25,
+        "base_credit": 0.2,
+        "marginal_weight": 0.8,
+        "failure_penalty": 1.5,
+        "profit_weight": 0.15,
+        "profit_reference": 40.0,
+        "wait_base": 0.03,
+        "wait_streak": 0.05,
+        "wait_normalizer": 10.0,
+        "safety_penalty": 2.0,
+        "responsibility_decay": 0.92,
+        "responsibility_age": 12
+      },
+      "equal": true
+    }
+  },
+  "reward_all_13_coefficients_identical": true,
+  "task_head_constructor_AST_equal_excluding_encoder": true,
+  "same_Actor_forward": true,
+  "same_Critic_forward": true,
+  "same_decision_and_distribution": true,
+  "same_Serve_GAE_buffer": true,
+  "same_main_PPO_terms": true,
+  "raw_observation_matches": "noprior; not the unmasked XORSGCN formal",
+  "source_integrity": {
+    "XORSGCN_noprior": {
+      "count": 187,
+      "changed": []
+    },
+    "GAT_MAPPO_acceptance": {
+      "count": 212,
+      "changed": []
+    }
+  },
+  "shared_source_count": 175,
+  "shared_source_differences": [],
+  "acceptance_budget_note": "Saved acceptance config has episodes8/eval_count2, while formal defaults are1500/16",
+  "initialization_note": "Task-head constructors and initialization rules match; encoder RNG consumption changes exact initial head tensors"
+}

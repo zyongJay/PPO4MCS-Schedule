@@ -1,0 +1,10 @@
+test_checkpoint_depth_reconstruction_and_full200_training_inference_parity (experiments.candidate_cross_channel_v1.num_aggre.test_depth.DepthTests.test_checkpoint_depth_reconstruction_and_full200_training_inference_parity) ... ok
+test_common_initial_weights_rng_parameter_counts_and_optimizer_coverage (experiments.candidate_cross_channel_v1.num_aggre.test_depth.DepthTests.test_common_initial_weights_rng_parameter_counts_and_optimizer_coverage) ... ok
+test_original_sources_and_baseline_defaults_unchanged (experiments.candidate_cross_channel_v1.num_aggre.test_depth.DepthTests.test_original_sources_and_baseline_defaults_unchanged) ... ok
+test_readout_uses_final_and_first_stages_all_layers_receive_gradients (experiments.candidate_cross_channel_v1.num_aggre.test_depth.DepthTests.test_readout_uses_final_and_first_stages_all_layers_receive_gradients) ... ok
+test_two_layers_exact_native_outputs_and_gradients_shared_and_mixed_graphs (experiments.candidate_cross_channel_v1.num_aggre.test_depth.DepthTests.test_two_layers_exact_native_outputs_and_gradients_shared_and_mixed_graphs) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 29.325s
+
+OK

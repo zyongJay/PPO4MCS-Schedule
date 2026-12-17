@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-08T17:33:52+08:00",
+  "case": {
+    "model": "handcrafted(4prior)",
+    "ev": 900,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": "9f97cf1ef05ac41fd0a31b5391a26272908f8870a6f8db6e70a3d239ab0d36c3",
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true
+}

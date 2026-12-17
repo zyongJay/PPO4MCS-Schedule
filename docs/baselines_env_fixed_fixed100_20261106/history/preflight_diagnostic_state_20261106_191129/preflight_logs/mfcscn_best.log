@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py", line 405, in <module>
+    try:main()
+        ^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py", line 385, in main
+    checked=native_parity()
+            ^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py", line 325, in native_parity
+    assert physical_state(mine)==physical_state(reference)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

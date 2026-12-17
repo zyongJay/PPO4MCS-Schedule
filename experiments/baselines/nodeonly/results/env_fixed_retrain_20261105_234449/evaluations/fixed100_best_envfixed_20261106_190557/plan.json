@@ -1,0 +1,210 @@
+{
+  "root": "/srv/AI_projects/zyongjay/PPO_v10",
+  "created_at": "2026-11-06T19:05:57+08:00",
+  "code": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106",
+  "seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124,
+    4125,
+    4126,
+    4127,
+    4128,
+    4129,
+    4130,
+    4131,
+    4132,
+    4133,
+    4134,
+    4135,
+    4136,
+    4137,
+    4138,
+    4139,
+    4140,
+    4141,
+    4142,
+    4143,
+    4144,
+    4145,
+    4146,
+    4147,
+    4148,
+    4149,
+    4150,
+    4151,
+    4152,
+    4153,
+    4154,
+    4155,
+    4156,
+    4157,
+    4158,
+    4159,
+    4160,
+    4161,
+    4162,
+    4163,
+    4164,
+    4165,
+    4166,
+    4167,
+    4168,
+    4169,
+    4170,
+    4171,
+    4172,
+    4173,
+    4174,
+    4175,
+    4176,
+    4177,
+    4178,
+    4179,
+    4180,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187,
+    4188,
+    4189,
+    4190,
+    4191,
+    4192,
+    4193,
+    4194,
+    4195,
+    4196,
+    4197,
+    4198,
+    4199
+  ],
+  "horizon": 200,
+  "workers": 4,
+  "model_concurrency": 1,
+  "device": "cpu",
+  "kinds": [
+    "best",
+    "latest"
+  ],
+  "jobs": [
+    {
+      "key": "gat_mappo",
+      "label": "GAT-MAPPO",
+      "module": "experiments.baselines.gat-mappo.train",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+      "checkpoints": {
+        "best": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/checkpoints/best_model.pt",
+          "episode": 560,
+          "sha256": "85c5565817b7326330395d2501e192c1db4c449295980e56e9cb32c40b4a9642"
+        },
+        "latest": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/checkpoints/latest_model.pt",
+          "episode": 1500,
+          "sha256": "e152045e92672daba19f9abb2e9fae7082ab356222ff496e6f5421b2c53be528"
+        }
+      },
+      "outputs": {
+        "best": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+        "latest": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557"
+      }
+    },
+    {
+      "key": "nodeonly",
+      "label": "NodeOnly (4prior)",
+      "module": "experiments.baselines.nodeonly.train",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449",
+      "checkpoints": {
+        "best": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/checkpoints/best_model.pt",
+          "episode": 1280,
+          "sha256": "8a395ea2b46acc398e001bb171651635aaac6a16d4708b6d20f9f899631d4634"
+        },
+        "latest": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/checkpoints/latest_model.pt",
+          "episode": 1500,
+          "sha256": "8753173b3a55b8a9df56f3fdbc527bc53302dec2bccfd55bd58c63cf0fcf7563"
+        }
+      },
+      "outputs": {
+        "best": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+        "latest": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557"
+      }
+    },
+    {
+      "key": "mfcscn",
+      "label": "MFCSCN",
+      "module": "experiments.baselines.mfcscn.train",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+      "checkpoints": {
+        "best": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/checkpoints/best_model.pt",
+          "episode": 1360,
+          "sha256": "9db0000d52333923f06fb2cd04fa0daea94fd93529e52c78844b35a25983ad9e"
+        },
+        "latest": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/checkpoints/latest_model.pt",
+          "episode": 1500,
+          "sha256": "c20b3129bdfede2156fe5acc63dd84cfa223972746aeceb4e42f40eff441ff1e"
+        }
+      },
+      "outputs": {
+        "best": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_best_envfixed_20261106_190557",
+        "latest": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_latest_envfixed_20261106_190557"
+      }
+    },
+    {
+      "key": "sa_madrl_m_optimized",
+      "label": "SA-MADRL-M optimized",
+      "module": "experiments.baselines.sa_madrl_m_optimized.train",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449",
+      "checkpoints": {
+        "best": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/checkpoints/best_model.pt",
+          "episode": 1440,
+          "sha256": "da7fead41f4a2bfe6959083120962fce1c29ea6cab256f2cfe0cb09688efab40"
+        },
+        "latest": {
+          "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/checkpoints/latest_model.pt",
+          "episode": 1500,
+          "sha256": "8f724c9087628c8256af60045b7bd9491b52ec4cf878c810ab8a34a67dc6da37"
+        }
+      },
+      "outputs": {
+        "best": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+        "latest": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557"
+      }
+    }
+  ],
+  "reference": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/evaluations/fixed100_oldbest880_newbest1500_envfixed_20261105_192909/scenarios.csv",
+  "reference_policy": "new_best1500",
+  "reference_sha256": "f910045ef22f9686e5f4a6a90c23816967c8aae670e9738df590387a66d687a9",
+  "summary_output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/env_fixed_baselines_best_latest_fixed100_20261106_190557",
+  "live_monitoring": false
+}

@@ -1,0 +1,7 @@
+{
+  "completed_at": "2026-10-27T21:10:46+08:00",
+  "purpose": "smoke",
+  "forecast_scenes": 6,
+  "ppo_episodes": 3,
+  "latest_model": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/ppo/checkpoints/latest_model.pt"
+}

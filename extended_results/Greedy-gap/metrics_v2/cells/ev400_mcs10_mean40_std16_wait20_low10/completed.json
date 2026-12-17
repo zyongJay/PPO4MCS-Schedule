@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-04T02:02:45+08:00",
+  "case": {
+    "model": "Greedy-gap",
+    "ev": 400,
+    "mcs": 10,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_episode": null,
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "historical_metrics_equal": false
+}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/run_queue.py", line 108, in main
+    assert code==0,'Training failed; see '+slot['log']
+           ^^^^^^^
+AssertionError: Training failed; see /srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/runs/lr_0.005/resume_once_unchanged.log
+
+LR_QUEUE_FINISHED completed_with_failures

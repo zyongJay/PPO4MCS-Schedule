@@ -1,0 +1,10 @@
+{
+  "scenarios": 300,
+  "newly_evaluated": 100,
+  "checkpoint_episode": 1500,
+  "seed_first": 4000,
+  "seed_last": 4299,
+  "old_results_unchanged": true,
+  "combined_scenarios_sha256": "c73ae01859e8ece294dfadbac740ff1a17cea3817c60fa02c25a87d6de6d4ba7",
+  "completed_at": "2026-10-25T19:17:44.649448+08:00"
+}

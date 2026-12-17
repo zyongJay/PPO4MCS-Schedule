@@ -1,0 +1,25 @@
+{
+  "completed_at": "2026-11-04T06:10:51+08:00",
+  "cells": 131,
+  "scenarios": 13100,
+  "models": [
+    "XORSGAT",
+    "gat-mappo",
+    "handcrafted(4prior)",
+    "Greedy-gap",
+    "MFCSCN",
+    "sa-madrl-m",
+    "gat-d3qn-original"
+  ],
+  "views": [
+    "scale",
+    "electricity",
+    "waiting",
+    "energy_threshold",
+    "models"
+  ],
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "all_eight_KPIs_saved": true,
+  "all_required_plots_generated": true,
+  "no_training": true
+}

@@ -1,0 +1,8 @@
+{
+  "updated_at": "2026-11-04T15:34:08+08:00",
+  "greedy_scenarios": 100,
+  "phase": "waiting_for_original_models_before_eight_policy_summary",
+  "pending_models": [
+    "gat-mappo"
+  ]
+}

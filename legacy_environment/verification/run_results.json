@@ -1,0 +1,163 @@
+[
+  {
+    "name": "gat-mappo_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "gat-mappo",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/gat-mappo_seed4100"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/gat-mappo_seed4100\n"
+  },
+  {
+    "name": "handcrafted(4prior)_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "handcrafted(4prior)",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/handcrafted(4prior)_seed4100"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/handcrafted(4prior)_seed4100\n"
+  },
+  {
+    "name": "MFCSCN_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "MFCSCN",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/MFCSCN_seed4100"
+    ],
+    "exit_code": 1,
+    "output": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/experiments/baselines/mfcscn/forecasting/model.py\", line 18, in lightgbm\n    return importlib.import_module('lightgbm')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/importlib/__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1324, in _find_and_load_unlocked\nModuleNotFoundError: No module named 'lightgbm'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py\", line 236, in <module>\n    main()\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py\", line 188, in main\n    agent, engine, episode, generation = load(c)\n                                         ^^^^^^^\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/extended_results/evaluation_v2/loaders.py\", line 76, in load\n    forecaster = load_forecaster(entry['forecaster_directory'])\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/experiments/baselines/mfcscn/forecasting/adapter.py\", line 25, in load_forecaster\n    result = Forecaster(directory or bootstrap.FORECASTER)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/experiments/baselines/mfcscn/forecasting/model.py\", line 41, in __init__\n    self.model = lightgbm().Booster(model_file=str(self.directory / 'lightgbm.txt'))\n                 ^^^^^^^^^^\n  File \"/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/experiments/baselines/mfcscn/forecasting/model.py\", line 20, in lightgbm\n    raise RuntimeError('Install mfcscn/requirements.txt to mfcscn/.deps before training/loading LightGBM') from error\nRuntimeError: Install mfcscn/requirements.txt to mfcscn/.deps before training/loading LightGBM\n"
+  },
+  {
+    "name": "sa-madrl-m_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "sa-madrl-m",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/sa-madrl-m_seed4100"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/sa-madrl-m_seed4100\n"
+  },
+  {
+    "name": "gat-d3qn-original_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "gat-d3qn-original",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/gat-d3qn-original_seed4100"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/gat-d3qn-original_seed4100\n"
+  },
+  {
+    "name": "Greedy-gap_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "Greedy-gap",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/Greedy-gap_seed4100"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/Greedy-gap_seed4100\n"
+  },
+  {
+    "name": "Static_seed4100",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "Static",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/Static_seed4100"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/Static_seed4100\n"
+  },
+  {
+    "name": "XORSGAT_seed4100_ev500_mcs20",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "XORSGAT",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/XORSGAT_seed4100_ev500_mcs20",
+      "--ev",
+      "500",
+      "--mcs",
+      "20"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/XORSGAT_seed4100_ev500_mcs20\n"
+  },
+  {
+    "name": "XORSGAT_seed4100_mean30_std8",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/evaluate.py",
+      "--model",
+      "XORSGAT",
+      "--seeds",
+      "4100",
+      "--require-history",
+      "--output",
+      "/srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/XORSGAT_seed4100_mean30_std8",
+      "--mean",
+      "30",
+      "--std",
+      "8"
+    ],
+    "exit_code": 0,
+    "output": "{\"seed\": 4100, \"completed\": 1, \"total\": 1, \"historical_parity\": true}\nCOMPLETED /srv/AI_projects/zyongjay/PPO_v10/legacy_environment/verification/XORSGAT_seed4100_mean30_std8\n"
+  }
+]

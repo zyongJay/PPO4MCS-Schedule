@@ -1,0 +1,3 @@
+local_return_per_mcs,charge_success_rate,total_ev_charging_net_profit,avg_ev_charging_delay_min,mcs_success_events,fcs_success_events,indirect_fcs_credit_events,episode,scenario_count
+3.789625889420061,0.8218390804597702,7772.580956037604,6.8951149425287355,137.5,96.0,0.0,0,2
+3.303415993397318,0.8147988505747126,7534.166056513575,6.854585727969349,139.5,92.0,0.5,8,2

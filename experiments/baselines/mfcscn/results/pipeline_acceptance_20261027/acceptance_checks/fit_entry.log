@@ -1,0 +1,6 @@
+/home/codex1/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-6sc9hsgq because there was an issue with the default path (/home/codex1/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+[1/3] collect: verified, skipping completed stage
+[2/3] lightgbm: /srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python -u -m experiments.baselines.mfcscn.forecasting.fit --output-dir /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecaster --data-dir /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecast_data --threads 1 --holdout-fraction 0.2
+{"output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecaster", "validation": {"mae": 0.1602307093961751, "rmse": 0.22550198285036735}, "persistence": {"mae": 0.1418803483247757, "rmse": 0.24225907027721405}}
+PIPELINE stopped_after_stage /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/pipeline_acceptance_20261027

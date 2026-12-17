@@ -1,0 +1,19 @@
+{
+  "stage": "gpu_startup_check",
+  "model": "sa-madrl-m",
+  "started_at": "2026-11-06T17:27:37+08:00",
+  "pid": 3419081,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py",
+    "--key",
+    "sa_madrl_m_optimized",
+    "--device",
+    "cuda"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/sa_madrl_m_optimized/gpu_startup_check.log",
+  "returncode": 0,
+  "finished_at": "2026-11-06T17:27:43+08:00"
+}

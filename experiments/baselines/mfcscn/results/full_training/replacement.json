@@ -1,0 +1,14 @@
+{
+  "replaced_at": "2026-10-28T01:28:35+08:00",
+  "authorized": "user requested overwriting previous RL version/results in current directory",
+  "new_version": "mfcscn_forecast_quasi_mappo_local_outcome_v2",
+  "predictor_files_sha256": {
+    "learning_curves.png": "50b182c2ba3485e35e1cb76944bf16c1c7696c49c39daef528a787289bebba0f",
+    "holdout_predictions.npz": "e2593c053c0d326ae8287c563356e68a8ec9be0caf683ea24c282f5c89b62efe",
+    "metadata.json": "a70f503c6887b302383d1a971846661ab63de8542f6c2cbcea291f8b6ff4ba6d",
+    "completed.json": "583a9f2cc3ec1ba1f274467b8cdb77b048fc8c755254f87018070368f7584948",
+    "lightgbm.txt": "13fb8d35c5e2332925720a2421ab36f08c95af1e52cad19d9fe40abfe99d415d"
+  },
+  "predictor_retrained": false,
+  "training_output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/ppo"
+}

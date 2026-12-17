@@ -1,0 +1,21 @@
+{
+  "version": "gat_d3qn_original_local_q_aligned_v2",
+  "q_input": 735,
+  "parameters": 568587,
+  "source_files": 213,
+  "unit_tests": 11,
+  "gpu_episodes": 8,
+  "physical_steps": 1600,
+  "gradient_steps": 64,
+  "gamma": 0.99,
+  "only_default_config_difference": "reward",
+  "same_raw_feature_builder": true,
+  "same_reward_implementation": true,
+  "historical_result_files_unchanged": 475,
+  "legacy_v1_inference_verified": true,
+  "cpu_v2_restore_verified": true,
+  "formal_eval_guard_verified": true,
+  "td_loss": 185.023643318596,
+  "learning_seconds": 19.39965126599418,
+  "auxiliary_loss": 0.0
+}

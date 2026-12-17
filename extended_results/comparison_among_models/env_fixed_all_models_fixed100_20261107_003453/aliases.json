@@ -1,0 +1,15 @@
+[
+  {
+    "model_key": "xorsgat",
+    "kind": "latest",
+    "episode": 1500,
+    "evaluation_source": "xorsgat_best",
+    "reason": "Best1500 and Latest1500 Actor weights are exactly equal; deterministic Actor-only CPU inference results reused",
+    "actor_state_tensors_exactly_equal": true,
+    "best_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/best_model.pt",
+    "best_checkpoint_sha256": "2ddb2828c7da648f577aa86fe06e2de6b1059bcecb2dafab4626bd0dcb70c127",
+    "latest_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/latest_model.pt",
+    "latest_checkpoint_sha256": "588698cc4096c6e5808624689b2206bbffd0a81ff4ee31cbeafc8b8429d45ecb",
+    "additional_test_scenarios": 0
+  }
+]

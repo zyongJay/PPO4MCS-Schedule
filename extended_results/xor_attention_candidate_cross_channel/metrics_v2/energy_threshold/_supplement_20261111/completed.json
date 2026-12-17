@@ -1,0 +1,11 @@
+{
+  "completed_at": "2026-11-11T17:09:14+08:00",
+  "new_cells": 17,
+  "new_scenarios": 1700,
+  "combined_cells": 32,
+  "combined_scenarios": 3200,
+  "protected_inputs_unchanged": true,
+  "old_results_reused_without_replay": true,
+  "all8_metrics": true,
+  "both_detour_definitions": true
+}

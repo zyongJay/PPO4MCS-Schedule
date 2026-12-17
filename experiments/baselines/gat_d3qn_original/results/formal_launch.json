@@ -1,0 +1,10 @@
+{
+  "model": "GAT-D3QN-original",
+  "episodes": 1500,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/formal",
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/formal_training.log",
+  "overwrite_previous_formal": true,
+  "auxiliary_loss": false,
+  "q_input_dim": 735,
+  "requested_at": "2026-10-27T15:59:24.162955+08:00"
+}

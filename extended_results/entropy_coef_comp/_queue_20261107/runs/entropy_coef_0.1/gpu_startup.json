@@ -1,0 +1,20 @@
+{
+  "stage": "gpu_startup",
+  "entropy_coef": 0.1,
+  "pid": 1714281,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/run_training.py",
+    "--entropy-coef",
+    "0.1",
+    "--device",
+    "cuda",
+    "--smoke"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/runs/entropy_coef_0.1/gpu_startup.log",
+  "started_at": "2026-11-07T17:09:29+08:00",
+  "returncode": 0,
+  "finished_at": "2026-11-07T17:09:35+08:00"
+}

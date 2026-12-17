@@ -1,0 +1,11 @@
+{
+  "episode": 8,
+  "updates": 1,
+  "gradient_steps": 64,
+  "selection": {
+    "selected_return": -914.0522163506583,
+    "selected_episode": 0,
+    "criterion": "maximum mean undiscounted scheduled makespan return"
+  },
+  "completed_at": "2026-10-25T20:05:08.282447+08:00"
+}

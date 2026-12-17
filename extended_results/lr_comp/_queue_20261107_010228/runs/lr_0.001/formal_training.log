@@ -1,0 +1,221 @@
+LR_TRAINING {"lr": 0.001, "device": "cuda", "smoke": false, "resume": false, "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.001", "episodes": 1500}
+START {"first_episode": 1, "target": 1500, "device": "cuda", "model": "xor_attention_candidate_cross_channel", "auxiliary": "none"}
+VALIDATION {"local_return_per_mcs": 1.179294576472413, "charge_success_rate": 0.727665811841111, "total_ev_charging_net_profit": 7296.98120046718, "avg_ev_charging_delay_min": 9.180222128384697, "mcs_success_events": 117.9375, "fcs_success_events": 95.9375, "indirect_fcs_credit_events": 0.5625, "episode": 0, "scenario_count": 16}
+UPDATE {"episode": 8, "reward": 3.393554448503398, "success": 0.7862764771460424, "replay_error": 2.384185791015625e-07, "gpu_reserved_mib": 954.0}
+UPDATE {"episode": 16, "reward": 3.5619001710227343, "success": 0.7734916444075329, "replay_error": 4.76837158203125e-07, "gpu_reserved_mib": 954.0}
+UPDATE {"episode": 24, "reward": 4.113400935018009, "success": 0.7927522296544036, "replay_error": 4.76837158203125e-07, "gpu_reserved_mib": 958.0}
+UPDATE {"episode": 32, "reward": 4.602004716931074, "success": 0.8036824930977979, "replay_error": 7.152557373046875e-07, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 40, "reward": 4.8069743821212905, "success": 0.7729229048356565, "replay_error": 9.5367431640625e-07, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 48, "reward": 4.875114646497338, "success": 0.8327299331103679, "replay_error": 9.5367431640625e-07, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 56, "reward": 4.906873117532608, "success": 0.8045258183845141, "replay_error": 9.5367431640625e-07, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 64, "reward": 4.723613986962724, "success": 0.8274258060051027, "replay_error": 9.5367431640625e-07, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 72, "reward": 4.8432749614895325, "success": 0.8247296544035675, "replay_error": 9.5367431640625e-07, "gpu_reserved_mib": 998.0}
+VALIDATION {"local_return_per_mcs": 5.426321818375283, "charge_success_rate": 0.8474189692711724, "total_ev_charging_net_profit": 7983.212539754054, "avg_ev_charging_delay_min": 6.431369479173681, "mcs_success_events": 143.5625, "fcs_success_events": 106.25, "indirect_fcs_credit_events": 0.5625, "episode": 80, "scenario_count": 16}
+UPDATE {"episode": 80, "reward": 5.340571627605701, "success": 0.789053790412486, "replay_error": 1.430511474609375e-06, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 88, "reward": 5.339614512234315, "success": 0.8329166666666666, "replay_error": 1.430511474609375e-06, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 96, "reward": 5.941205239234153, "success": 0.8017343232101037, "replay_error": 1.9073486328125e-06, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 104, "reward": 5.958413368379249, "success": 0.8161231884057971, "replay_error": 1.9073486328125e-06, "gpu_reserved_mib": 972.0}
+UPDATE {"episode": 112, "reward": 5.271832765879026, "success": 0.8114785395763657, "replay_error": 2.384185791015625e-06, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 120, "reward": 5.928797593368978, "success": 0.8199207930237257, "replay_error": 1.9073486328125e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 128, "reward": 5.569448994648216, "success": 0.8371079867268224, "replay_error": 1.9073486328125e-06, "gpu_reserved_mib": 984.0}
+UPDATE {"episode": 136, "reward": 6.454750697976591, "success": 0.8249233556298774, "replay_error": 3.814697265625e-06, "gpu_reserved_mib": 984.0}
+UPDATE {"episode": 144, "reward": 5.944360825066228, "success": 0.8363193493599096, "replay_error": 2.86102294921875e-06, "gpu_reserved_mib": 984.0}
+UPDATE {"episode": 152, "reward": 5.698895632462419, "success": 0.8229933110367893, "replay_error": 2.86102294921875e-06, "gpu_reserved_mib": 984.0}
+VALIDATION {"local_return_per_mcs": 5.9455106844586165, "charge_success_rate": 0.8497266989891734, "total_ev_charging_net_profit": 7924.639030202155, "avg_ev_charging_delay_min": 6.2309888059003535, "mcs_success_events": 151.375, "fcs_success_events": 99.125, "indirect_fcs_credit_events": 0.75, "episode": 160, "scenario_count": 16}
+UPDATE {"episode": 160, "reward": 5.306748717024755, "success": 0.8449066332218507, "replay_error": 2.86102294921875e-06, "gpu_reserved_mib": 1004.0}
+UPDATE {"episode": 168, "reward": 5.547745709641201, "success": 0.8363609776810097, "replay_error": 2.86102294921875e-06, "gpu_reserved_mib": 952.0}
+UPDATE {"episode": 176, "reward": 6.271639850685704, "success": 0.8318422519509476, "replay_error": 3.814697265625e-06, "gpu_reserved_mib": 952.0}
+UPDATE {"episode": 184, "reward": 6.096221200727204, "success": 0.8522979375696766, "replay_error": 3.814697265625e-06, "gpu_reserved_mib": 972.0}
+UPDATE {"episode": 192, "reward": 5.87877514550042, "success": 0.833538182831661, "replay_error": 3.337860107421875e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 200, "reward": 6.306366503109652, "success": 0.8169509476031216, "replay_error": 3.814697265625e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 208, "reward": 6.1518315984690695, "success": 0.8336301560758081, "replay_error": 3.6954879760742188e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 216, "reward": 5.769615304783591, "success": 0.8627224697537653, "replay_error": 3.337860107421875e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 224, "reward": 6.417740543184614, "success": 0.8277964205816555, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 986.0}
+UPDATE {"episode": 232, "reward": 6.658772675331624, "success": 0.8390565774804906, "replay_error": 6.67572021484375e-06, "gpu_reserved_mib": 986.0}
+VALIDATION {"local_return_per_mcs": 5.907323959501779, "charge_success_rate": 0.8566156343291957, "total_ev_charging_net_profit": 7993.896077252026, "avg_ev_charging_delay_min": 6.003431717769148, "mcs_success_events": 153.875, "fcs_success_events": 98.6875, "indirect_fcs_credit_events": 0.75, "episode": 240, "scenario_count": 16}
+UPDATE {"episode": 240, "reward": 6.0320528829052975, "success": 0.8125788889886497, "replay_error": 6.198883056640625e-06, "gpu_reserved_mib": 986.0}
+UPDATE {"episode": 248, "reward": 6.6848360041634844, "success": 0.8464586840549781, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 912.0}
+UPDATE {"episode": 256, "reward": 6.106378758072016, "success": 0.841734949832776, "replay_error": 5.9604644775390625e-06, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 264, "reward": 6.030403223324439, "success": 0.8227156236672577, "replay_error": 6.67572021484375e-06, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 272, "reward": 5.630313729976342, "success": 0.8427968227424749, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 952.0}
+UPDATE {"episode": 280, "reward": 5.845652336637009, "success": 0.8406897993311038, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 956.0}
+UPDATE {"episode": 288, "reward": 6.806213531471574, "success": 0.8257274247491639, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 956.0}
+UPDATE {"episode": 296, "reward": 5.77648408786267, "success": 0.8511259754738015, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 956.0}
+UPDATE {"episode": 304, "reward": 5.403200896760071, "success": 0.8418474800416003, "replay_error": 8.58306884765625e-06, "gpu_reserved_mib": 956.0}
+UPDATE {"episode": 312, "reward": 6.256411907823092, "success": 0.8446295592491244, "replay_error": 7.152557373046875e-06, "gpu_reserved_mib": 1016.0}
+VALIDATION {"local_return_per_mcs": 6.131309628220953, "charge_success_rate": 0.8593274468212461, "total_ev_charging_net_profit": 8068.391262452349, "avg_ev_charging_delay_min": 6.042997164298594, "mcs_success_events": 152.125, "fcs_success_events": 101.25, "indirect_fcs_credit_events": 0.625, "episode": 320, "scenario_count": 16}
+UPDATE {"episode": 320, "reward": 5.843008410527313, "success": 0.8518478260869565, "replay_error": 6.67572021484375e-06, "gpu_reserved_mib": 1016.0}
+UPDATE {"episode": 328, "reward": 6.5745034844487495, "success": 0.8449303232998885, "replay_error": 5.7220458984375e-06, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 336, "reward": 5.961229548138551, "success": 0.8406034002229654, "replay_error": 6.198883056640625e-06, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 344, "reward": 7.1922427159103295, "success": 0.8226546822742475, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 352, "reward": 5.982274228589295, "success": 0.859377978795837, "replay_error": 8.58306884765625e-06, "gpu_reserved_mib": 938.0}
+UPDATE {"episode": 360, "reward": 6.129214307661077, "success": 0.8489729654403566, "replay_error": 7.62939453125e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 368, "reward": 6.053159312103865, "success": 0.8644910514541386, "replay_error": 6.67572021484375e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 376, "reward": 6.023971627234646, "success": 0.8492781493868451, "replay_error": 9.059906005859375e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 384, "reward": 5.552304820220552, "success": 0.8695443143812709, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 392, "reward": 5.954771993785497, "success": 0.8435228539576365, "replay_error": 8.106231689453125e-06, "gpu_reserved_mib": 978.0}
+VALIDATION {"local_return_per_mcs": 6.17954677095201, "charge_success_rate": 0.8601712456884618, "total_ev_charging_net_profit": 8066.710761060242, "avg_ev_charging_delay_min": 5.976152985716745, "mcs_success_events": 154.0625, "fcs_success_events": 99.5625, "indirect_fcs_credit_events": 0.8125, "episode": 400, "scenario_count": 16}
+UPDATE {"episode": 400, "reward": 6.021498650991468, "success": 0.843683110367893, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 408, "reward": 6.14494717323821, "success": 0.8089548494983277, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 416, "reward": 6.34162551540024, "success": 0.8445211293424015, "replay_error": 7.867813110351562e-06, "gpu_reserved_mib": 934.0}
+UPDATE {"episode": 424, "reward": 6.455349712721636, "success": 0.8452295496547029, "replay_error": 8.58306884765625e-06, "gpu_reserved_mib": 934.0}
+UPDATE {"episode": 432, "reward": 6.195551655844139, "success": 0.8513441898049426, "replay_error": 8.58306884765625e-06, "gpu_reserved_mib": 940.0}
+UPDATE {"episode": 440, "reward": 6.755374762003755, "success": 0.8407873467112598, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 980.0}
+UPDATE {"episode": 448, "reward": 6.327389707742114, "success": 0.8461371237458193, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 980.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 57, "raw_replay_error": 2.002716064453125e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 1.9073486328125e-05, "affected_samples": 0, "checked_rollout_groups": 0, "original_group_replay_error": 0.0, "max_probability_difference": 0.0, "max_kl": 0.0, "first_episode": 449, "last_episode": 456, "accepted": true}
+UPDATE {"episode": 456, "reward": 6.143558611795226, "success": 0.8606322342184611, "replay_error": 2.002716064453125e-05, "gpu_reserved_mib": 980.0}
+UPDATE {"episode": 464, "reward": 6.126299195051567, "success": 0.8326546822742474, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 1040.0}
+UPDATE {"episode": 472, "reward": 6.285021291073999, "success": 0.8648913043478261, "replay_error": 9.5367431640625e-06, "gpu_reserved_mib": 1040.0}
+VALIDATION {"local_return_per_mcs": 5.961233178921972, "charge_success_rate": 0.8555920882808468, "total_ev_charging_net_profit": 8019.0886800522485, "avg_ev_charging_delay_min": 6.053326641564349, "mcs_success_events": 152.9375, "fcs_success_events": 99.375, "indirect_fcs_credit_events": 0.5625, "episode": 480, "scenario_count": 16}
+UPDATE {"episode": 480, "reward": 6.170419173476541, "success": 0.8468826644370123, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 1040.0}
+UPDATE {"episode": 488, "reward": 6.264381698307055, "success": 0.8395261984392419, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 496, "reward": 6.37866325881638, "success": 0.8305151025416564, "replay_error": 1.239776611328125e-05, "gpu_reserved_mib": 934.0}
+UPDATE {"episode": 504, "reward": 5.602252578551376, "success": 0.8658224562860541, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 512, "reward": 6.2340596225505935, "success": 0.8357957079152731, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 520, "reward": 6.216479367305061, "success": 0.8527801003344482, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 528, "reward": 5.594196110710822, "success": 0.831961912885826, "replay_error": 8.225440979003906e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 536, "reward": 5.458297773867413, "success": 0.8532859531772575, "replay_error": 7.62939453125e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 544, "reward": 6.3637879675254805, "success": 0.84625, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 552, "reward": 6.018477616711314, "success": 0.8763775878581102, "replay_error": 1.1682510375976562e-05, "gpu_reserved_mib": 978.0}
+VALIDATION {"local_return_per_mcs": 6.202185604682723, "charge_success_rate": 0.8576816784883242, "total_ev_charging_net_profit": 8018.9709662119485, "avg_ev_charging_delay_min": 6.002344480670093, "mcs_success_events": 152.5625, "fcs_success_events": 100.375, "indirect_fcs_credit_events": 0.375, "episode": 560, "scenario_count": 16}
+UPDATE {"episode": 560, "reward": 6.291117526384696, "success": 0.8490440356744704, "replay_error": 9.5367431640625e-06, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 568, "reward": 6.836793036891773, "success": 0.8347965440356744, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 942.0}
+UPDATE {"episode": 576, "reward": 5.827853809659533, "success": 0.8465911765368287, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 942.0}
+UPDATE {"episode": 584, "reward": 6.246175283064412, "success": 0.8489604236343367, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 942.0}
+UPDATE {"episode": 592, "reward": 5.656735650326078, "success": 0.8732274247491638, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 962.0}
+UPDATE {"episode": 600, "reward": 5.834693728980712, "success": 0.8528664994425864, "replay_error": 1.3589859008789062e-05, "gpu_reserved_mib": 962.0}
+UPDATE {"episode": 608, "reward": 6.3131577157473195, "success": 0.8152187848383501, "replay_error": 1.7881393432617188e-05, "gpu_reserved_mib": 966.0}
+UPDATE {"episode": 616, "reward": 6.293763095912489, "success": 0.8368208345491683, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 966.0}
+UPDATE {"episode": 624, "reward": 6.176396272791585, "success": 0.856758312570612, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 966.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 79, "raw_replay_error": 2.6702880859375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 1.9073486328125e-05, "affected_samples": 0, "checked_rollout_groups": 0, "original_group_replay_error": 0.0, "max_probability_difference": 0.0, "max_kl": 0.0, "first_episode": 625, "last_episode": 632, "accepted": true}
+UPDATE {"episode": 632, "reward": 6.184811117409266, "success": 0.8741206800445931, "replay_error": 2.6702880859375e-05, "gpu_reserved_mib": 966.0}
+VALIDATION {"local_return_per_mcs": 6.112987772528966, "charge_success_rate": 0.8600228483460903, "total_ev_charging_net_profit": 8014.561546031186, "avg_ev_charging_delay_min": 6.068606554847253, "mcs_success_events": 155.9375, "fcs_success_events": 97.75, "indirect_fcs_credit_events": 0.5, "episode": 640, "scenario_count": 16}
+UPDATE {"episode": 640, "reward": 6.393577815175039, "success": 0.8507831661092531, "replay_error": 9.5367431640625e-06, "gpu_reserved_mib": 966.0}
+UPDATE {"episode": 648, "reward": 5.762162612512565, "success": 0.8527271460423633, "replay_error": 1.4185905456542969e-05, "gpu_reserved_mib": 914.0}
+UPDATE {"episode": 656, "reward": 5.805944750651266, "success": 0.8476964882943143, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 664, "reward": 6.485238290487055, "success": 0.8422249874675466, "replay_error": 1.621246337890625e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 672, "reward": 6.758297148770458, "success": 0.8505821418149986, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 680, "reward": 6.369459152628895, "success": 0.8361886845039019, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 688, "reward": 6.421178833487607, "success": 0.8526570671814325, "replay_error": 1.1682510375976562e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 696, "reward": 6.359535635912695, "success": 0.8321314429904304, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 704, "reward": 6.452084918379484, "success": 0.8499400780379042, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 712, "reward": 6.429445266230345, "success": 0.841553790412486, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+VALIDATION {"local_return_per_mcs": 6.25360991486158, "charge_success_rate": 0.8597448289600682, "total_ev_charging_net_profit": 8030.271463649868, "avg_ev_charging_delay_min": 6.118195742893912, "mcs_success_events": 154.0, "fcs_success_events": 99.5, "indirect_fcs_credit_events": 0.4375, "episode": 720, "scenario_count": 16}
+UPDATE {"episode": 720, "reward": 6.388944768949142, "success": 0.8343010819061301, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 728, "reward": 5.974111765773949, "success": 0.8588202846176293, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 972.0}
+UPDATE {"episode": 736, "reward": 6.407347088583137, "success": 0.8366067447045709, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 744, "reward": 6.522296652105675, "success": 0.8678651059085841, "replay_error": 1.239776611328125e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 752, "reward": 6.326321998841202, "success": 0.8552006688963211, "replay_error": 1.811981201171875e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 760, "reward": 5.976194642194638, "success": 0.8372864993677658, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 974.0}
+UPDATE {"episode": 768, "reward": 5.940862297004324, "success": 0.8627140804920204, "replay_error": 1.1920928955078125e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 776, "reward": 6.081812688982517, "success": 0.8764697762115329, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 982.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 98, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.09808349609375e-05, "affected_samples": 1, "checked_rollout_groups": 1, "original_group_replay_error": 1.9073486328125e-06, "max_probability_difference": 4.085801628778141e-06, "max_kl": 6.015484895517404e-11, "first_episode": 777, "last_episode": 784, "accepted": true}
+UPDATE {"episode": 784, "reward": 6.129672692615314, "success": 0.869108138238573, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 982.0}
+UPDATE {"episode": 792, "reward": 6.413868087374418, "success": 0.8619342251950948, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 982.0}
+VALIDATION {"local_return_per_mcs": 6.072517715976381, "charge_success_rate": 0.8599489396047975, "total_ev_charging_net_profit": 8080.598037614087, "avg_ev_charging_delay_min": 6.123714815604588, "mcs_success_events": 151.6875, "fcs_success_events": 101.875, "indirect_fcs_credit_events": 0.5, "episode": 800, "scenario_count": 16}
+UPDATE {"episode": 800, "reward": 6.588055896814685, "success": 0.8594885730211816, "replay_error": 9.5367431640625e-06, "gpu_reserved_mib": 982.0}
+UPDATE {"episode": 808, "reward": 5.874779979778464, "success": 0.8527759197324415, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 816, "reward": 6.424101942338736, "success": 0.8331354515050168, "replay_error": 1.239776611328125e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 824, "reward": 5.770492029626255, "success": 0.8540404043467948, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 832, "reward": 6.1537359480666405, "success": 0.8450422736489267, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 840, "reward": 5.965522647698462, "success": 0.8546539920540503, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 848, "reward": 6.688105628489794, "success": 0.8438760633880271, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 856, "reward": 6.128017794524248, "success": 0.86520624303233, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 952.0}
+UPDATE {"episode": 864, "reward": 6.555988477959427, "success": 0.8522979375696768, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 952.0}
+UPDATE {"episode": 872, "reward": 6.317640380162836, "success": 0.8761440914158306, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 994.0}
+VALIDATION {"local_return_per_mcs": 6.465865247358421, "charge_success_rate": 0.8637024702026891, "total_ev_charging_net_profit": 8110.806590772931, "avg_ev_charging_delay_min": 6.09322637258423, "mcs_success_events": 155.0, "fcs_success_events": 99.6875, "indirect_fcs_credit_events": 0.4375, "episode": 880, "scenario_count": 16}
+UPDATE {"episode": 880, "reward": 5.933765533339712, "success": 0.8369230769230769, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 888, "reward": 6.587887281438524, "success": 0.8316011705685619, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 958.0}
+UPDATE {"episode": 896, "reward": 6.185947043662915, "success": 0.8431602171294321, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 958.0}
+UPDATE {"episode": 904, "reward": 6.179082716360007, "success": 0.8422460307662379, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 912, "reward": 6.259620186884071, "success": 0.828901511750578, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 920, "reward": 6.896696747481873, "success": 0.8409071906354515, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 928, "reward": 5.725775886074923, "success": 0.8450348383500557, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 936, "reward": 6.349536965059057, "success": 0.8394574944071589, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 944, "reward": 6.147718272841594, "success": 0.8528287473396169, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 952, "reward": 5.682311294066366, "success": 0.8516664273729491, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 978.0}
+VALIDATION {"local_return_per_mcs": 6.316550722207689, "charge_success_rate": 0.863501777924925, "total_ev_charging_net_profit": 8133.128352819107, "avg_ev_charging_delay_min": 6.047366477931659, "mcs_success_events": 153.4375, "fcs_success_events": 101.1875, "indirect_fcs_credit_events": 0.5, "episode": 960, "scenario_count": 16}
+UPDATE {"episode": 960, "reward": 5.9624397892728345, "success": 0.8585716276477146, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 978.0}
+UPDATE {"episode": 968, "reward": 5.894680245279035, "success": 0.8698174470457078, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 914.0}
+UPDATE {"episode": 976, "reward": 6.072460231973828, "success": 0.8277341137123746, "replay_error": 1.6450881958007812e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 984, "reward": 6.493452789204888, "success": 0.8363503344481606, "replay_error": 1.1682510375976562e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 992, "reward": 6.446336070529661, "success": 0.8407594760312151, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 125, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 1, "checked_rollout_groups": 1, "original_group_replay_error": 3.814697265625e-06, "max_probability_difference": 8.23740593247635e-06, "max_kl": 1.5711972393237937e-10, "first_episode": 993, "last_episode": 1000, "accepted": true}
+UPDATE {"episode": 1000, "reward": 5.9557174177062295, "success": 0.82724795333491, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1008, "reward": 5.305259951734663, "success": 0.8548319595058724, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1016, "reward": 6.573294916306532, "success": 0.8478623188405797, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1024, "reward": 6.449681332038548, "success": 0.8473494983277592, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1032, "reward": 5.992808170855132, "success": 0.8614821029082774, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+VALIDATION {"local_return_per_mcs": 6.090748421834187, "charge_success_rate": 0.8582823103484396, "total_ev_charging_net_profit": 8056.091647319398, "avg_ev_charging_delay_min": 6.142279634576104, "mcs_success_events": 154.1875, "fcs_success_events": 98.875, "indirect_fcs_credit_events": 0.4375, "episode": 1040, "scenario_count": 16}
+UPDATE {"episode": 1040, "reward": 6.429874559784532, "success": 0.833912575849401, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1048, "reward": 6.230627207185131, "success": 0.8264938684503902, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 892.0}
+UPDATE {"episode": 1056, "reward": 6.263352836559329, "success": 0.8434470045565756, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 972.0}
+UPDATE {"episode": 1064, "reward": 6.405258692231845, "success": 0.8279166666666666, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 992.0}
+UPDATE {"episode": 1072, "reward": 6.774918022761089, "success": 0.8611120401337793, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 992.0}
+UPDATE {"episode": 1080, "reward": 6.461184958006864, "success": 0.8507427536231884, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 996.0}
+UPDATE {"episode": 1088, "reward": 6.0196519041733545, "success": 0.8193798773690077, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 996.0}
+UPDATE {"episode": 1096, "reward": 5.74318871343789, "success": 0.8611245819397993, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 996.0}
+UPDATE {"episode": 1104, "reward": 6.725062910853687, "success": 0.8281141276290095, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 996.0}
+UPDATE {"episode": 1112, "reward": 5.998893357635769, "success": 0.8565663322185061, "replay_error": 1.239776611328125e-05, "gpu_reserved_mib": 996.0}
+VALIDATION {"local_return_per_mcs": 6.178761181607193, "charge_success_rate": 0.8597775676565433, "total_ev_charging_net_profit": 8045.614831084125, "avg_ev_charging_delay_min": 6.030312731476286, "mcs_success_events": 153.875, "fcs_success_events": 99.6875, "indirect_fcs_credit_events": 0.8125, "episode": 1120, "scenario_count": 16}
+UPDATE {"episode": 1120, "reward": 5.960553249895758, "success": 0.8594718506131549, "replay_error": 1.2636184692382812e-05, "gpu_reserved_mib": 996.0}
+UPDATE {"episode": 1128, "reward": 6.375268762583146, "success": 0.8318681960000898, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 954.0}
+UPDATE {"episode": 1136, "reward": 6.255717919070943, "success": 0.8695770109911487, "replay_error": 1.430511474609375e-05, "gpu_reserved_mib": 954.0}
+UPDATE {"episode": 1144, "reward": 6.361670167420542, "success": 0.8526114827201784, "replay_error": 1.5735626220703125e-05, "gpu_reserved_mib": 954.0}
+UPDATE {"episode": 1152, "reward": 6.17258874998305, "success": 0.8433333333333334, "replay_error": 1.4543533325195312e-05, "gpu_reserved_mib": 994.0}
+UPDATE {"episode": 1160, "reward": 6.1197958208595225, "success": 0.8389640711394433, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 994.0}
+UPDATE {"episode": 1168, "reward": 5.746221920039554, "success": 0.844340503019012, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 994.0}
+UPDATE {"episode": 1176, "reward": 5.579667083894128, "success": 0.8558785249863452, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 994.0}
+UPDATE {"episode": 1184, "reward": 6.634142873503129, "success": 0.8453037904124862, "replay_error": 1.239776611328125e-05, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 1192, "reward": 6.322952637140629, "success": 0.8493126791018533, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 998.0}
+VALIDATION {"local_return_per_mcs": 6.400986511215269, "charge_success_rate": 0.8603718958796286, "total_ev_charging_net_profit": 8004.604837256003, "avg_ev_charging_delay_min": 6.084841880653633, "mcs_success_events": 156.1875, "fcs_success_events": 97.5, "indirect_fcs_credit_events": 0.625, "episode": 1200, "scenario_count": 16}
+UPDATE {"episode": 1200, "reward": 5.9978837643593526, "success": 0.8612500000000001, "replay_error": 1.9073486328125e-05, "gpu_reserved_mib": 998.0}
+UPDATE {"episode": 1208, "reward": 6.726350631470614, "success": 0.8526083776645492, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 936.0}
+UPDATE {"episode": 1216, "reward": 6.256338891372438, "success": 0.8548076923076924, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1224, "reward": 5.726760195158355, "success": 0.8674442586399108, "replay_error": 1.1682510375976562e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1232, "reward": 6.029003233516713, "success": 0.8576254180602008, "replay_error": 1.3828277587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1240, "reward": 6.000156529356637, "success": 0.8309166086806881, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1248, "reward": 5.944212878095646, "success": 0.8497756410256411, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1256, "reward": 6.099525031451396, "success": 0.8773843366778149, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1264, "reward": 6.237044297443385, "success": 0.8428567411146928, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1272, "reward": 5.804327013009188, "success": 0.8347644927536232, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 976.0}
+VALIDATION {"local_return_per_mcs": 5.9608365861955335, "charge_success_rate": 0.8529101946832469, "total_ev_charging_net_profit": 7952.507027952002, "avg_ev_charging_delay_min": 6.099258971927304, "mcs_success_events": 155.1875, "fcs_success_events": 96.375, "indirect_fcs_credit_events": 0.375, "episode": 1280, "scenario_count": 16}
+UPDATE {"episode": 1280, "reward": 6.191065818598844, "success": 0.8372319738427121, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1288, "reward": 5.878236160215438, "success": 0.8281619286510591, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1296, "reward": 6.2521663790457955, "success": 0.8471915987669563, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1304, "reward": 5.9248328412256, "success": 0.8398062987736901, "replay_error": 1.9550323486328125e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1312, "reward": 6.18197319314204, "success": 0.8415301003344482, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1320, "reward": 6.174011870294695, "success": 0.8337225782436608, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1328, "reward": 6.424148736406218, "success": 0.8231661092530658, "replay_error": 1.71661376953125e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1336, "reward": 5.436879967107975, "success": 0.8433808120221165, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1344, "reward": 5.969715807076479, "success": 0.8385855629877369, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1352, "reward": 6.2064964388869495, "success": 0.8551570017133922, "replay_error": 1.239776611328125e-05, "gpu_reserved_mib": 976.0}
+VALIDATION {"local_return_per_mcs": 6.104076391713447, "charge_success_rate": 0.8546859544866183, "total_ev_charging_net_profit": 7952.263121970297, "avg_ev_charging_delay_min": 6.095169978414251, "mcs_success_events": 156.0625, "fcs_success_events": 95.875, "indirect_fcs_credit_events": 0.6875, "episode": 1360, "scenario_count": 16}
+UPDATE {"episode": 1360, "reward": 6.1985053773367795, "success": 0.8342725752508361, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 976.0}
+UPDATE {"episode": 1368, "reward": 6.583728472597434, "success": 0.8607608695652174, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 1376, "reward": 6.133841010089627, "success": 0.8361886845039019, "replay_error": 1.5735626220703125e-05, "gpu_reserved_mib": 932.0}
+UPDATE {"episode": 1384, "reward": 5.523395214982655, "success": 0.8056713279911412, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 932.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 174, "raw_replay_error": 3.24249267578125e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 3.24249267578125e-05, "affected_samples": 1, "checked_rollout_groups": 1, "original_group_replay_error": 1.9073486328125e-06, "max_probability_difference": 7.776242431867253e-06, "max_kl": 1.6772181829960344e-10, "first_episode": 1385, "last_episode": 1392, "accepted": true}
+UPDATE {"episode": 1392, "reward": 5.766197296504625, "success": 0.8227215719063545, "replay_error": 3.24249267578125e-05, "gpu_reserved_mib": 934.0}
+UPDATE {"episode": 1400, "reward": 5.6777933348513585, "success": 0.8293363317695823, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 942.0}
+UPDATE {"episode": 1408, "reward": 6.047719123380299, "success": 0.8261918082646854, "replay_error": 1.2874603271484375e-05, "gpu_reserved_mib": 1002.0}
+UPDATE {"episode": 1416, "reward": 5.69817850252156, "success": 0.8430518394648829, "replay_error": 1.71661376953125e-05, "gpu_reserved_mib": 1002.0}
+UPDATE {"episode": 1424, "reward": 6.321383866878243, "success": 0.8196999225606608, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 1002.0}
+UPDATE {"episode": 1432, "reward": 5.645946980212372, "success": 0.8555521069108025, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 1002.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 180, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 3.814697265625e-05, "affected_samples": 1, "checked_rollout_groups": 1, "original_group_replay_error": 1.52587890625e-05, "max_probability_difference": 3.258604833300538e-06, "max_kl": 3.5608437298224347e-11, "first_episode": 1433, "last_episode": 1440, "accepted": true}
+VALIDATION {"local_return_per_mcs": 5.965286855839449, "charge_success_rate": 0.8536871319760874, "total_ev_charging_net_profit": 7939.483901550369, "avg_ev_charging_delay_min": 6.139259336677815, "mcs_success_events": 156.6875, "fcs_success_events": 95.0, "indirect_fcs_credit_events": 0.8125, "episode": 1440, "scenario_count": 16}
+UPDATE {"episode": 1440, "reward": 5.958923712351537, "success": 0.8382560810456929, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 1002.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 181, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 1.52587890625e-05, "affected_samples": 0, "checked_rollout_groups": 0, "original_group_replay_error": 0.0, "max_probability_difference": 0.0, "max_kl": 0.0, "first_episode": 1441, "last_episode": 1448, "accepted": true}
+UPDATE {"episode": 1448, "reward": 6.293776113170704, "success": 0.8317454527769672, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 914.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 182, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 2.288818359375e-05, "affected_samples": 2, "checked_rollout_groups": 2, "original_group_replay_error": 7.62939453125e-06, "max_probability_difference": 2.873420361149126e-06, "max_kl": 3.112755500133801e-11, "first_episode": 1449, "last_episode": 1456, "accepted": true}
+UPDATE {"episode": 1456, "reward": 6.308278520427908, "success": 0.8305602006688964, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 918.0}
+UPDATE {"episode": 1464, "reward": 6.6579745141664635, "success": 0.8475929646173299, "replay_error": 1.621246337890625e-05, "gpu_reserved_mib": 918.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 184, "raw_replay_error": 2.288818359375e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 1.52587890625e-05, "affected_samples": 0, "checked_rollout_groups": 0, "original_group_replay_error": 0.0, "max_probability_difference": 0.0, "max_kl": 0.0, "first_episode": 1465, "last_episode": 1472, "accepted": true}
+UPDATE {"episode": 1472, "reward": 6.051343281494077, "success": 0.8497474336528174, "replay_error": 2.288818359375e-05, "gpu_reserved_mib": 918.0}
+UPDATE {"episode": 1480, "reward": 6.283796589457745, "success": 0.8229166666666667, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 938.0}
+NUMERIC_REPLAY_VERIFIED {"update_index": 186, "raw_replay_error": 3.814697265625e-05, "strict_tolerance": 2e-05, "numeric_ceiling": 0.0001, "verification_replay_error": 3.0517578125e-05, "affected_samples": 2, "checked_rollout_groups": 2, "original_group_replay_error": 3.814697265625e-06, "max_probability_difference": 2.5316650473783398e-06, "max_kl": 4.274037749212346e-11, "first_episode": 1481, "last_episode": 1488, "accepted": true}
+UPDATE {"episode": 1488, "reward": 5.629746552615154, "success": 0.8610095078299776, "replay_error": 3.814697265625e-05, "gpu_reserved_mib": 938.0}
+UPDATE {"episode": 1496, "reward": 6.045718352497378, "success": 0.8356047937569677, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 958.0}
+VALIDATION {"local_return_per_mcs": 6.0728856486955785, "charge_success_rate": 0.851193384173943, "total_ev_charging_net_profit": 7938.121659471201, "avg_ev_charging_delay_min": 6.193398576911854, "mcs_success_events": 155.875, "fcs_success_events": 95.0625, "indirect_fcs_credit_events": 0.5625, "episode": 1500, "scenario_count": 16}
+UPDATE {"episode": 1500, "reward": 6.720606083447012, "success": 0.8483333333333334, "replay_error": 1.52587890625e-05, "gpu_reserved_mib": 958.0}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.001

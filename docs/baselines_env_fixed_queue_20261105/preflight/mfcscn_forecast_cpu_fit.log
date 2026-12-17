@@ -1,0 +1,1 @@
+{"output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_startup_cpu_20261105_234449/forecaster", "validation": {"mae": 0.21167817680102208, "rmse": 0.29269805584798997}, "persistence": {"mae": 0.21407033503055573, "rmse": 0.33400267362594604}}

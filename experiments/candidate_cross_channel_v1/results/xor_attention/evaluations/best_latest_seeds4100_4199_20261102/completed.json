@@ -1,0 +1,13 @@
+{
+  "models": [
+    "best",
+    "latest"
+  ],
+  "scenarios_per_model": 100,
+  "references": [
+    "xor_best",
+    "xor_latest"
+  ],
+  "initial_worlds_paired": true,
+  "completed_at": "2026-11-02T16:09:29+08:00"
+}

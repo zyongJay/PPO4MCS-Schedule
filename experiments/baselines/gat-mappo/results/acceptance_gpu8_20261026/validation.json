@@ -1,0 +1,29 @@
+{
+  "episodes": 8,
+  "physical_steps": 1600,
+  "seed_range": [
+    42,
+    49
+  ],
+  "validation_seeds": [
+    4000,
+    4001
+  ],
+  "unit_tests": 8,
+  "source_files": 212,
+  "default_mappo_hyperparameters": true,
+  "actor_parameters": 15684,
+  "critic_parameters": 76737,
+  "source_hashes_match": true,
+  "cpu_actor_restore": true,
+  "short_run_rejected_by_formal_eval": true,
+  "metrics": {
+    "preupdate_logprob_max_abs_error": 1.430511474609375e-06,
+    "critic_preupdate_mse": 0.0986989362425849,
+    "critic_postupdate_mse": 0.0729733384745599,
+    "auxiliary_loss": 0.0,
+    "ppo_seconds": 12.331964395998511,
+    "cuda_peak_allocated_mib": 1147.1728515625,
+    "cuda_peak_reserved_mib": 1202.0
+  }
+}

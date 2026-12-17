@@ -1,0 +1,151 @@
+{
+  "created_at": "2026-11-06T11:18:29+08:00",
+  "status": "completed",
+  "current_model": null,
+  "current_stage": null,
+  "concurrency": 1,
+  "wait_for_external_gpu_processes": false,
+  "jobs": [
+    {
+      "key": "gat_mappo",
+      "display_name": "gat-mappo",
+      "order": 1,
+      "status": "completed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+      "gpu_startup_verified": true,
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_mappo/formal_training.log",
+      "completed_at": "2026-11-06T14:07:54+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-06T14:07:54+08:00",
+        "episode": 1500,
+        "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+        "selection": {
+          "max_success": 0.8606150862681721,
+          "selected_success": 0.8603781667826386,
+          "selected_profit": 8087.2126966140795,
+          "selected_episode": 560
+        },
+        "historical_files_preserved": true
+      }
+    },
+    {
+      "key": "nodeonly",
+      "display_name": "handcrafted(4prior)",
+      "order": 2,
+      "status": "completed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/nodeonly/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-06T15:50:30+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-06T15:50:30+08:00",
+        "episode": 1500,
+        "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449",
+        "selection": {
+          "max_success": 0.8584885393519038,
+          "selected_success": 0.8584885393519038,
+          "selected_profit": 8031.554462298415,
+          "selected_episode": 1280
+        },
+        "historical_files_preserved": true
+      }
+    },
+    {
+      "key": "mfcscn",
+      "display_name": "MFCSCN",
+      "order": 3,
+      "status": "completed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/mfcscn/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-06T17:27:36+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-06T17:27:36+08:00",
+        "episode": 1500,
+        "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+        "selection": {
+          "max_success": 0.8092374937337732,
+          "selected_success": 0.8092374937337732,
+          "selected_profit": 7515.0769733824345,
+          "selected_episode": 1360
+        },
+        "historical_files_preserved": true
+      }
+    },
+    {
+      "key": "sa_madrl_m_optimized",
+      "display_name": "sa-madrl-m",
+      "order": 4,
+      "status": "completed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/sa_madrl_m_optimized/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-06T19:02:09+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-06T19:02:09+08:00",
+        "episode": 1500,
+        "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449",
+        "selection": {
+          "max_success": 0.8347071895131422,
+          "selected_success": 0.8347071895131422,
+          "selected_profit": 7746.220305109516,
+          "selected_episode": 1440
+        },
+        "historical_files_preserved": true
+      }
+    },
+    {
+      "key": "gat_d3qn_original",
+      "display_name": "gat-d3qn-original",
+      "order": 5,
+      "status": "completed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_d3qn_original/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-06T21:39:50+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-06T21:39:50+08:00",
+        "episode": 1500,
+        "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449",
+        "selection": {
+          "max_success": 0.7915054422646705,
+          "selected_success": 0.7915054422646705,
+          "selected_profit": 7370.43518901701,
+          "selected_episode": 1040
+        },
+        "historical_files_preserved": true
+      }
+    }
+  ],
+  "started_at": "2026-11-06T11:18:29+08:00",
+  "updated_at": "2026-11-06T21:39:50+08:00",
+  "sgat_resume": {
+    "status": "completed",
+    "started_at": "2026-11-06T11:18:29+08:00",
+    "command": [
+      "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+      "-B",
+      "-u",
+      "-m",
+      "experiments.candidate_cross_channel_v1.product_attention.train",
+      "--device",
+      "cuda",
+      "--episodes",
+      "1500",
+      "--output-dir",
+      "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505",
+      "--resume",
+      "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505/checkpoints/latest_model.pt"
+    ],
+    "replay_thresholds_unchanged": true,
+    "returncode": 0,
+    "finished_at": "2026-11-06T11:20:59+08:00"
+  },
+  "sgat_finished_before_queue": true,
+  "finished_at": "2026-11-06T21:39:50+08:00"
+}

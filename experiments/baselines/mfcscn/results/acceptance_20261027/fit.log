@@ -1,0 +1,3 @@
+/home/codex1/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-_m0qerif because there was an issue with the default path (/home/codex1/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+{"output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/acceptance_20261027/forecaster", "validation": {"mae": 0.1602307093961751, "rmse": 0.22550198285036735}, "persistence": {"mae": 0.1418803483247757, "rmse": 0.24225907027721405}}

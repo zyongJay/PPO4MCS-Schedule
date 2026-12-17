@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py",
+    "--key",
+    "nodeonly",
+    "--kind",
+    "latest"
+  ],
+  "pid": 3611576,
+  "started_at": "2026-11-06T19:18:36+08:00"
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "model": "GAT-MAPPO",
+    "kind": "best",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "165b58c11054bba3c7e79b349f443d82ceb5070b4a13807d1587d82aa589bb0e",
+      "completed.json": "0a5ab7a296f21f4ad3d808d13b7a00df8fe5eeadd47032bbf113ce36cb3a7ccc",
+      "preflight.json": "b5cf68f445e7a747663b47f5b66355bd2521dfa4bf27f9186111cea34a6fedae",
+      "summary.csv": "93e72b00d56fd5959764eafd948f91aa693240212df9ecea4e3cbe248c5876ae",
+      "summary.json": "866aa668f25f2860c1555c1ded65b083aef7021be18ea02d2caa11ff70af41c2",
+      "scenarios.csv": "f92ba31c5dc2b44a4ed17c11279f2729502ddbc71b88e11d91aeeaf6b37bcd69",
+      "REPORT.md": "76a57f17780ab856e14aa181ecee96117f4c4b44d3827e998932a2c36c71f5a7"
+    }
+  },
+  {
+    "model": "GAT-MAPPO",
+    "kind": "latest",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "2bdf72a9511882a781b6123abd1761ddf667ffa0c14a94401465fa6e3a0975b8",
+      "completed.json": "355b6f7ad43d10a7ced43a99c2cc406954c1d16a1632775bf2db0b7db35d1aa9",
+      "preflight.json": "1d1a722b707bbf658415e3f2b4546612e5b45a6fe83aee41c13f9117b77a0dc5",
+      "summary.csv": "abfa27e895b5056fdc8c3a6ac68071de63c89aa0e2ebe2388050bc2985c1aaee",
+      "summary.json": "455840c9ae3554f47ff4e26e30a34b4d6a754537025c813f44cc023fb15f84f9",
+      "scenarios.csv": "cbe5d5cb26a13989ac6b953e4e4f582d700a106b554c689e7088efaf5b2061a6",
+      "REPORT.md": "f4823f2631377bd6f3b074cf7d8aa1d18f5c0018f712c36fc76a9ae05dd02504"
+    }
+  },
+  {
+    "model": "NodeOnly (4prior)",
+    "kind": "best",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "36c1e0e04329043a3ae8c1a8e3444d33376e3e307be5c37d110fe74f0b581557",
+      "completed.json": "b4b7b128101e6de86fc3ce455db57f80e68d714f7b481abf5c1bb5dbec394535",
+      "preflight.json": "c9426d9105f9d9fcab7a799d97a62991e41e6aa0b2ffe23afdaf0ac2510a9253",
+      "summary.csv": "4fcd8c8a28556ee5970b01c36df3edc09192d0d6517d4329ead5e02d73e108d9",
+      "summary.json": "c231715127ecd477aa05cd4d508afd70db6fad4722f273f4bb66ac6661e8b5f8",
+      "scenarios.csv": "75a407e71b04bac83b77add5599c0047fb3cd03d2bd2b4865c94b70b8509f47a",
+      "REPORT.md": "188998c3f91ec039b3b42b0c333e7acebcc7f8d8d9cfd2d7800bc5bdb13793ad"
+    }
+  },
+  {
+    "model": "NodeOnly (4prior)",
+    "kind": "latest",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "2395b04352569c39587ae78bf5135e296b84f33a0b650616eab58b58816cd6ad",
+      "completed.json": "38c0f21ffe8485508e000ef38f588b24bf9f261bc58c9ca68e779def1317f8db",
+      "preflight.json": "64fdfe569177916e9e677d2a0b5614ed011cd14e69a28ea46c5955b9ebc0db35",
+      "summary.csv": "56a91ca2bc236c145ea080e0fe13f6cc86440c8be6c77f3f22d7d4c922925547",
+      "summary.json": "5feca10571b096eee46cbd48e6c2b9cc2d0dd18f17bdcefed3ca75fb92533227",
+      "scenarios.csv": "40c74f57d7baf71f45572e810a1e432b20ec4b8cbf33bae526cd1c139829472f",
+      "REPORT.md": "a56f2280414dcb27120c1051b9a2404dd720c4f715294e0975aeb59d8a021958"
+    }
+  },
+  {
+    "model": "MFCSCN",
+    "kind": "best",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_best_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "4d1bb03df38221c104c111506939e5beadad480d0be17f933eb2752c7197cb19",
+      "completed.json": "f9c20ecf54b184bbaeb37ef8dba073963073629b4fb4d610e9a233fbe5317d3d",
+      "preflight.json": "7b839954de0f8094b22dbd642ff19a71307a8afe67cc3d076bd213066f1fbcf4",
+      "summary.csv": "f67b780e1aaaf53e20251aaef453403ef9e419f69596ca6e6438b9f4172cd100",
+      "summary.json": "3c223c993476d877804c4eec29fc170f5caab42d2acbb07c11096ead145927fa",
+      "scenarios.csv": "07d9ad1c39ca9f2e26db5a3c2e49a55040b96eed23085f90fdc5ec5becc34730",
+      "REPORT.md": "dbda75c2ff8abc67ce2cccfdba5da6975f2ce4ce03c9cb01b71d0848d6cc892b"
+    }
+  },
+  {
+    "model": "MFCSCN",
+    "kind": "latest",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_latest_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "e4928d393a878e8c87ee9a56a520cb4d1f304c2d05646ec4a9053d22e048e311",
+      "completed.json": "e4cc75332cbfd89af4df04023c3e38476cb13e940f80801d5094d38c90a6c13c",
+      "preflight.json": "945d882d6cb6f39f9682a3e360fd50671c43374301d3a9479de4b74a7c287e30",
+      "summary.csv": "8a044baf55037a0fd674cc975425dd459235fa28ac88a768ae5b168eb0c0a6f5",
+      "summary.json": "767c8bff6a9f39ea9c1a22fb2de212329bc9487022c7ce61b6e2cfeceeafdc3a",
+      "scenarios.csv": "8b1d7960cd820cb520dae724ed062e7c2206962c01e37a55b393e9c4e66f9e89",
+      "REPORT.md": "cb351a33f4f3c2e1e49eb1f80246d9ef1062296d39648c9cb7dfe204b7902002"
+    }
+  },
+  {
+    "model": "SA-MADRL-M optimized",
+    "kind": "best",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "c708cc5b5916880a7046c7029d47d6fc5c53c6a5fb67a18a69310f3128c0b4c9",
+      "completed.json": "b270b4a8acff9b2990f26b07ece15f1d50c974a0f1cb63a5aec0f16ef283fb4e",
+      "preflight.json": "f343d6d798158ec8ea0fbcc62ad372bf6dcb2f8d55b82888796e7794b0967e47",
+      "summary.csv": "476289231fe05f03ecffa4a753893352c6014849554bd082f9780f424ef6efa6",
+      "summary.json": "7eee2313f88a37f286ef5a7ec4580cffbdfd91c724ebf33e50c878fa0f76c0ea",
+      "scenarios.csv": "8915e0d5dcfe3c2fb4eedd803a938e04fe6fb9ba2d753ea383ec7ab697c6b8b8",
+      "REPORT.md": "5bd8f016bf0da38d450f8625228e97de0c222665c298f008b080f390927c873c"
+    }
+  },
+  {
+    "model": "SA-MADRL-M optimized",
+    "kind": "latest",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557",
+    "sha256": {
+      "manifest.json": "b64e4a1cfd82f50b404993b5040fb7687d5b4d452d113838646ae98107388649",
+      "completed.json": "80ff7a7e6fa02a68a09b2011e7ccb17a8ba70c8acf7750a03f7aaa2d79afb845",
+      "preflight.json": "2346fdaf6bcfc4268a485d87e1b9b864fa610099c0f363d62c4ccd4363aea4e3",
+      "summary.csv": "800d6cde0f601340a827539f15ab395aa9d08d2d9a511612921225cbfa2c76ec",
+      "summary.json": "35d4446511a35582c76f91dc27ec7ed71abaf37d3097d2ee595e031240889500",
+      "scenarios.csv": "08bbaf4bc11696f737b7e6aecd57e97786f0831afc4045d4cd0ee23fa1ef1969",
+      "REPORT.md": "d8ed90949227ef34192e89faf914d0948085190c70459946ed4ea41913a268c5"
+    }
+  }
+]

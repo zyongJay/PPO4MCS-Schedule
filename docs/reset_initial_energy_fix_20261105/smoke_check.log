@@ -1,0 +1,5 @@
+{"flow": "MFCSCN independent physical Environment", "seed": 42, "steps": 200, "policy": "all MCS deployment choices=Stay", "match_calls": 201, "maximum_unmatched_EV_mismatch": 0, "initial_energy_restored": true, "finite_metrics": true}
+{"flow": "MFCSCN independent physical Environment", "seed": 4100, "steps": 200, "policy": "all MCS deployment choices=Stay", "match_calls": 201, "maximum_unmatched_EV_mismatch": 0, "initial_energy_restored": true, "finite_metrics": true}
+{"flow": "MFCSCN independent physical Environment", "seed": 4199, "steps": 200, "policy": "all MCS deployment choices=Stay", "match_calls": 201, "maximum_unmatched_EV_mismatch": 0, "initial_energy_restored": true, "finite_metrics": true}
+{"flow": "CentralizedDispatchEnv", "seed": 42, "reused_same_world": true, "advanced_steps_before_reset": 3, "initial_energy_restored": true, "track_mismatch_count": 0}
+{"flow": "XorSGCNEnv", "seed": 42, "reused_same_world": true, "advanced_steps_before_reset": 3, "initial_energy_restored": true, "track_mismatch_count": 0}

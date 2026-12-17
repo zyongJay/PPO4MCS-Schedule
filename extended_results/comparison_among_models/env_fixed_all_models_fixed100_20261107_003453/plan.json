@@ -1,0 +1,185 @@
+{
+  "created_at": "2026-11-07T00:34:53+08:00",
+  "root": "/srv/AI_projects/zyongjay/PPO_v10",
+  "code": "/srv/AI_projects/zyongjay/PPO_v10/docs/env_fixed_all_models_fixed100_comparison_20261107_003453",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/env_fixed_all_models_fixed100_20261107_003453",
+  "registry": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/manifest.json",
+  "model_order": [
+    "xorsgat",
+    "sgat",
+    "gat_mappo",
+    "nodeonly",
+    "mfcscn",
+    "sa_madrl_m_optimized",
+    "gat_d3qn_original"
+  ],
+  "sources": [
+    {
+      "key": "xorsgat_best",
+      "model_key": "xorsgat",
+      "model": "XORSGAT (OURS)",
+      "kind": "best",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/evaluations/fixed100_oldbest880_newbest1500_envfixed_20261105_192909",
+      "policy": "new_best1500",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431",
+      "registry_name": "XORSGAT"
+    },
+    {
+      "key": "sgat_best",
+      "model_key": "sgat",
+      "model": "SGAT",
+      "kind": "best",
+      "episode": 240,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505/evaluations/fixed100_best240_envfixed_20261106_112954",
+      "policy": "sgat_best240",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505",
+      "registry_name": null
+    },
+    {
+      "key": "sgat_latest",
+      "model_key": "sgat",
+      "model": "SGAT",
+      "kind": "latest",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505/evaluations/fixed100_latest1500_envfixed_20261106_184726",
+      "policy": "sgat_latest1500",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505",
+      "registry_name": null
+    },
+    {
+      "key": "gat_mappo_best",
+      "model_key": "gat_mappo",
+      "model": "GAT-MAPPO",
+      "kind": "best",
+      "episode": 560,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+      "policy": "gat_mappo_best",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "gat-mappo"
+    },
+    {
+      "key": "gat_mappo_latest",
+      "model_key": "gat_mappo",
+      "model": "GAT-MAPPO",
+      "kind": "latest",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557",
+      "policy": "gat_mappo_latest",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "gat-mappo"
+    },
+    {
+      "key": "nodeonly_best",
+      "model_key": "nodeonly",
+      "model": "NodeOnly (4prior)",
+      "kind": "best",
+      "episode": 1280,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+      "policy": "nodeonly_best",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "handcrafted(4prior)"
+    },
+    {
+      "key": "nodeonly_latest",
+      "model_key": "nodeonly",
+      "model": "NodeOnly (4prior)",
+      "kind": "latest",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557",
+      "policy": "nodeonly_latest",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "handcrafted(4prior)"
+    },
+    {
+      "key": "mfcscn_best",
+      "model_key": "mfcscn",
+      "model": "MFCSCN",
+      "kind": "best",
+      "episode": 1360,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_best_envfixed_20261106_190557",
+      "policy": "mfcscn_best",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+      "registry_name": "MFCSCN"
+    },
+    {
+      "key": "mfcscn_latest",
+      "model_key": "mfcscn",
+      "model": "MFCSCN",
+      "kind": "latest",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_latest_envfixed_20261106_190557",
+      "policy": "mfcscn_latest",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+      "registry_name": "MFCSCN"
+    },
+    {
+      "key": "sa_madrl_m_optimized_best",
+      "model_key": "sa_madrl_m_optimized",
+      "model": "SA-MADRL-M optimized",
+      "kind": "best",
+      "episode": 1440,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557",
+      "policy": "sa_madrl_m_optimized_best",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "sa-madrl-m"
+    },
+    {
+      "key": "sa_madrl_m_optimized_latest",
+      "model_key": "sa_madrl_m_optimized",
+      "model": "SA-MADRL-M optimized",
+      "kind": "latest",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557",
+      "policy": "sa_madrl_m_optimized_latest",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "sa-madrl-m"
+    },
+    {
+      "key": "gat_d3qn_original_best",
+      "model_key": "gat_d3qn_original",
+      "model": "GAT-D3QN original",
+      "kind": "best",
+      "episode": 1040,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261107_001141",
+      "policy": "gat_d3qn_original_best",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "gat-d3qn-original"
+    },
+    {
+      "key": "gat_d3qn_original_latest",
+      "model_key": "gat_d3qn_original",
+      "model": "GAT-D3QN original",
+      "kind": "latest",
+      "episode": 1500,
+      "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261107_001141",
+      "policy": "gat_d3qn_original_latest",
+      "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449",
+      "registry_name": "gat-d3qn-original"
+    }
+  ],
+  "primary_selection": "original registry checkpoint kind on newly retrained runs; SGAT supplementary best",
+  "registry_kind": {
+    "xorsgat": "best",
+    "sgat": "best",
+    "gat_mappo": "latest",
+    "nodeonly": "latest",
+    "mfcscn": "best",
+    "sa_madrl_m_optimized": "latest",
+    "gat_d3qn_original": "latest"
+  },
+  "reference": "xorsgat_best",
+  "xorsgat_latest_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/latest_model.pt",
+  "exclusions": [
+    {
+      "model": "Static",
+      "reason": "Historical seed4100 initial_world_sha256 differs from repaired-environment reference",
+      "historical_scenarios": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/static/results/formal_seeds4100_4199_20261022/scenarios.csv"
+    },
+    {
+      "model": "Greedy-gap",
+      "reason": "Historical seed4100 initial_world_sha256 differs from repaired-environment reference",
+      "historical_scenarios": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/greedy_gap/results/formal_business_v2_seeds4100_4199_20261022/scenarios.csv"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "scenarios": 100,
+  "checkpoint_kind": "best",
+  "checkpoint_episode": 480,
+  "checkpoint_source_dataset_unchanged": true,
+  "parity": {
+    "seed": 4100,
+    "steps": 200,
+    "decisions": 1127,
+    "inputs_actions_physics_equal": true
+  },
+  "completed_at": "2026-10-28T00:35:40+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-08T16:17:26+08:00",
+  "case": {
+    "model": "gat-d3qn-original",
+    "ev": 1100,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": "b37a2c823b0814ff142a070a0cbce79a104d305ae94221254af42eccbc786721",
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true
+}

@@ -1,0 +1,27 @@
+{
+  "completed_at": "2026-11-06T18:50:55+08:00",
+  "models": 3,
+  "scenarios_per_model": 100,
+  "all_initial_states_paired": true,
+  "primary_metrics": [
+    "charge_success_rate",
+    "total_ev_charging_net_profit",
+    "avg_fcs_idle_time_min",
+    "avg_mcs_idle_time_min",
+    "avg_mcs_movement_cost",
+    "avg_mcs_ev_charging_revenue",
+    "avg_ev_detour_distance_km",
+    "avg_ev_charging_delay_min"
+  ],
+  "files_sha256": {
+    "summary.csv": "56240601a612548e273b17251bd8c3e392713d6448d7d8c9900f97dff92b90a1",
+    "summary.json": "4ef0e12da9bd257214fdafd21553b81b32150514ea76c847de797c600f2a9d72",
+    "scenarios.csv": "cad60015d2360c053b0d6d4b1a703301ba5f2a756914747142cafe3f1190a134",
+    "comparison.csv": "d31a010c8f195ef15b05a3b5b43aa702656f86991bf197a83ac75cdd32ddf32f",
+    "paired_differences.csv": "fed3d45f2a5b36d85b33f5155c41b94e72cf25535368d1fe32feecbd2dcbd2b5",
+    "metrics_comparison.png": "2fd73ab97487a2e250ec1675052b57f711579a6c77605182ba63761a78fbc1eb",
+    "metrics_comparison.pdf": "b5b7210a2573ece34e584abd25c4a625d8d20891822fdc40ba70556b9d4b4c21",
+    "REPORT.md": "e68a2e40e2c01fa4ebfbf829bded6f07464ef3ab806e5133c17e3376d35820d3",
+    "provenance.json": "8844d69a7ef9d9b8b8817c8e199c04478061bcec02e514378a8a175515f37352"
+  }
+}

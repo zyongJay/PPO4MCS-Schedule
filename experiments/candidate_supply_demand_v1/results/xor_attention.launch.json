@@ -1,0 +1,33 @@
+{
+  "unit": "ppo-candidate-supply-demand-xor-1500-20261029-123209.service",
+  "pid": 2282315,
+  "invocation_id": "911663aac41b4560aac0a3ab51cfa68d",
+  "started_at": "2026-10-29T12:32:09.499821+08:00",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention.stdout.log",
+  "entry": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/train.py",
+  "model": "xor_attention_candidate_supply_demand",
+  "episodes": 1500,
+  "seed": 42,
+  "device": "cuda",
+  "reward": "local_outcome_v1",
+  "auxiliary_objective": "none",
+  "success_coef": 0.0,
+  "edge_coef": 0.0,
+  "raw_feature_mask": "none",
+  "readout_version": "candidate_supply_demand_v1",
+  "fresh_initialization": true,
+  "temporary_benchmark_weights_reused": false,
+  "detached": "systemd user service; no parent-terminal dependency",
+  "automatic_followup": false,
+  "automatic_fixed_scene_test": false,
+  "startup_state": {
+    "MainPID": "2282315",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running",
+    "InvocationID": "911663aac41b4560aac0a3ab51cfa68d"
+  },
+  "gpu_before_launch": "NVIDIA GeForce RTX 4090, 24564 MiB, 1158 MiB, 66 %",
+  "launcher_pid": 2282260
+}

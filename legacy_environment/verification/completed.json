@@ -1,0 +1,372 @@
+{
+  "completed_at": "2026-11-08T14:14:07+08:00",
+  "restoration_verified": true,
+  "models_verified": [
+    "Greedy-gap",
+    "MFCSCN",
+    "Static",
+    "XORSGAT",
+    "gat-d3qn-original",
+    "gat-mappo",
+    "handcrafted(4prior)",
+    "sa-madrl-m"
+  ],
+  "completed_scene_runs": 11,
+  "checks": [
+    {
+      "directory": "verification/Greedy-gap_seed4100",
+      "case": {
+        "model": "Greedy-gap",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 52,
+      "summary": {
+        "model": "Greedy-gap",
+        "checkpoint_episode": null,
+        "scenarios": 1,
+        "charge_success_rate": 0.6788321167883211,
+        "total_ev_charging_net_profit": 6285.14255148806,
+        "avg_fcs_idle_time_min": 644.0,
+        "avg_mcs_idle_time_min": 696.0,
+        "avg_mcs_movement_cost": 43.91815692705491,
+        "avg_mcs_ev_charging_revenue": 658.7214853511952,
+        "avg_ev_detour_distance_km": 1.836992421502805,
+        "avg_ev_charging_delay_min": 10.200729927007298,
+        "legacy_avg_ev_detour_distance_km": 1.935022696597951
+      },
+      "imported_source_modules": 31
+    },
+    {
+      "directory": "verification/MFCSCN_seed4100_with_dependency",
+      "case": {
+        "model": "MFCSCN",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "MFCSCN",
+        "checkpoint_episode": 1360,
+        "scenarios": 1,
+        "charge_success_rate": 0.8102189781021898,
+        "total_ev_charging_net_profit": 7435.520816555454,
+        "avg_fcs_idle_time_min": 598.0,
+        "avg_mcs_idle_time_min": 586.0,
+        "avg_mcs_movement_cost": 41.57780545668006,
+        "avg_mcs_ev_charging_revenue": 835.7105545390281,
+        "avg_ev_detour_distance_km": 1.8000080105686695,
+        "avg_ev_charging_delay_min": 7.153284671532846,
+        "legacy_avg_ev_detour_distance_km": 1.882141484297035
+      },
+      "imported_source_modules": 125
+    },
+    {
+      "directory": "verification/Static_seed4100",
+      "case": {
+        "model": "Static",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 52,
+      "summary": {
+        "model": "Static",
+        "checkpoint_episode": null,
+        "scenarios": 1,
+        "charge_success_rate": 0.6934306569343066,
+        "total_ev_charging_net_profit": 6685.350739468018,
+        "avg_fcs_idle_time_min": 645.0,
+        "avg_mcs_idle_time_min": 656.0,
+        "avg_mcs_movement_cost": 4.413664023326842,
+        "avg_mcs_ev_charging_revenue": 715.4047179858452,
+        "avg_ev_detour_distance_km": 1.7812348656171497,
+        "avg_ev_charging_delay_min": 9.817518248175183,
+        "legacy_avg_ev_detour_distance_km": 1.877201345447135
+      },
+      "imported_source_modules": 32
+    },
+    {
+      "directory": "verification/XORSGAT_seed4100",
+      "case": {
+        "model": "XORSGAT",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "XORSGAT",
+        "checkpoint_episode": 880,
+        "scenarios": 1,
+        "charge_success_rate": 0.8321167883211679,
+        "total_ev_charging_net_profit": 7572.03255843213,
+        "avg_fcs_idle_time_min": 610.0,
+        "avg_mcs_idle_time_min": 554.5,
+        "avg_mcs_movement_cost": 35.80100887940966,
+        "avg_mcs_ev_charging_revenue": 900.4870398989948,
+        "avg_ev_detour_distance_km": 1.8371439170147776,
+        "avg_ev_charging_delay_min": 6.313868613138686,
+        "legacy_avg_ev_detour_distance_km": 1.917115983539765
+      },
+      "imported_source_modules": 54
+    },
+    {
+      "directory": "verification/XORSGAT_seed4100_ev500_mcs20",
+      "case": {
+        "model": "XORSGAT",
+        "ev": 500,
+        "mcs": 20,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "XORSGAT",
+        "checkpoint_episode": 880,
+        "scenarios": 1,
+        "charge_success_rate": 0.8771551724137931,
+        "total_ev_charging_net_profit": 12501.025076021788,
+        "avg_fcs_idle_time_min": 489.0,
+        "avg_mcs_idle_time_min": 543.5,
+        "avg_mcs_movement_cost": 38.979280263688956,
+        "avg_mcs_ev_charging_revenue": 914.1362433599321,
+        "avg_ev_detour_distance_km": 1.4538289487674092,
+        "avg_ev_charging_delay_min": 5.754310344827586,
+        "legacy_avg_ev_detour_distance_km": 1.587035578215236
+      },
+      "imported_source_modules": 54
+    },
+    {
+      "directory": "verification/XORSGAT_seed4100_mean30_std8",
+      "case": {
+        "model": "XORSGAT",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 30,
+        "std": 8,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "XORSGAT",
+        "checkpoint_episode": 880,
+        "scenarios": 1,
+        "charge_success_rate": 0.7186440677966102,
+        "total_ev_charging_net_profit": 8766.012988884746,
+        "avg_fcs_idle_time_min": 598.0,
+        "avg_mcs_idle_time_min": 615.0,
+        "avg_mcs_movement_cost": 32.49797719182264,
+        "avg_mcs_ev_charging_revenue": 799.1663032657975,
+        "avg_ev_detour_distance_km": 1.882253734088847,
+        "avg_ev_charging_delay_min": 10.135593220338983,
+        "legacy_avg_ev_detour_distance_km": 1.882253734088847
+      },
+      "imported_source_modules": 54
+    },
+    {
+      "directory": "verification/final_XORSGAT_seed4100",
+      "case": {
+        "model": "XORSGAT",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "XORSGAT",
+        "checkpoint_episode": 880,
+        "scenarios": 1,
+        "charge_success_rate": 0.8321167883211679,
+        "total_ev_charging_net_profit": 7572.03255843213,
+        "avg_fcs_idle_time_min": 610.0,
+        "avg_mcs_idle_time_min": 554.5,
+        "avg_mcs_movement_cost": 35.80100887940966,
+        "avg_mcs_ev_charging_revenue": 900.4870398989948,
+        "avg_ev_detour_distance_km": 1.8371439170147776,
+        "avg_ev_charging_delay_min": 6.313868613138686,
+        "legacy_avg_ev_detour_distance_km": 1.917115983539765
+      },
+      "imported_source_modules": 54
+    },
+    {
+      "directory": "verification/gat-d3qn-original_seed4100",
+      "case": {
+        "model": "gat-d3qn-original",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "gat-d3qn-original",
+        "checkpoint_episode": 1500,
+        "scenarios": 1,
+        "charge_success_rate": 0.7007299270072993,
+        "total_ev_charging_net_profit": 6425.898291915802,
+        "avg_fcs_idle_time_min": 640.0,
+        "avg_mcs_idle_time_min": 690.0,
+        "avg_mcs_movement_cost": 47.84827867827848,
+        "avg_mcs_ev_charging_revenue": 660.8970661442493,
+        "avg_ev_detour_distance_km": 1.7702937450335758,
+        "avg_ev_charging_delay_min": 9.306569343065693,
+        "legacy_avg_ev_detour_distance_km": 1.8652605740319983
+      },
+      "imported_source_modules": 53
+    },
+    {
+      "directory": "verification/gat-mappo_seed4100",
+      "case": {
+        "model": "gat-mappo",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "gat-mappo",
+        "checkpoint_episode": 1500,
+        "scenarios": 1,
+        "charge_success_rate": 0.8321167883211679,
+        "total_ev_charging_net_profit": 7575.635348007965,
+        "avg_fcs_idle_time_min": 589.0,
+        "avg_mcs_idle_time_min": 580.0,
+        "avg_mcs_movement_cost": 43.01474892705539,
+        "avg_mcs_ev_charging_revenue": 841.5580840455141,
+        "avg_ev_detour_distance_km": 1.7658908656396044,
+        "avg_ev_charging_delay_min": 7.098540145985401,
+        "legacy_avg_ev_detour_distance_km": 1.8458629321645916
+      },
+      "imported_source_modules": 49
+    },
+    {
+      "directory": "verification/handcrafted(4prior)_seed4100",
+      "case": {
+        "model": "handcrafted(4prior)",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "handcrafted(4prior)",
+        "checkpoint_episode": 1500,
+        "scenarios": 1,
+        "charge_success_rate": 0.8102189781021898,
+        "total_ev_charging_net_profit": 7246.052242459704,
+        "avg_fcs_idle_time_min": 622.0,
+        "avg_mcs_idle_time_min": 554.0,
+        "avg_mcs_movement_cost": 35.954471317883204,
+        "avg_mcs_ev_charging_revenue": 890.8909037496363,
+        "avg_ev_detour_distance_km": 1.6371186004430451,
+        "avg_ev_charging_delay_min": 6.87956204379562,
+        "legacy_avg_ev_detour_distance_km": 1.7192520741714108
+      },
+      "imported_source_modules": 38
+    },
+    {
+      "directory": "verification/sa-madrl-m_seed4100",
+      "case": {
+        "model": "sa-madrl-m",
+        "ev": 300,
+        "mcs": 10,
+        "mean": 40,
+        "std": 16,
+        "wait": 20,
+        "low": 10
+      },
+      "seeds": [
+        4100
+      ],
+      "historical_parity": true,
+      "compared_fields": 53,
+      "summary": {
+        "model": "sa-madrl-m",
+        "checkpoint_episode": 1500,
+        "scenarios": 1,
+        "charge_success_rate": 0.8357664233576643,
+        "total_ev_charging_net_profit": 7581.662682955834,
+        "avg_fcs_idle_time_min": 589.0,
+        "avg_mcs_idle_time_min": 543.5,
+        "avg_mcs_movement_cost": 35.99664287076048,
+        "avg_mcs_ev_charging_revenue": 908.5276169926294,
+        "avg_ev_detour_distance_km": 1.769820035096707,
+        "avg_ev_charging_delay_min": 5.912408759124087,
+        "legacy_avg_ev_detour_distance_km": 1.8494428786237689
+      },
+      "imported_source_modules": 51
+    }
+  ],
+  "note": "Historical parity checks, not a new fixed100 benchmark. Initial MFCSCN missing-LightGBM attempt is retained in run_results.json; dependency linked and independent retry passed.",
+  "restoration_manifest_sha256": "c7250ce057fd2b0da01fc0d6c029586cd21840aeff3241c3e24ea42866fea1dd",
+  "entrypoint_sha256": "41b1f3bd5861a804b61699079071cb0ef3172da03caa42af143a0a1818c80c3c"
+}

@@ -1,0 +1,8 @@
+.PARITY policy=random seed=4101 steps=200 decisions=1145 voluntary_stay=163 recharge_requests=30
+..PARITY policy=static seed=4100 steps=200 decisions=1278 voluntary_stay=1027 recharge_requests=15
+.NODE_PARITY seed4100 steps200 decisions=1137; raw features/actions/physical state/reward identical
+..
+----------------------------------------------------------------------
+Ran 6 tests in 20.100s
+
+OK

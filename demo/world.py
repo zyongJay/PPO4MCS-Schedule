@@ -61,6 +61,10 @@ class World:
                               np.random.uniform(AREA_LAT_MIN, AREA_LAT_MAX, NUM_FCS)]
 
         self.current_step = 0
+        # Reporting only: actual travel outside an EV service task. Service
+        # rendezvous travel is already deducted from MCS.total_profit.
+        self.mcs_dispatch_movement_kwh = 0.0
+        self.mcs_recharge_travel_kwh = 0.0
         self.mcs_step_events: Dict[int, Dict] = {}
         self.last_mcs_reward_components: Dict[int, Dict[str, float]] = {}
         self.last_high_reward_by_option: Dict[int, float] = {}
@@ -117,6 +121,8 @@ class World:
         self.EVs.clear()
         self.MCSs.clear()
         self.FCSs.clear()
+        # 按EV身份保存首次通过需求筛选的电量，供同一场景reset恢复。
+        self._initial_ev_remain_kwh: Dict[int, float] = {}
 
         # MCS
         for i in range(NUM_MCS):
@@ -170,14 +176,17 @@ class World:
             ev.track_index = 0
             ev.destination = ev.track[-1]
             ev.set_charge()
+            self._initial_ev_remain_kwh[ev.id] = float(remain)
             self.EVs.append(ev)
             counter += 1
 
     def reset_world(self):
-        """重置世界状态 — 保留实体当前位置/电量，仅清除运行时状态"""
+        """清理运行状态，恢复每辆EV自身的轨迹起点和首次筛选后的电量。"""
         self.agents.clear()
         self.last_agents.clear()
         self.current_step = 0
+        self.mcs_dispatch_movement_kwh = 0.0
+        self.mcs_recharge_travel_kwh = 0.0
         self.mcs_step_events.clear()
         self.last_mcs_reward_components.clear()
         self.last_high_reward_by_option.clear()
@@ -208,19 +217,26 @@ class World:
         for fcs in self.FCSs:
             fcs.reset()
 
-        # reset ev
-        ev_track_data = pd.read_csv(TRACK_DATA_PATH)
-        shuffled_indices = ev_track_data.index.tolist()
-        random.shuffle(shuffled_indices)
-        for idx, ev in enumerate(self.EVs):
-            index = shuffled_indices[idx]
-            row = ev_track_data.loc[index]
-            remain = np.random.normal(loc=EV_POWER_MEAN, scale=EV_POWER_STD)
-            ev.reset([float(row['lng']), float(row['lat'])], remain)
+        # init_world()筛选过CSV行；EV列表下标不再对应原始洗牌行序。
+        # 保留轨迹、终点和总里程；恢复首次通过筛选的电量，不重新采样。
+        for ev in self.EVs:
+            ev.reset(list(ev.track[0]), self._initial_ev_remain_kwh[ev.id])
+            # 与init_world中的第二次set_charge一致，恢复初始等待/失败状态。
+            ev.set_charge()
 
     # ============================================================
     # ① update(action_n) — 执行动作, 移动智能体, 更新环境
     # ============================================================
+
+    def _record_mcs_operating_movement(self, energy_kwh, *, in_task, in_recharge):
+        """Read-only KPI accounting; do not change physical/reward ledgers."""
+        if in_task:
+            return  # Already deducted from the booked service margin.
+        energy_kwh = max(float(energy_kwh), 0.0)
+        if in_recharge:
+            self.mcs_recharge_travel_kwh += energy_kwh
+        else:
+            self.mcs_dispatch_movement_kwh += energy_kwh
 
     def update(self, action_n: List[dict]):
         """Execute actions and record one auditable event for every MCS."""
@@ -591,6 +607,8 @@ class World:
                 previous['pos'][0], previous['pos'][1], mcs.pos[0], mcs.pos[1]
             ) / 1000.0
             movement_energy = moved_distance_km * POWER_UNIT
+            self._record_mcs_operating_movement(movement_energy,
+                in_task=involved_in_task, in_recharge=involved_in_recharge)
             battery_delta = float(mcs.remain) - previous['remain']
             service_kwh = max(-battery_delta - movement_energy, 0.0) if involved_in_task else 0.0
             recharged_kwh = max(battery_delta + movement_energy, 0.0) if involved_in_recharge else 0.0
@@ -1391,9 +1409,7 @@ class World:
             for decision_id, weight in low_failure_weight_by_decision.items()
         }
         self.last_high_reward_by_option = {
-            int(option_id): (
-                self.reward_builder.compute_high_success_reward(weight)
-            )
+            int(option_id): self.reward_builder.compute_high_success_reward(weight)
             for option_id, weight in high_success_weight_by_option.items()
         }
         for option_id, weight in high_failure_weight_by_option.items():
@@ -1446,6 +1462,8 @@ class World:
                 uncontrollable_failure_count
             )
             event['mcs_team_size'] = max(len(self.MCSs), 1)
+            event['global_success_count'] = len(new_success_evs)
+            event['global_failure_count'] = len(new_failure_evs)
             event['fcs_success_kpi_count'] = new_fcs_success_count
             low_decision_id = int(event.get('low_decision_id', -1))
             event['low_attributed_mcs_success_weight'] = float(

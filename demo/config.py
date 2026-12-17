@@ -92,7 +92,7 @@ PG_PRICE = 0.5
 # ============================
 # 9. 候选数量
 # ============================
-TOP_K_MCS_CANDIDATES = 5
+TOP_K_MCS_CANDIDATES = 10
 TOP_K_IEV_CANDIDATES = 5
 
 # ============================

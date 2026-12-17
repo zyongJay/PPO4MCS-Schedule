@@ -1,0 +1,4 @@
+{
+  "failed_at": "2026-11-06T01:01:29+08:00",
+  "error": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 111, in main\n    run_stage(job,'gpu_startup_check',smoke)\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 64, in run_stage\n    if code:raise RuntimeError(f\"{job['display_name']} stage {stage} failed ({code}); {logfile}\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: gat-d3qn-original stage gpu_startup_check failed (1); /srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_d3qn_original/gpu_startup_check.log\n"
+}

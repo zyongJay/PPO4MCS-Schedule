@@ -1,0 +1,9 @@
+{
+  "completed_at": "2026-11-02T12:13:11+08:00",
+  "policy": "Static",
+  "scenarios": 100,
+  "num_mcs": 50,
+  "num_ev": 100,
+  "initial_states_equal_to_RL": true,
+  "source_reference_dataset_unchanged": true
+}

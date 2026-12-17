@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-07T01:12:47+08:00",
+  "lr": 0.0001,
+  "actor_lr": 0.0001,
+  "critic_lr": 0.0001,
+  "smoke": false,
+  "fresh_initialization_verified": true,
+  "initial_weights_proof": {
+    "episode": 0,
+    "actor_critic_bit_identical_to_seed42_reference": true,
+    "empty_optimizer_state": true
+  },
+  "reference_initial_sha256": "2d2423ddecd8ec632ce1d38e126f40eff89523ecfdc38a24afc72a6d46bd6b6f",
+  "native_entry": "experiments.candidate_cross_channel_v1.train.main",
+  "output_root_binding": "process-local runtime.OUTPUT=extended_results/lr_comp; native model, PPO, reward, environment and parameter validators unchanged",
+  "wrapper_sha256": "a2e56243edec1412fb2ec7756d55fc0bd74a703005b5db08ae68015288ba8f10",
+  "common_sha256": "224c6a42f0d37f36e529af6dbb09ea92ef30682e3e370805b0e0bf7f87a336d4",
+  "plan_sha256": "e53d3510da71c8d62e939f233863c3c2b6b32986168c6e05c03bdba324b7963b"
+}

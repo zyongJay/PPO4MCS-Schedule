@@ -1,0 +1,6 @@
+{
+  "training_episodes": 1500,
+  "latest_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/sgcn_product_ppo_only/evaluations/latest_seeds4100_4199_20261029",
+  "scenarios": 100,
+  "completed_at": "2026-10-29T13:27:49+08:00"
+}

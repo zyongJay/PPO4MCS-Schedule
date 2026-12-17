@@ -1,0 +1,4 @@
+{
+  "failed_at": "2026-11-04T01:21:23+08:00",
+  "error": "CalledProcessError(1, ['/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python', '-B', '-u', '/srv/AI_projects/zyongjay/PPO_v10/extended_results/evaluation_v2/worker.py', '--case-json', '{\"model\": \"Greedy-gap\", \"ev\": 100, \"mcs\": 10, \"mean\": 40, \"std\": 16, \"wait\": 20, \"low\": 10}'])"
+}

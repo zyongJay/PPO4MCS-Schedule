@@ -1,0 +1,94 @@
+{"policy": "xor_attention_latest", "complete": 20, "total": 100, "elapsed_s": 61.2}
+{"policy": "xor_attention_latest", "complete": 40, "total": 100, "elapsed_s": 121.6}
+{"policy": "xor_attention_latest", "complete": 60, "total": 100, "elapsed_s": 182.5}
+{"policy": "xor_attention_latest", "complete": 80, "total": 100, "elapsed_s": 243.8}
+{"policy": "xor_attention_latest", "complete": 100, "total": 100, "elapsed_s": 304.7}
+{
+  "status": "COMPLETE",
+  "summary": [
+    {
+      "split": "previous_200",
+      "policy": "xor_attention_latest",
+      "checkpoint_episode": 1500,
+      "scenarios": 200,
+      "seed_first": 4000,
+      "seed_last": 4199,
+      "charge_success_rate": 0.8495124848245789,
+      "avg_ev_charging_delay_min": 6.150434478198045,
+      "total_ev_charging_net_profit": 7741.114714382833,
+      "local_return_per_mcs": 5.707655299701182,
+      "mcs_success_count": 147.205,
+      "fcs_success_count": 90.745,
+      "success_count": 237.95,
+      "failure_count": 42.14,
+      "mcs_nonservice_movement_cost": 398.22440750326183,
+      "service_reward": 66.44634796639716,
+      "failure_reward": -15.237405647534029,
+      "economic_reward": 5.870460678148692,
+      "wait_reward": -0.00285
+    },
+    {
+      "split": "additional_100",
+      "policy": "xor_attention_latest",
+      "checkpoint_episode": 1500,
+      "scenarios": 100,
+      "seed_first": 4200,
+      "seed_last": 4299,
+      "charge_success_rate": 0.8498968326459032,
+      "avg_ev_charging_delay_min": 6.1898210324774325,
+      "total_ev_charging_net_profit": 7779.367626283788,
+      "local_return_per_mcs": 5.757933063793982,
+      "mcs_success_count": 148.44,
+      "fcs_success_count": 89.71,
+      "success_count": 238.15,
+      "failure_count": 42.08,
+      "mcs_nonservice_movement_cost": 394.6638443557892,
+      "service_reward": 67.10220386603952,
+      "failure_reward": -15.511347678940428,
+      "economic_reward": 5.990836950840735,
+      "wait_reward": -0.0023625000000000005
+    },
+    {
+      "split": "all_300",
+      "policy": "xor_attention_latest",
+      "checkpoint_episode": 1500,
+      "scenarios": 300,
+      "seed_first": 4000,
+      "seed_last": 4299,
+      "charge_success_rate": 0.8496406007650203,
+      "avg_ev_charging_delay_min": 6.163563329624506,
+      "total_ev_charging_net_profit": 7753.865685016485,
+      "local_return_per_mcs": 5.724414554398782,
+      "mcs_success_count": 147.61666666666667,
+      "fcs_success_count": 90.4,
+      "success_count": 238.01666666666668,
+      "failure_count": 42.12,
+      "mcs_nonservice_movement_cost": 397.03755312077095,
+      "service_reward": 66.66496659961128,
+      "failure_reward": -15.328719658002829,
+      "economic_reward": 5.910586102379374,
+      "wait_reward": -0.0026875000000000007
+    },
+    {
+      "split": "not_used_for_validation_284",
+      "policy": "xor_attention_latest",
+      "checkpoint_episode": 1500,
+      "scenarios": 284,
+      "seed_first": 4016,
+      "seed_last": 4299,
+      "charge_success_rate": 0.8492625098827529,
+      "avg_ev_charging_delay_min": 6.181615089011209,
+      "total_ev_charging_net_profit": 7746.779284200172,
+      "local_return_per_mcs": 5.731462943055625,
+      "mcs_success_count": 147.8767605633803,
+      "fcs_success_count": 89.97887323943662,
+      "success_count": 237.8556338028169,
+      "failure_count": 42.21830985915493,
+      "mcs_nonservice_movement_cost": 396.580074564173,
+      "service_reward": 66.78704459627944,
+      "failure_reward": -15.400274575171506,
+      "economic_reward": 5.930513458744074,
+      "wait_reward": -0.002654049295774648
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "launched_at": "2026-10-28T01:28:53+08:00",
+  "service": "mfcscn-quasi-mappo-1500-20261028.service",
+  "episodes": 1500,
+  "device": "cuda",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/ppo",
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/logs/ppo.log",
+  "training_seeds": [
+    42,
+    1541
+  ],
+  "validation_seeds": [
+    4000,
+    4015
+  ],
+  "test_seeds": [
+    4100,
+    4199
+  ],
+  "predictor_training": false,
+  "rl_auxiliary": false,
+  "verified_at": "2026-10-28T01:30:30+08:00",
+  "verified_episode": 16,
+  "first_formal_update_passed": true,
+  "source_and_predictor_verified": true,
+  "preupdate_logprob_max_abs_error": 1.1920928955078125e-06,
+  "curves_available": true
+}

@@ -122,6 +122,7 @@ class SignedSparseAttentionLayer(nn.Module):
         sign: str,
         states: dict[str, torch.Tensor],
         edges: dict[str, tuple[torch.Tensor, torch.Tensor, torch.Tensor]],
+        record_diagnostics: bool = True,
     ) -> tuple[torch.Tensor, dict[str, float]]:
         target = states[node_type]
         batch_size, target_count = target.shape[:2]
@@ -196,6 +197,8 @@ class SignedSparseAttentionLayer(nn.Module):
             batch_size, target_count, self.heads, self.head_dim
         ).reshape(batch_size, target_count, self.hidden_dim)
 
+        if not record_diagnostics:
+            return output, {}
         with torch.no_grad():
             active = denominator > 0
             entropy = denominator.new_zeros(segment_head_count)
@@ -221,15 +224,15 @@ class SignedSparseAttentionLayer(nn.Module):
             }
         return output, diagnostics
 
-    def forward(self, states, edges):
+    def forward(self, states, edges, record_diagnostics: bool = True):
         next_states = {}
         diagnostics: dict[str, float] = {}
         for node_type, own in states.items():
             positive, positive_diag = self._aggregate(
-                node_type, 'positive', states, edges
+                node_type, 'positive', states, edges, record_diagnostics
             )
             negative, negative_diag = self._aggregate(
-                node_type, 'negative', states, edges
+                node_type, 'negative', states, edges, record_diagnostics
             )
             gates = torch.sigmoid(self.gates[node_type](torch.cat((
                 own, positive, negative,
@@ -246,7 +249,8 @@ class SignedSparseAttentionLayer(nn.Module):
                 updated + self.ffns[node_type](updated)
             )
             next_states[node_type] = updated
-            diagnostics.update({
+            if record_diagnostics:
+                diagnostics.update({
                 f'{node_type}_positive_attention_entropy': (
                     positive_diag['entropy']
                 ),
@@ -277,7 +281,7 @@ class SignedSparseAttentionLayer(nn.Module):
                 f'{node_type}_negative_gate_mean': float(
                     negative_gate.detach().mean().item()
                 ),
-            })
+                })
         return next_states, diagnostics
 
 
@@ -322,6 +326,13 @@ class GlobalSignedGraphEncoder(nn.Module):
             persistent=False,
         )
         self._diagnostic_rows: list[dict[str, float]] = []
+        self.record_diagnostics = True
+
+    def set_diagnostics_enabled(self, enabled: bool) -> None:
+        """Toggle only observability work; graph values are unchanged."""
+        self.record_diagnostics = bool(enabled)
+        if not self.record_diagnostics:
+            self._diagnostic_rows.clear()
 
     @staticmethod
     def _slice(packed, cursor, size, shape):
@@ -331,32 +342,37 @@ class GlobalSignedGraphEncoder(nn.Module):
         return value, cursor + size
 
     def unpack(self, policy_self_state):
+        # Opt-in versioned raw features; historical encoders keep the exact
+        # legacy layout. Edges and all aggregation operators are unchanged.
+        layout = getattr(self, 'snapshot_layout', V15_LAYOUT)
+        mcs_dim, fcs_dim, ev_dim = getattr(
+            self, 'raw_node_dims', (MCS_NODE_DIM, FCS_NODE_DIM, EV_NODE_DIM))
         if policy_self_state.dim() == 1:
             policy_self_state = policy_self_state.unsqueeze(0)
-        if policy_self_state.shape[-1] != V15_LAYOUT.policy_self_dim:
+        if policy_self_state.shape[-1] != layout.policy_self_dim:
             raise ValueError(
                 'v15 policy self-state width mismatch: '
                 f'{policy_self_state.shape[-1]} != '
-                f'{V15_LAYOUT.policy_self_dim}'
+                f'{layout.policy_self_dim}'
             )
         current_mcs = policy_self_state[:, 0].long()
         packed = policy_self_state[:, 1:]
         cursor = 0
         mcs, cursor = self._slice(
-            packed, cursor, V15_LAYOUT.mcs_features,
-            (MCS_NODE_COUNT, MCS_NODE_DIM),
+            packed, cursor, layout.mcs_features,
+            (MCS_NODE_COUNT, mcs_dim),
         )
         fcs, cursor = self._slice(
-            packed, cursor, V15_LAYOUT.fcs_features,
-            (FCS_NODE_COUNT, FCS_NODE_DIM),
+            packed, cursor, layout.fcs_features,
+            (FCS_NODE_COUNT, fcs_dim),
         )
         ev, cursor = self._slice(
-            packed, cursor, V15_LAYOUT.ev_features,
-            (EV_NODE_COUNT, EV_NODE_DIM),
+            packed, cursor, layout.ev_features,
+            (EV_NODE_COUNT, ev_dim),
         )
-        edge_bytes = packed[:, cursor:cursor + V15_LAYOUT.edge_byte_count]
-        cursor += V15_LAYOUT.edge_byte_count
-        if cursor != V15_LAYOUT.graph_dim:
+        edge_bytes = packed[:, cursor:cursor + layout.edge_byte_count]
+        cursor += layout.edge_byte_count
+        if cursor != layout.graph_dim:
             raise RuntimeError('v15 graph unpack did not consume the snapshot')
         return current_mcs, mcs, fcs, ev, edge_bytes
 
@@ -442,7 +458,7 @@ class GlobalSignedGraphEncoder(nn.Module):
         return bool(torch.equal(graph, graph[:1].expand_as(graph)))
 
     def forward(self, policy_self_state):
-        started = time.perf_counter()
+        started = time.perf_counter() if self.record_diagnostics else 0.0
         unbatched = policy_self_state.dim() == 1
         if unbatched:
             policy_self_state = policy_self_state.unsqueeze(0)
@@ -458,8 +474,11 @@ class GlobalSignedGraphEncoder(nn.Module):
         edges = self.decode_edges(edge_bytes)
         layer_diagnostics = []
         for layer in self.layers:
-            states, diagnostics = layer(states, edges)
-            layer_diagnostics.append(diagnostics)
+            states, diagnostics = layer(
+                states, edges, record_diagnostics=self.record_diagnostics
+            )
+            if self.record_diagnostics:
+                layer_diagnostics.append(diagnostics)
 
         if shared_graph and policy_self_state.shape[0] > 1:
             count = policy_self_state.shape[0]
@@ -468,11 +487,12 @@ class GlobalSignedGraphEncoder(nn.Module):
                 for key, value in states.items()
             }
 
-        with torch.no_grad():
-            def node_dispersion(value):
-                return float(value.std(dim=1, unbiased=False).mean().item())
+        if self.record_diagnostics:
+            with torch.no_grad():
+                def node_dispersion(value):
+                    return float(value.std(dim=1, unbiased=False).mean().item())
 
-            row = {
+                row = {
                 'mcs_embedding_norm': float(
                     states['mcs'].norm(dim=-1).mean().item()
                 ),
@@ -497,11 +517,11 @@ class GlobalSignedGraphEncoder(nn.Module):
                     time.perf_counter() - started
                 ) * 1000.0,
                 'shared_graph_batch': float(shared_graph),
-            }
-            for layer_index, diagnostics in enumerate(layer_diagnostics, 1):
-                for name, value in diagnostics.items():
-                    row[f'layer{layer_index}_{name}'] = float(value)
-            self._diagnostic_rows.append(row)
+                }
+                for layer_index, diagnostics in enumerate(layer_diagnostics, 1):
+                    for name, value in diagnostics.items():
+                        row[f'layer{layer_index}_{name}'] = float(value)
+                self._diagnostic_rows.append(row)
 
         result = (
             current_mcs,
@@ -567,6 +587,11 @@ class V15SignedGraphActor(nn.Module):
         )
         self._logit_rows: list[dict[str, float]] = []
 
+    def set_diagnostics_enabled(self, enabled: bool) -> None:
+        self.graph_encoder.set_diagnostics_enabled(enabled)
+        if not enabled:
+            self._logit_rows.clear()
+
     def logits(self, self_state, candidates):
         unbatched = self_state.dim() == 1
         if unbatched:
@@ -583,15 +608,16 @@ class V15SignedGraphActor(nn.Module):
             candidate_ev,
             relation_h,
         ), dim=-1)).squeeze(-1)
-        with torch.no_grad():
-            finite = logits[torch.isfinite(logits)]
-            self._logit_rows.append({
+        if self.graph_encoder.record_diagnostics:
+            with torch.no_grad():
+                finite = logits[torch.isfinite(logits)]
+                self._logit_rows.append({
                 'mean': float(finite.mean().item()) if finite.numel() else 0.0,
                 'std': float(finite.std(unbiased=False).item())
                 if finite.numel() else 0.0,
                 'nan_count': float(torch.isnan(logits).sum().item()),
                 'inf_count': float(torch.isinf(logits).sum().item()),
-            })
+                })
         return logits.squeeze(0) if unbatched else logits
 
     def distribution(self, self_state, candidates, mask):

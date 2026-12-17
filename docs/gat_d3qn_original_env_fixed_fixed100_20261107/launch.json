@@ -1,0 +1,42 @@
+{
+  "started_at": "2026-11-07T00:12:55+08:00",
+  "unit": "ppo-gat-d3qn-original-envfixed-fixed100-20261107-001255.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-gat-d3qn-original-envfixed-fixed100-20261107-001255",
+    "--property=Type=exec",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/docs/gat_d3qn_original_env_fixed_fixed100_20261107/queue.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=CUDA_VISIBLE_DEVICES=",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/gat_d3qn_original_env_fixed_fixed100_20261107/run_queue.py"
+  ],
+  "startup_state": {
+    "MainPID": "4103090",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "device": "cpu",
+  "model_concurrency": 1,
+  "workers_per_checkpoint": 4,
+  "checkpoint_order": [
+    "GAT-D3QN original best",
+    "GAT-D3QN original latest"
+  ],
+  "checkpoints": 2,
+  "scenes_per_checkpoint": 100,
+  "total_scenarios": 200,
+  "steps_per_scene": 200,
+  "summary_output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/env_fixed_gat_d3qn_original_best_latest_fixed100_20261107_001141",
+  "live_monitoring": false
+}

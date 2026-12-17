@@ -1,0 +1,33 @@
+model,contrast,metric,difference,ci95_low,ci95_high
+GAT-MAPPO,latest-best,charge_success_rate,0.0028283502650879376,-0.0006731379957838969,0.006360725105310018
+GAT-MAPPO,latest-best,total_ev_charging_net_profit,18.648269791857075,-20.42796587109401,58.068627973150335
+GAT-MAPPO,latest-best,avg_fcs_idle_time_min,4.27,-0.29,8.79
+GAT-MAPPO,latest-best,avg_mcs_idle_time_min,-6.395,-10.125125,-2.6298750000000015
+GAT-MAPPO,latest-best,avg_mcs_movement_cost,-2.886325003898879,-3.492731687666812,-2.2871850458412624
+GAT-MAPPO,latest-best,avg_mcs_ev_charging_revenue,16.35494896574007,9.301726118150134,23.211034612409705
+GAT-MAPPO,latest-best,avg_ev_detour_distance_km,-0.005554417064483701,-0.02454490852064524,0.012672369417055565
+GAT-MAPPO,latest-best,avg_ev_charging_delay_min,-0.1414492376497046,-0.2264172509306666,-0.05596777385120691
+NodeOnly (4prior),latest-best,charge_success_rate,-0.0051003572495547985,-0.008053874931253835,-0.0020816595961183097
+NodeOnly (4prior),latest-best,total_ev_charging_net_profit,-30.289728075841005,-67.28655602164243,5.251709431408565
+NodeOnly (4prior),latest-best,avg_fcs_idle_time_min,0.53,-4.32025,5.400249999999997
+NodeOnly (4prior),latest-best,avg_mcs_idle_time_min,4.05,0.13487500000000013,7.905
+NodeOnly (4prior),latest-best,avg_mcs_movement_cost,-0.4311730125307511,-0.9090956507683858,0.03828033275318318
+NodeOnly (4prior),latest-best,avg_mcs_ev_charging_revenue,-7.956229924051206,-14.850901679510473,-0.9216692284869483
+NodeOnly (4prior),latest-best,avg_ev_detour_distance_km,0.032272028586922935,0.01696698128634958,0.04759085969914599
+NodeOnly (4prior),latest-best,avg_ev_charging_delay_min,0.1331164819844423,0.049702980621006566,0.21565528049909427
+MFCSCN,latest-best,charge_success_rate,0.003297119285301372,-0.0019477861608989343,0.008483863392818753
+MFCSCN,latest-best,total_ev_charging_net_profit,-0.712055985093566,-55.4747382473844,54.72115599699701
+MFCSCN,latest-best,avg_fcs_idle_time_min,2.75,-3.0404999999999998,8.510249999999996
+MFCSCN,latest-best,avg_mcs_idle_time_min,-8.385,-15.675125000000001,-1.2598750000000019
+MFCSCN,latest-best,avg_mcs_movement_cost,-0.08249392604249568,-0.825977633035087,0.6981025043477944
+MFCSCN,latest-best,avg_mcs_ev_charging_revenue,15.948723723061969,3.582244791390508,28.404792458959413
+MFCSCN,latest-best,avg_ev_detour_distance_km,-0.03966368320981475,-0.0622183903159589,-0.01703129496783509
+MFCSCN,latest-best,avg_ev_charging_delay_min,-0.03798464582678185,-0.16437219300533792,0.08928522307634845
+SA-MADRL-M optimized,latest-best,charge_success_rate,-0.006054516886673285,-0.010699670984836573,-0.001210733165531083
+SA-MADRL-M optimized,latest-best,total_ev_charging_net_profit,-88.24492960051477,-139.01398978437916,-36.57232290313766
+SA-MADRL-M optimized,latest-best,avg_fcs_idle_time_min,5.45,0.78,10.06
+SA-MADRL-M optimized,latest-best,avg_mcs_idle_time_min,-2.27,-9.1,4.09
+SA-MADRL-M optimized,latest-best,avg_mcs_movement_cost,-0.15992162339968502,-0.8180198275863636,0.49109156128242126
+SA-MADRL-M optimized,latest-best,avg_mcs_ev_charging_revenue,5.801108546859263,-6.018801343584071,18.57144028376541
+SA-MADRL-M optimized,latest-best,avg_ev_detour_distance_km,-0.0318458093522261,-0.051309338152259985,-0.011037884070328624
+SA-MADRL-M optimized,latest-best,avg_ev_charging_delay_min,0.020206604211856626,-0.11648755161772376,0.14996230873979627

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py",
+    "--key",
+    "gat_mappo",
+    "--kind",
+    "latest"
+  ],
+  "pid": 3608655,
+  "started_at": "2026-11-06T19:15:39+08:00"
+}

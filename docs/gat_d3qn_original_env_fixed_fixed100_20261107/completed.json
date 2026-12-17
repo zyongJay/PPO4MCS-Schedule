@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "created_at": "2026-11-07T00:12:55+08:00",
+  "model_concurrency": 1,
+  "device": "cpu",
+  "workers_per_checkpoint": 4,
+  "current_model": null,
+  "current_kind": null,
+  "jobs": [
+    {
+      "key": "gat_d3qn_original",
+      "model": "GAT-D3QN original",
+      "kind": "best",
+      "episode": 1040,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261107_001141",
+      "status": "completed",
+      "started_at": "2026-11-07T00:12:55+08:00",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/gat_d3qn_original_env_fixed_fixed100_20261107/runs/gat_d3qn_original_best/evaluation.log",
+      "completed_at": "2026-11-07T00:14:05+08:00"
+    },
+    {
+      "key": "gat_d3qn_original",
+      "model": "GAT-D3QN original",
+      "kind": "latest",
+      "episode": 1500,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261107_001141",
+      "status": "completed",
+      "started_at": "2026-11-07T00:14:05+08:00",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/gat_d3qn_original_env_fixed_fixed100_20261107/runs/gat_d3qn_original_latest/evaluation.log",
+      "completed_at": "2026-11-07T00:15:18+08:00"
+    }
+  ],
+  "updated_at": "2026-11-07T00:15:18+08:00",
+  "summary_output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/env_fixed_gat_d3qn_original_best_latest_fixed100_20261107_001141",
+  "finished_at": "2026-11-07T00:15:18+08:00"
+}

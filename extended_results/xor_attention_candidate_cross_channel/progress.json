@@ -1,0 +1,8 @@
+{
+  "updated_at": "2026-11-04T01:00:58+08:00",
+  "stage": "waiting",
+  "completed_cells": 60,
+  "total_cells": 60,
+  "completed_scenarios": 6000,
+  "checkpoint_episode": 880
+}

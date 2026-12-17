@@ -1,0 +1,9 @@
+test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) ... ok
+test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) ... ok
+test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) ... ok
+test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.987s
+
+OK

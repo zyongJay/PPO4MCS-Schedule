@@ -1,0 +1,19 @@
+{
+  "policy": "static",
+  "scenarios": 2,
+  "evaluations_complete": true,
+  "sources_unchanged": true,
+  "graph_construction": false,
+  "neural_forward": false,
+  "completed_at": "2026-10-22T12:46:13+08:00",
+  "files_sha256": {
+    "actions.csv": "159d13b5034a603520294e01b1175c398fc132acd4ac0a097927ca226aa75ba8",
+    "business_events.jsonl": "ba7e68ba4ee842a3385dcd99f4c3eddd24c61be27a97168a52acf10862fa99bc",
+    "credit_events.jsonl": "d4d218e48708c894eb025c416b21233b932915490ee36b93bce11a34117e28e8",
+    "manifest.json": "8594bbe97af5e81d2bf15b915fa8bc20d1f519e34a21146ee714de731f22d409",
+    "mcs_rewards.csv": "c63d21a7f0c2d0dc0bae71ceae120917bfd42a69af017e7363b49defa59f354b",
+    "scenarios.csv": "7d112621f607ea8e695e24194ac90180ee019832098ab4109c5a2b126ffb6643",
+    "summary.csv": "d0b82156aa9bab99c9e8395adfa6f0ac33152be154c8c383109f4a188b949b14",
+    "summary.json": "f743ca4cd6927a7ca1f6ec9b7ed4f5751223f496c2d57e6a0efb2e415abd74a8"
+  }
+}

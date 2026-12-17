@@ -1,0 +1,35 @@
+[
+  {
+    "num_aggre": 1,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 560,
+    "best_validation_success_rate": 0.8712484568247626,
+    "best_validation_net_profit": 8199.753278547067,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_1"
+  },
+  {
+    "num_aggre": 3,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 480,
+    "best_validation_success_rate": 0.866442817407765,
+    "best_validation_net_profit": 8162.781163075952,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_3"
+  },
+  {
+    "num_aggre": 4,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 640,
+    "best_validation_success_rate": 0.8712282552580188,
+    "best_validation_net_profit": 8202.041591847244,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_4"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "key": "sa_madrl_m_optimized",
+  "kind": "latest",
+  "seed": 4100,
+  "steps": 200,
+  "deterministic_repeat": true,
+  "native_training_inference_parity": {
+    "seed": 4100,
+    "steps": 200,
+    "decisions": 1147,
+    "native_actions_observations_and_physics_equal": true
+  },
+  "eight_metrics_present_and_finite": true,
+  "initial_state_reference_match": true,
+  "energy_resampling_forbidden": true,
+  "source_and_checkpoint_hash_checks": true,
+  "policy_weights_unchanged": true,
+  "primary_metrics": [
+    "charge_success_rate",
+    "total_ev_charging_net_profit",
+    "avg_fcs_idle_time_min",
+    "avg_mcs_idle_time_min",
+    "avg_mcs_movement_cost",
+    "avg_mcs_ev_charging_revenue",
+    "avg_ev_detour_distance_km",
+    "avg_ev_charging_delay_min"
+  ]
+}

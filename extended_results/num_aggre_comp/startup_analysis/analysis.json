@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-11-07T14:49:20+08:00",
+  "unique_runs": 4,
+  "first_update_after_episode": 8,
+  "first_partial_smoothing_episodes": [
+    1,
+    39
+  ],
+  "first_full_smoothing_episode": 40,
+  "first_episode_leaves_window_at": 41,
+  "all_first40_full200_steps": true,
+  "success_rate_recomputed_from_counts": true,
+  "interpretation": "IQR is a descriptive relative-extremeness check, not evidence of corrupt or invalid data.",
+  "first8_business_union": {
+    "baseline_K2": [
+      1,
+      6
+    ],
+    "K1": [
+      1,
+      6
+    ],
+    "K3": [
+      1,
+      6
+    ],
+    "K4": [
+      1,
+      6
+    ]
+  },
+  "first40_business_outlier_counts": {
+    "baseline_K2": 0,
+    "K1": 0,
+    "K3": 0,
+    "K4": 0
+  },
+  "source_sha256": {
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/training_log.csv": "d305fee309e6920be5fd53da711d23e63704856fcc7dc81ac9e22463c3ba815c",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_1/training_log.csv": "26a65be8a5303d60a9b4bf4e1231c86c56c2113daf21627fe156967541e258d2",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_3/training_log.csv": "5402cee832fbd4b1a838a1aa5c3bce0f1996a4a0a885d5ff56b42f4dc2c6a758",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/num_aggre_4/training_log.csv": "38db7a8f9f45aa6a93f6223a2bc4b925cf0bc710690b7a2960edf947fdfb13c6"
+  },
+  "relocated_at": "2026-11-08T14:27:04+08:00"
+}

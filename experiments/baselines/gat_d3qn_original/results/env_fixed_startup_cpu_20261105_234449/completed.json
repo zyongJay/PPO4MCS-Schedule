@@ -1,0 +1,12 @@
+{
+  "episode": 2,
+  "updates": 2,
+  "gradient_steps": 4,
+  "selection": {
+    "max_success": 0.42105263157894735,
+    "selected_success": 0.42105263157894735,
+    "selected_profit": 345.101910908123,
+    "selected_episode": 0
+  },
+  "completed_at": "2026-11-05T23:48:56.026305+08:00"
+}

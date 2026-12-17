@@ -1,0 +1,8 @@
+test_all_five_cuda_commands_use_gpu_directories (__main__.StartupRoutingTests.test_all_five_cuda_commands_use_gpu_directories) ... ok
+test_cpu_paths_and_formal_paths_remain_separate (__main__.StartupRoutingTests.test_cpu_paths_and_formal_paths_remain_separate) ... ok
+test_unknown_device_is_rejected (__main__.StartupRoutingTests.test_unknown_device_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

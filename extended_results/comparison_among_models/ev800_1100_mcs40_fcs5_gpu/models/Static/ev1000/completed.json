@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-08T16:40:45+08:00",
+  "case": {
+    "model": "Static",
+    "ev": 1000,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": null,
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true
+}

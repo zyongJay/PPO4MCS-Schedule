@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-11-08T13:30:22+08:00",
+  "policies": [
+    {
+      "policy": "XORSGAT旧Best880",
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/evaluations/fixed100_oldbest880_newbest1500_envfixed_20261105_192909",
+      "source_policy": "old_best880",
+      "sha256": {
+        "manifest.json": "c44a496cf5eef709e891a139b9365b3d51540e97b31b917bddd9e78d5a731664",
+        "scenarios.csv": "f910045ef22f9686e5f4a6a90c23816967c8aae670e9738df590387a66d687a9",
+        "summary.csv": "32bbdc406fafac4c87dbf28918a67d397647eea12cef29073a1672ae075d6d2f",
+        "completed.json": "111e86bcc5a2f59a79c9161e2d1ead13e1c0376d283883dfeb81416a917bea54"
+      }
+    },
+    {
+      "policy": "XORSGAT新Best1500",
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/evaluations/fixed100_oldbest880_newbest1500_envfixed_20261105_192909",
+      "source_policy": "new_best1500",
+      "sha256": {
+        "manifest.json": "c44a496cf5eef709e891a139b9365b3d51540e97b31b917bddd9e78d5a731664",
+        "scenarios.csv": "f910045ef22f9686e5f4a6a90c23816967c8aae670e9738df590387a66d687a9",
+        "summary.csv": "32bbdc406fafac4c87dbf28918a67d397647eea12cef29073a1672ae075d6d2f",
+        "completed.json": "111e86bcc5a2f59a79c9161e2d1ead13e1c0376d283883dfeb81416a917bea54"
+      }
+    },
+    {
+      "policy": "SGAT旧Best240",
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/evaluations/fixed100_oldbest240_envfixed_20261108",
+      "source_policy": "sgat_old_best240",
+      "sha256": {
+        "manifest.json": "1453bc1209325847ad27194296ec59a97a6ff498357a6391e48da6bc0dd741c9",
+        "scenarios.csv": "faba208c5e5f19464340cbebcd4b685e51e130b029f74d09e2c73112ce041a66",
+        "summary.csv": "be9a009b95202ca3166c4ec58ab0744420683e72be737432621c603656bef32a",
+        "completed.json": "d010e8319e07f38241e7af64ac6bbcbfb75954c648cae801aa2043914e6c462f"
+      }
+    },
+    {
+      "policy": "SGAT新Best240",
+      "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505/evaluations/fixed100_best240_envfixed_20261106_112954",
+      "source_policy": "sgat_best240",
+      "sha256": {
+        "manifest.json": "af0ef5f801519d9f2f88996deb4fcc6a3e46a76ecfa46a5a3caa8e206613cd28",
+        "scenarios.csv": "bde10b31ad9af4cf3bf02bb8a25e1ddd689ce996ec297e681111098a8d48a35e",
+        "summary.csv": "22346c0b57d02353a425c629671906ad4f98a3dadacfefafc458cb4e1f181044",
+        "completed.json": "81faf9ae0183ab6485cfe2346e73649104cc86d20069a26b57c5dcb92fa009f6"
+      }
+    }
+  ],
+  "scenarios_per_policy": 100,
+  "total_scenarios": 400,
+  "all_initial_states_paired": true,
+  "evaluation_environment": "repaired",
+  "comparison_script_sha256": "2a15e3be519b6460a70d08f7c971c50fd803e9814c6ee6fb7c7f769981ea79ab",
+  "metrics": [
+    "charge_success_rate",
+    "total_ev_charging_net_profit",
+    "avg_fcs_idle_time_min",
+    "avg_mcs_idle_time_min",
+    "avg_mcs_movement_cost",
+    "avg_mcs_ev_charging_revenue",
+    "avg_ev_detour_distance_km",
+    "avg_ev_charging_delay_min"
+  ]
+}

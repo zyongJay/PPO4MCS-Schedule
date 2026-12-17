@@ -1,0 +1,2 @@
+model,checkpoint_episode,scenarios,charge_success_rate,total_ev_charging_net_profit,avg_fcs_idle_time_min,avg_mcs_idle_time_min,avg_mcs_movement_cost,avg_mcs_ev_charging_revenue,avg_ev_detour_distance_km,avg_ev_charging_delay_min,legacy_avg_ev_detour_distance_km
+XORSGAT,880,1,0.8321167883211679,7572.03255843213,610.0,554.5,35.80100887940966,900.4870398989948,1.8371439170147776,6.313868613138686,1.917115983539765

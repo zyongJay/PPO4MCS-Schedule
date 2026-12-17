@@ -1,0 +1,24 @@
+{
+  "archived_at": "2026-10-26T21:32:33.528906+08:00",
+  "note": "Read-only archive of v1 before local-Q alignment. Historical results/formal and its evaluations are unchanged.",
+  "files_sha256": {
+    "__init__.py": "af0f903d1e0448740942057936c52fda9f3329cc2fb7fe7a788ba4dfd21774f8",
+    "observation.py": "412862ca94a359f15c137544a20da0c171f6a1092ffb4b19df388b861b508dd0",
+    "historical_results_sha256.json": "084604c88eff184c68e6fe896e8f87049d5f7a9561d0dc2855b0489b1d046b09",
+    "inference.py": "f48a43e3984903e0f1bda767fb0cf38547353c182d35d90132fa211d155f75b7",
+    "environment.py": "f81550b4987f6e947bb198a489ebcc8f8644a85900f114dfee64aff5b11da253",
+    "README.md": "c609513719b103f935e326eea7f1acdf3df8b50abb9dfc3aa8dd1c375e2e4daa",
+    "rollout.py": "6f65622a0a0e9d25a6ff07d6846b01dad8f767665b6973d74dd73cb8b07269b2",
+    "evaluate.py": "76990cfefcf8fb6ab3f3e62aadb4f3f9ed98f253c3ae4ebf88f1dc8d828546e2",
+    "agent.py": "01441e5e46e44b4a0f37f511cc5406e2cdb1f8347ef2f496a29e6750942895bb",
+    "replay.py": "6da84262416c5f9b81ac455095a2db4a5c691e5bd6c6f3f7527f578e4388fb18",
+    "train_pair.py": "c103fbca3d9b9ca9fe5f29ed4402468993aebb631cc743251fdbc92a01b18883",
+    "learning.py": "53517d83f237005613d04ff36d0fc8403178a03745ed2d49082f9816791b9dd0",
+    "bootstrap.py": "192875a1883f16485c3dfa223de25f3436d62cddbc56ec9e73ce3bb8e4771417",
+    "train.py": "d9bd10ba17f07f68ad3ef1365bb1dea1bee933ef2ca6279e7a931538802d4025",
+    "test_original.py": "cf478dd16a5a2322ecf1b21f9627fd016efc8bafcb308214843f4d71c312beec",
+    "reward.py": "a156e7aba8c0fa696b20294ffcc9dddda812cbd40e51ae4e47bd400a9c1f3e0f",
+    "VALIDATION.md": "149a6c149b04b3290bb25e4f213714a4e8a2d08cb1e8a976a3ab3dd5ef411e41",
+    "model.py": "540559fe68ff9b27aacd8b7217ec06e1222fe945570e982e1054f1329f886301"
+  }
+}

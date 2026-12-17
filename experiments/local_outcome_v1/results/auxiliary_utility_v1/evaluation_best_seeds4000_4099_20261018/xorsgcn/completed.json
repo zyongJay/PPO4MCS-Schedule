@@ -1,0 +1,9 @@
+{
+  "policy": "xorsgcn",
+  "scenarios": 100,
+  "seeds": [
+    4000,
+    4099
+  ],
+  "completed_at": "2026-10-18T19:08:16.146694+08:00"
+}

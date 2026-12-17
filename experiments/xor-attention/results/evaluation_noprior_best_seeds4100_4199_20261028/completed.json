@@ -1,0 +1,7 @@
+{
+  "scenarios": 100,
+  "evaluations": 200,
+  "checkpoint_kind": "best",
+  "initial_worlds_and_graphs_paired": true,
+  "completed_at": "2026-10-28T00:35:40+08:00"
+}

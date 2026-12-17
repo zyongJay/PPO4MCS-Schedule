@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-11-07T01:36:36+08:00",
+  "formal_pid": 70865,
+  "num_aggre": 1,
+  "target": 1500,
+  "device": "cuda",
+  "actor_lr": 0.0003,
+  "critic_lr": 0.0005,
+  "queue_order": [
+    1,
+    3,
+    4
+  ],
+  "all_depths_cpu_cuda_training_and_cpu_resume_passed": true,
+  "architecture_tests_passed": true,
+  "native_lr_sources_unchanged": true,
+  "concurrent_lr_service_running": true,
+  "initial_formal_weights_proof_available": false,
+  "formal_config_verified": true
+}

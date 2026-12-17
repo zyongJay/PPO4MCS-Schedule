@@ -1,0 +1,30 @@
+{
+  "started_at": "2026-11-04T12:45:40+08:00",
+  "unit": "ppo-xor-wait30-20261104-124540.service",
+  "status": "MainPID=592022\nExecMainStatus=0\nActiveState=active\nSubState=running\n",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-xor-wait30-20261104-124540",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/metrics_v2/waiting/extension_wait30/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/evaluation_v2/waiting30_supplement.py",
+    "--workers",
+    "4"
+  ],
+  "workers": 4,
+  "device": "cpu",
+  "scenarios": 500,
+  "auto_update_waiting_plots": true,
+  "automatic_monitor": false
+}

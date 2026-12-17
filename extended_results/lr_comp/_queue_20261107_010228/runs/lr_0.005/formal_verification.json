@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-07T14:12:08+08:00",
+  "episodes": 1500,
+  "updates": 188,
+  "actor_lr": 0.005,
+  "critic_lr": 0.005,
+  "selection": {
+    "max_success": 0.8636875247843296,
+    "selected_success": 0.8636875247843296,
+    "selected_profit": 8064.589319282559,
+    "selected_episode": 880
+  }
+}

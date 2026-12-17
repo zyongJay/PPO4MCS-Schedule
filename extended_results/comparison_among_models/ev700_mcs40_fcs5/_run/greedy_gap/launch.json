@@ -1,0 +1,29 @@
+{
+  "started_at": "2026-11-04T12:56:22+08:00",
+  "unit": "ppo-greedy-ev700-mcs40-20261104-125622.service",
+  "status": "MainPID=593984\nExecMainStatus=0\nActiveState=active\nSubState=running\n",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-greedy-ev700-mcs40-20261104-125622",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev700_mcs40_fcs5/greedy_supplement/run.py"
+  ],
+  "added_policy": "Greedy-gap",
+  "new_scenarios": 100,
+  "device": "cpu",
+  "automatic_monitor": false,
+  "static_preserved": true,
+  "merge_when_other_models_complete": true
+}

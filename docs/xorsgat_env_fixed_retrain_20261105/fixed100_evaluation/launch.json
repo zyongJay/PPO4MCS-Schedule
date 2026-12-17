@@ -1,0 +1,49 @@
+{
+  "started_at": "2026-11-05T19:42:21.703679+08:00",
+  "unit": "ppo-xorsgat-envfixed-paired100-20261105-194221.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-xorsgat-envfixed-paired100-20261105-194221",
+    "--property=Type=exec",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/evaluations/fixed100_oldbest880_newbest1500_envfixed_20261105_192909/evaluation.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/xorsgat_env_fixed_retrain_20261105/fixed100_evaluation/evaluate.py"
+  ],
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/evaluations/fixed100_oldbest880_newbest1500_envfixed_20261105_192909",
+  "startup_state": {
+    "MainPID": "1602527",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "workers": 4,
+  "device": "cpu",
+  "scenes_per_model": 100,
+  "steps_per_scene": 200,
+  "models": [
+    "old_best880",
+    "new_best1500"
+  ],
+  "live_monitoring": false,
+  "completion_outputs": [
+    "summary.csv",
+    "summary.json",
+    "comparison.csv",
+    "paired_differences.csv",
+    "scenarios.csv",
+    "matching_events.csv",
+    "REPORT.md",
+    "completed.json"
+  ],
+  "detached": "systemd user service; independent of this chat and terminal"
+}

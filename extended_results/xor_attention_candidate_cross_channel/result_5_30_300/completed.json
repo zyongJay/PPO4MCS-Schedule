@@ -1,0 +1,13 @@
+{
+  "completed_at": "2026-11-03T20:25:47+08:00",
+  "model": "xor_attention_candidate_cross_channel",
+  "checkpoint_episode": 880,
+  "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+  "scenarios": 100,
+  "num_mcs": 30,
+  "num_ev": 300,
+  "original_timeout_min": 25,
+  "exogenous_scenarios_paired": true,
+  "source_data_checkpoint_unchanged": true,
+  "historical_best880_checked": false
+}

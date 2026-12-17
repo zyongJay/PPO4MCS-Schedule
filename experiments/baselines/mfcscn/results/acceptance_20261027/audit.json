@@ -1,0 +1,101 @@
+{
+  "unit_tests": 15,
+  "unit_tests_passed": 15,
+  "reference_static_physical_steps": 200,
+  "reference_static_stepwise_physics_identical": true,
+  "all_business_kpis_identical": true,
+  "original_sources_unchanged": true,
+  "source_sha256": {
+    "__init__.py": "ed2ed7bdb3a4ceafc0b0b4715b4b7ffbdaabed36099cb0e48045406e157f7ce4",
+    "artifacts.py": "29403fd16edae71b3cba2ff759362aa262e357742e3dc85d3413b0dc209e34ab",
+    "config.py": "ab75c3fad68819056d592345c9595c77aa03eda9a3b8ade68513c902ffa68c03",
+    "environment/engine.py": "8096037505fd669a6a31151d2dde92953ac4ffc1cd3e968b776bf843bfb08cad",
+    "environment/matcher.py": "39a40159d6720a945a1242cd2eef08e95c4c72846808cd885e7cf111993e9f37",
+    "environment/physics/PROVENANCE.json": "83fe76ad6883ddd45eb4af9e49e8641fd652db3b944895ce8ab64380e511a0d8",
+    "environment/physics/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "environment/physics/compat.py": "83253d2f8fdd91518214a8471de200a4c3b2ae3517e09bceb3e2cba464205074",
+    "environment/physics/config.py": "1862744351540b844cfd380a7b2452737fec221cac8776a1a52899fb63ee4230",
+    "environment/physics/core.py": "f2a1889d146b9360b1b1087fb7c630d48b961f7cc74673173aa6733e86fae6aa",
+    "environment/physics/matching.py": "25351f07bf73ba43e95bee3c818174115026cc5090b7f04572318103be9ce2fa",
+    "environment/physics/world.py": "7af9bf3a21948a46d0f9ce159af053d57e42aeb73fae65c2d813ca635d3e63b0",
+    "evaluate.py": "8ce493f08385fb8e269dfef98b0de4ebe44ab58c04d7ce075c193f3c5654c954",
+    "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluation/business.py": "5f56f73c4384966b0499a9c3739bb535e7772855c66b207d9b149453b4158737",
+    "evaluation/metrics.py": "041ebe65a639aa027b52e2c0e087a6ee60bc4804aff149bc39e16b56229c8a43",
+    "evaluation/runner.py": "606c5f6933b7a75a7f4a3a5cc6c32934c15b487b0845bb44fbec21a694db4885",
+    "forecasting/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "forecasting/collect.py": "6a29c7bb638a39d8b67306a011153d0ab0f61cc0593cf85b066835629932f486",
+    "forecasting/fit.py": "9f7e39ae906e1780638ea6cf902aa894b3ebf54a5be1ce07708c48122efcf2f8",
+    "forecasting/model.py": "2025dc85ac38d463712c185a41388d1e8fcedf41fe8141a410ed5697c641a640",
+    "forecasting/statistics.py": "c95fa452bdf21aa081aec5fd3f213c87475b1bac79041c8000d967a7bb659a62",
+    "policy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "policy/model.py": "fe6b94532f47788c621ffd039d4b4cedc50e0958cc0fcd6d263c8c4f1ed9712b",
+    "policy/observation.py": "aa3174d357b594149f516257deab61ce213e5456b0b4b0b81ea559bd9316bbd1",
+    "policy/ppo.py": "91dc3d21d3af09e79eb75f652186bc0cbd825c72fc52d69c733e9e2997e8b7fc",
+    "requirements.txt": "89cd811c6ac092e225a2adc713803ed18ca89c86d0f6890b7970bb7495b49904",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_mfcscn.py": "cb79a1da3f08c0f87af1df0e899af54f71c3039b6362a0135ca6119218e3db01",
+    "train.py": "ba96c82a0a3b0f89bc707651d5149b73c98bdd9f34a4420a187cff951d536971"
+  },
+  "forecast": {
+    "fit_seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "holdout_seeds": [
+      46,
+      47
+    ],
+    "trees": 100,
+    "rows": 1170,
+    "validation": {
+      "mae": 0.1602307093961751,
+      "rmse": 0.22550198285036735
+    },
+    "persistence": {
+      "mae": 0.1418803483247757,
+      "rmse": 0.24225907027721405
+    }
+  },
+  "short_training": {
+    "episodes": 3,
+    "physical_steps": 120,
+    "updates": 2
+  },
+  "resume": {
+    "interrupted_after_episode": 2,
+    "pending_transitions_at_interruption": 16,
+    "entire_checkpoint_bitwise_identical": true,
+    "training_update_and_validation_csvs_identical_excluding_runtime": true
+  },
+  "gpu": {
+    "kind": "synthetic GPU PPO acceptance; not a formal training run",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "rollout_steps": 2048,
+    "epochs": 10,
+    "minibatch": 64,
+    "seconds": 0.5762199130258523,
+    "peak_memory_bytes": 23639040,
+    "parameters_changed": true,
+    "policy_loss": -0.07472933138487861,
+    "value_mse": 91.68665752410888,
+    "joint_entropy": 8.953934422135353,
+    "grad_norm": 20.58621968626976,
+    "approx_kl": 0.008641345932846888,
+    "clip_fraction": 0.166162109375,
+    "transitions": 2048
+  },
+  "fixed_scene_smoke": {
+    "seeds": [
+      4100,
+      4101
+    ],
+    "steps": 40,
+    "formal": false
+  },
+  "formal_evaluation_guard_passed": true,
+  "formal_forecast_data_generated": false,
+  "formal_1500_episode_training_started": false
+}

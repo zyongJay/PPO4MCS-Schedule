@@ -1,0 +1,31 @@
+{
+  "completed_at": "2026-11-06T19:22:36+08:00",
+  "model": "SA-MADRL-M optimized",
+  "kind": "best",
+  "checkpoint_episode": 1440,
+  "scenarios": 100,
+  "steps": 200,
+  "initial_states_match_fixed100_reference": true,
+  "deterministic_repeat_passed": true,
+  "source_dataset_weights_unchanged": true,
+  "primary_metrics": [
+    "charge_success_rate",
+    "total_ev_charging_net_profit",
+    "avg_fcs_idle_time_min",
+    "avg_mcs_idle_time_min",
+    "avg_mcs_movement_cost",
+    "avg_mcs_ev_charging_revenue",
+    "avg_ev_detour_distance_km",
+    "avg_ev_charging_delay_min"
+  ],
+  "max_detour_difference_km": 0.0,
+  "files_sha256": {
+    "manifest.json": "c708cc5b5916880a7046c7029d47d6fc5c53c6a5fb67a18a69310f3128c0b4c9",
+    "scenarios.csv": "8915e0d5dcfe3c2fb4eedd803a938e04fe6fb9ba2d753ea383ec7ab697c6b8b8",
+    "summary.csv": "476289231fe05f03ecffa4a753893352c6014849554bd082f9780f424ef6efa6",
+    "summary.json": "7eee2313f88a37f286ef5a7ec4580cffbdfd91c724ebf33e50c878fa0f76c0ea",
+    "matching_events.csv": "e53d3521d6b59e1de476debede414028f256a6c261949051e79b5d96fa9fc619",
+    "REPORT.md": "5bd8f016bf0da38d450f8625228e97de0c222665c298f008b080f390927c873c",
+    "preflight.json": "f343d6d798158ec8ea0fbcc62ad372bf6dcb2f8d55b82888796e7794b0967e47"
+  }
+}

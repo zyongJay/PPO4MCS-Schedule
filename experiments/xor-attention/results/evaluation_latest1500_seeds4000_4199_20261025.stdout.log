@@ -1,0 +1,56 @@
+{"policy": "xor_attention_latest", "complete": 20, "total": 200, "elapsed_s": 61.2}
+{"policy": "xor_attention_latest", "complete": 40, "total": 200, "elapsed_s": 121.7}
+{"policy": "xor_attention_latest", "complete": 60, "total": 200, "elapsed_s": 181.8}
+{"policy": "xor_attention_latest", "complete": 80, "total": 200, "elapsed_s": 242.2}
+{"policy": "xor_attention_latest", "complete": 100, "total": 200, "elapsed_s": 303.3}
+{"policy": "xor_attention_latest", "complete": 120, "total": 200, "elapsed_s": 363.6}
+{"policy": "xor_attention_latest", "complete": 140, "total": 200, "elapsed_s": 424.1}
+{"policy": "xor_attention_latest", "complete": 160, "total": 200, "elapsed_s": 484.2}
+{"policy": "xor_attention_latest", "complete": 180, "total": 200, "elapsed_s": 544.7}
+{"policy": "xor_attention_latest", "complete": 200, "total": 200, "elapsed_s": 604.3}
+{
+  "status": "COMPLETE",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/evaluation_latest1500_seeds4000_4199_20261025",
+  "result": [
+    {
+      "split": "all_200",
+      "policy": "xor_attention_latest",
+      "checkpoint_episode": 1500,
+      "scenarios": 200,
+      "result_reused": false,
+      "charge_success_rate": 0.8495124848245789,
+      "avg_ev_charging_delay_min": 6.150434478198045,
+      "total_ev_charging_net_profit": 7741.114714382833,
+      "local_return_per_mcs": 5.707655299701182,
+      "mcs_success_count": 147.205,
+      "fcs_success_count": 90.745,
+      "success_count": 237.95,
+      "failure_count": 42.14,
+      "mcs_nonservice_movement_cost": 398.22440750326183,
+      "service_reward": 66.44634796639716,
+      "failure_reward": -15.237405647534029,
+      "economic_reward": 5.870460678148692,
+      "wait_reward": -0.00285
+    },
+    {
+      "split": "not_used_for_validation_184",
+      "policy": "xor_attention_latest",
+      "checkpoint_episode": 1500,
+      "scenarios": 184,
+      "result_reused": false,
+      "charge_success_rate": 0.8489177692506059,
+      "avg_ev_charging_delay_min": 6.177155337127393,
+      "total_ev_charging_net_profit": 7729.068228719946,
+      "local_return_per_mcs": 5.717077007871734,
+      "mcs_success_count": 147.57065217391303,
+      "fcs_success_count": 90.125,
+      "success_count": 237.69565217391303,
+      "failure_count": 42.29347826086956,
+      "mcs_nonservice_movement_cost": 397.6215040252511,
+      "service_reward": 66.61576238445332,
+      "failure_reward": -15.33990875790579,
+      "economic_reward": 5.8977289521698015,
+      "wait_reward": -0.0028125000000000003
+    }
+  ]
+}

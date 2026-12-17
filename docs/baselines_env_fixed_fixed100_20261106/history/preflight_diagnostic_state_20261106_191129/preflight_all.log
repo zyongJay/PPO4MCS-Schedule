@@ -1,0 +1,13 @@
+PREFLIGHT_VERIFIED gat_mappo best
+PREFLIGHT_VERIFIED gat_mappo latest
+PREFLIGHT_VERIFIED nodeonly best
+PREFLIGHT_VERIFIED nodeonly latest
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/preflight_all.py", line 24, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/preflight_all.py", line 16, in main
+    subprocess.run(command(job,kind)+['--preflight'],cwd=ROOT,env=ENV,stdout=stream,stderr=subprocess.STDOUT,check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python', '-B', '-u', '/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py', '--key', 'mfcscn', '--kind', 'best', '--preflight']' returned non-zero exit status 1.

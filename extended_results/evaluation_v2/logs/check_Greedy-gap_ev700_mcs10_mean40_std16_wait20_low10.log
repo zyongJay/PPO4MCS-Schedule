@@ -1,0 +1,5 @@
+{"model": "Greedy-gap", "case": "ev700_mcs10_mean40_std16_wait20_low10", "completed": 1, "total": 1}
+CHECK_PASSED
+
+ATTEMPT_STARTED 2026-11-04T01:43:42+08:00
+CHECK_PASSED {"seed": 4100, "legacy_negative_count": 0.0, "avg_detour_km": 1.9927915106568892}

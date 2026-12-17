@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "completed_at": "2026-11-07T00:12:41+08:00",
+  "checkpoints": 2,
+  "results": [
+    {
+      "key": "gat_d3qn_original",
+      "kind": "best",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261107_001141"
+    },
+    {
+      "key": "gat_d3qn_original",
+      "kind": "latest",
+      "passed": true,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261107_001141"
+    }
+  ]
+}

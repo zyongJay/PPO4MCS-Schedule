@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-11-04T06:10:50+08:00",
+  "stage": "energy_threshold",
+  "completed_cells": 131,
+  "total_cells": 131,
+  "completed_scenarios": 13100,
+  "saved_scenarios": 13100,
+  "failed_or_blocked_cells": 0,
+  "total_scenarios": 13100
+}

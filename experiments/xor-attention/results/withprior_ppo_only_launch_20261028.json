@@ -1,0 +1,20 @@
+{
+  "unit": "ppo-xor-attention-withprior-ppo-only-1500-20261028.service",
+  "invocation_id": "a28c319a7feb402ba5a5acbee2c8ef48",
+  "initial_pid": 1326113,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/withprior_ppo_only",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/withprior_ppo_only.stdout.log",
+  "entry": "experiments/xor-attention/withprior_ppo_only/train.py",
+  "device": "cuda",
+  "episodes": 1500,
+  "seed": 42,
+  "auxiliary_objective": "none",
+  "success_coef": 0.0,
+  "edge_coef": 0.0,
+  "raw_feature_mask": "none",
+  "feature_mask_version": "none_four_neighbor_counts_enabled_v1",
+  "fresh_initialization": true,
+  "startup_state": "active/running; CUDA process verified",
+  "startup_process_gpu_memory_mib": 486,
+  "verification": "experiments/xor-attention/withprior_ppo_only/VERIFICATION.md"
+}

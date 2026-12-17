@@ -1,0 +1,14 @@
+
+ATTEMPT_STARTED 2026-11-04T05:09:14+08:00
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 1, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 10, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 20, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 30, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 40, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 50, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 60, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 70, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 80, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 90, "total": 100}
+{"model": "XORSGAT", "case": "ev300_mcs10_mean50_std14_wait20_low10", "completed": 100, "total": 100}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean50_std14_wait20_low10

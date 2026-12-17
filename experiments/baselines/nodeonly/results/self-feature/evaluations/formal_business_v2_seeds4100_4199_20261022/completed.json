@@ -1,0 +1,20 @@
+{
+  "completed_at": "2026-10-22T17:35:12+08:00",
+  "scenarios": 100,
+  "evaluations": 200,
+  "checkpoint_kinds": [
+    "latest",
+    "best"
+  ],
+  "initial_worlds_paired": true,
+  "profit_components_reconciled": true,
+  "checkpoint_source_dataset_unchanged": true,
+  "files_sha256": {
+    "REPORT.md": "924bd42025b0cbcf7ada6108bfcb2bd9ce4f12135b75f3f7a8832190c950e3f7",
+    "best_scenarios.csv": "c30fee4ce95ddad1351d5b38f41d522b5befd99b0a285883545202e05cb46cba",
+    "latest_scenarios.csv": "52209128031566d51ca60bed1a2b7117942b4ce04fe58fc4a09f07766e6ca383",
+    "manifest.json": "8652f915732ad9ee537b89b47d734999202aea4d0eecc781055ccef82020b4af",
+    "summary.csv": "ba99849df98e31dbd34cb237936739243891d440db8f6e2db213edad38731559",
+    "summary.json": "41cfcc530efdd2ae6b260e58dc22704182e5bb44c556473897ff005ec9708bcf"
+  }
+}

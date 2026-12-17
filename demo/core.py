@@ -237,6 +237,8 @@ class EV:
         self.pos = list(pos)
         self.last_pos = list(pos)
         self.remain = remain_kwh
+        self.detour_dist_km = 0.0
+        self.is_arrive = False
         # self.total_distance = total_distance_km
 
         # ── 轨迹 ──

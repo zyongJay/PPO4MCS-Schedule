@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "finished_at": "2026-11-07T01:07:10+08:00",
+  "results": [
+    {
+      "lr": 0.0001,
+      "passed": true
+    },
+    {
+      "lr": 0.001,
+      "passed": true
+    },
+    {
+      "lr": 0.005,
+      "passed": true
+    }
+  ],
+  "wrapper_sha256": "a2e56243edec1412fb2ec7756d55fc0bd74a703005b5db08ae68015288ba8f10",
+  "common_sha256": "224c6a42f0d37f36e529af6dbb09ea92ef30682e3e370805b0e0bf7f87a336d4"
+}

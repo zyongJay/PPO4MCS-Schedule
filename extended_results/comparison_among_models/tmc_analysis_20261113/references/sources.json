@@ -1,0 +1,29 @@
+{
+  "accessed_on": "2026-11-13",
+  "sources": [
+    {
+      "title": "Multi-Agent Deep Reinforcement Learning Based Scheduling Approach for Mobile Charging in Internet of Electric Vehicles",
+      "journal": "IEEE Transactions on Mobile Computing",
+      "year": 2024,
+      "doi": "10.1109/TMC.2024.3373410",
+      "url": "https://xujia-njupt.github.io/xujia.github.io/Paper/2024TMC2.pdf",
+      "read_scope": "author full text; section VI.B–F",
+      "local_copy": "references/SA_MADRL_TMC2024.pdf"
+    },
+    {
+      "title": "Optimizing Cross-Line Dispatching for Minimum Electric Bus Fleet",
+      "journal": "IEEE Transactions on Mobile Computing",
+      "year": 2023,
+      "url": "https://engineering.purdue.edu/~lusu/papers/TMC2023Chonghuan.pdf",
+      "read_scope": "browser-accessible author PDF; sections5.2.3–5.2.4; local download unavailable"
+    },
+    {
+      "title": "Joint UAV Placement and Dependent Task Offloading in Multi-UAV MEC Networks: A Graph Attention Enhanced DRL Approach",
+      "journal": "IEEE Transactions on Mobile Computing",
+      "year": 2026,
+      "doi": "10.1109/TMC.2025.3628608",
+      "url": "https://doi.org/10.1109/TMC.2025.3628608",
+      "read_scope": "IEEE abstract and publication metadata; no full-text experimental claims"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "finished_at": "2026-11-07T01:33:24+08:00",
+  "num_aggre": 4,
+  "device": "cpu",
+  "elapsed_seconds": 14.906032355967909,
+  "episodes": 2,
+  "resume": false,
+  "max_cuda_allocated_mib": 0.0,
+  "max_cuda_reserved_mib": 0.0
+}

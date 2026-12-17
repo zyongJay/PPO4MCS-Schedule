@@ -1,0 +1,400 @@
+[
+  {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v10_onlylow/best_model.pt",
+    "sha256": "0e38ec80e346aa252354b306a118ad19ed216e9b1191798f080e325ccb278cc5",
+    "episode": 804,
+    "version": null,
+    "config": {
+      "episodes": 700,
+      "seed": 42,
+      "hidden_dim": 128,
+      "serve_quasi_topk_capacity": 4,
+      "low_reward_design_version": "v10_compacted_explicit_immediate_iev_coverage_priority",
+      "checkpoint_selection_metric": "rolling40_success_then_profit"
+    },
+    "modules": {
+      "low_actor": {
+        "parameters_in_state_dict": 34945,
+        "first_weight_shapes": {
+          "self_encoder.0.weight": [
+            128,
+            3
+          ],
+          "self_encoder.0.bias": [
+            128
+          ],
+          "self_encoder.1.weight": [
+            128
+          ],
+          "self_encoder.1.bias": [
+            128
+          ],
+          "candidate_encoder.0.weight": [
+            128,
+            6
+          ],
+          "candidate_encoder.0.bias": [
+            128
+          ]
+        }
+      },
+      "low_critic": {
+        "parameters_in_state_dict": 53889,
+        "first_weight_shapes": {
+          "candidate_encoder.0.weight": [
+            128,
+            6
+          ],
+          "candidate_encoder.0.bias": [
+            128
+          ],
+          "candidate_encoder.1.weight": [
+            128
+          ],
+          "candidate_encoder.1.bias": [
+            128
+          ],
+          "value_head.0.weight": [
+            128,
+            279
+          ],
+          "value_head.0.bias": [
+            128
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v10_onlylow/model_episode_1000.pt",
+    "sha256": "2c2a03bba02329a619f0b81cfc2a489bd7a8587b9e8eaf5deb1efbb4ece470a3",
+    "episode": 1000,
+    "version": null,
+    "config": {
+      "episodes": 700,
+      "seed": 42,
+      "hidden_dim": 128,
+      "serve_quasi_topk_capacity": 4,
+      "low_reward_design_version": "v10_compacted_explicit_immediate_iev_coverage_priority",
+      "checkpoint_selection_metric": "rolling40_success_then_profit"
+    },
+    "modules": {
+      "low_actor": {
+        "parameters_in_state_dict": 34945,
+        "first_weight_shapes": {
+          "self_encoder.0.weight": [
+            128,
+            3
+          ],
+          "self_encoder.0.bias": [
+            128
+          ],
+          "self_encoder.1.weight": [
+            128
+          ],
+          "self_encoder.1.bias": [
+            128
+          ],
+          "candidate_encoder.0.weight": [
+            128,
+            6
+          ],
+          "candidate_encoder.0.bias": [
+            128
+          ]
+        }
+      },
+      "low_critic": {
+        "parameters_in_state_dict": 53889,
+        "first_weight_shapes": {
+          "candidate_encoder.0.weight": [
+            128,
+            6
+          ],
+          "candidate_encoder.0.bias": [
+            128
+          ],
+          "candidate_encoder.1.weight": [
+            128
+          ],
+          "candidate_encoder.1.bias": [
+            128
+          ],
+          "value_head.0.weight": [
+            128,
+            279
+          ],
+          "value_head.0.bias": [
+            128
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v15_nodeonly/model_episode_1000.pt",
+    "sha256": "c4d38cfd2e4407ead67cde2ef7982df86446a0008f658987a03941e30dbec198",
+    "episode": 1000,
+    "version": "v15_nodeonly_canonical_nodes_no_signed_message_passing_low_mappo",
+    "config": {
+      "episodes": 124,
+      "seed": 42,
+      "hidden_dim": 128,
+      "graph_hidden_dim": 10,
+      "serve_quasi_topk_capacity": 4,
+      "reward_design": "unchanged_from_v10_onlylow_v14_v15",
+      "low_reward_design_version": "v10_compacted_explicit_immediate_iev_coverage_priority",
+      "checkpoint_selection_metric": "rolling40_success_then_profit"
+    },
+    "modules": {
+      "low_actor": {
+        "parameters_in_state_dict": 35375,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            10,
+            14
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            10,
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            10
+          ]
+        }
+      },
+      "low_critic": {
+        "parameters_in_state_dict": 38395,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            10,
+            14
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            10,
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            10
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v15_nodeonly_outcome_reward/best_model.pt",
+    "sha256": "f9a19c3c5b25df40ceb802fc364c0ba189206222b9b03d0c33d57735c0f46985",
+    "episode": 776,
+    "version": "v15_nodeonly_canonical_nodes_no_signed_message_passing_low_mappo",
+    "config": {
+      "episodes": 1000,
+      "seed": 42,
+      "hidden_dim": 128,
+      "graph_hidden_dim": 10,
+      "serve_quasi_topk_capacity": 4,
+      "reward_design": "v14_outcome_only_no_manual_spatial_shaping",
+      "low_reward_design_version": "v10_compacted_explicit_immediate_iev_coverage_priority",
+      "checkpoint_selection_metric": "rolling40_success_then_profit"
+    },
+    "modules": {
+      "low_actor": {
+        "parameters_in_state_dict": 35375,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            10,
+            14
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            10,
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            10
+          ]
+        }
+      },
+      "low_critic": {
+        "parameters_in_state_dict": 38395,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            10,
+            14
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            10,
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            10
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/training_results_v15_nodeonly_outcome_reward/model_episode_1000.pt",
+    "sha256": "9410389fbd63c56844ab4d841561f98f8419f7852774bf93d42f02c06f39b49e",
+    "episode": 1000,
+    "version": "v15_nodeonly_canonical_nodes_no_signed_message_passing_low_mappo",
+    "config": {
+      "episodes": 1000,
+      "seed": 42,
+      "hidden_dim": 128,
+      "graph_hidden_dim": 10,
+      "serve_quasi_topk_capacity": 4,
+      "reward_design": "v14_outcome_only_no_manual_spatial_shaping",
+      "low_reward_design_version": "v10_compacted_explicit_immediate_iev_coverage_priority",
+      "checkpoint_selection_metric": "rolling40_success_then_profit"
+    },
+    "modules": {
+      "low_actor": {
+        "parameters_in_state_dict": 35375,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            10,
+            14
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            10,
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            10
+          ]
+        }
+      },
+      "low_critic": {
+        "parameters_in_state_dict": 38395,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            10,
+            14
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            10,
+            10
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            10
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xorsgcn_edge_geometry_v1/results/formal/checkpoints/best_model.pt",
+    "sha256": "b504b1d784bd35a0666f41bdeb286d1477af8c5ec968167aac46541ea617dd1c",
+    "episode": 1500,
+    "version": "xorsgcn_edge_geometry_v1",
+    "config": {
+      "episodes": 1500,
+      "seed": 42,
+      "edge_coef": 0.01,
+      "auxiliary_objective": "signed_edge_geometry_v1"
+    },
+    "modules": {
+      "actor": {
+        "parameters_in_state_dict": 19620,
+        "first_weight_shapes": {
+          "success_bias": [],
+          "graph_encoder.mcs_encoder.0.weight": [
+            32,
+            18
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            32
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            32
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            32
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            32,
+            32
+          ]
+        }
+      },
+      "critic": {
+        "parameters_in_state_dict": 80673,
+        "first_weight_shapes": {
+          "graph_encoder.mcs_encoder.0.weight": [
+            32,
+            18
+          ],
+          "graph_encoder.mcs_encoder.0.bias": [
+            32
+          ],
+          "graph_encoder.mcs_encoder.1.weight": [
+            32
+          ],
+          "graph_encoder.mcs_encoder.1.bias": [
+            32
+          ],
+          "graph_encoder.mcs_encoder.3.weight": [
+            32,
+            32
+          ],
+          "graph_encoder.mcs_encoder.3.bias": [
+            32
+          ]
+        }
+      }
+    }
+  }
+]

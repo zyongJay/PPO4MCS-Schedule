@@ -1,0 +1,1108 @@
+{
+  "generated_at": "2026-11-04T17:16:26+08:00",
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "models": [
+    "XORSGAT",
+    "gat-mappo",
+    "handcrafted(4prior)",
+    "Static",
+    "MFCSCN",
+    "sa-madrl-m",
+    "gat-d3qn-original",
+    "Greedy-gap"
+  ],
+  "ev_counts": [
+    300,
+    400,
+    500,
+    600,
+    700
+  ],
+  "num_mcs": 40,
+  "num_fcs": 5,
+  "seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124,
+    4125,
+    4126,
+    4127,
+    4128,
+    4129,
+    4130,
+    4131,
+    4132,
+    4133,
+    4134,
+    4135,
+    4136,
+    4137,
+    4138,
+    4139,
+    4140,
+    4141,
+    4142,
+    4143,
+    4144,
+    4145,
+    4146,
+    4147,
+    4148,
+    4149,
+    4150,
+    4151,
+    4152,
+    4153,
+    4154,
+    4155,
+    4156,
+    4157,
+    4158,
+    4159,
+    4160,
+    4161,
+    4162,
+    4163,
+    4164,
+    4165,
+    4166,
+    4167,
+    4168,
+    4169,
+    4170,
+    4171,
+    4172,
+    4173,
+    4174,
+    4175,
+    4176,
+    4177,
+    4178,
+    4179,
+    4180,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187,
+    4188,
+    4189,
+    4190,
+    4191,
+    4192,
+    4193,
+    4194,
+    4195,
+    4196,
+    4197,
+    4198,
+    4199
+  ],
+  "scenarios_per_cell": 100,
+  "new_gpu_EV_counts": [
+    300,
+    400,
+    500,
+    600
+  ],
+  "reused_cpu_EV_counts": [
+    700
+  ],
+  "rule_and_simulator_device": "cpu",
+  "paired_scenes": true,
+  "inputs_sha256": {
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev300/scenarios.csv": "1df1eebfa8e4099cbc62e6458435a54a36fd49c6144e8f4228eac435a3a236b9",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev300/summary.json": "732dbc863e3e92f1b5ee85db0771ece93fd56b544163d5ce8b57963f5d0f5003",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev300/manifest.json": "dcdc249c3f96d83dcece59e39e6afc8a4e2ec07f6b9be069b566afe3d5b6f6c6",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev300/completed.json": "8275537a55a5a0987698956de3d4a5ebb4030abc1db18e12d2e5bb8388179df4",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev300/scenarios.csv": "02b7ddc0b27cdd4bad29e93bbac3926193a9cf67f9be72d35e80d79180fefe9c",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev300/summary.json": "065ba24bca96bca90aeae9f11aa1f20066ba8fa89cef2a3cd74b0c66dfc1ec89",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev300/manifest.json": "21f8d620af6c048d9417d127c7db6688320fb7330d9a63572fd259ac618426c5",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev300/completed.json": "f513ada99cd355cc56d46561e240c690dbf8b29348a806a157367a318fb04eed",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev300/scenarios.csv": "231d0f8028e4f0d381f1f469dbd60b743f67e5282e4dd4b542bc41853d75fe8d",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev300/summary.json": "b715e478df3400783d67e280ef4e4d79ba7b19841cb0afd0dc0afe3b81b1173e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev300/manifest.json": "521730f746bf79641d94ef99488cee89507298f77aa6a4624f62f3ff18bb32da",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev300/completed.json": "2a2dbf70f6af0747965066be2f6e078e27c2bd4a1fc0ac713437dd7491b146db",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev300/scenarios.csv": "b918932e5646b0e30413712075934861527c49648efd09de89513a1bf875f64c",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev300/summary.json": "b65854acafbb8c515cf0635f13b774e17b9b70aaa6a26b38d5373016f354485e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev300/manifest.json": "7a6766965c0cca9e7bbc98e5201f9c75b7c770c4701a32938e4f25cac2ae60a2",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev300/completed.json": "6c99004b93d93baa4d60bb2b8ab639583a77c476fe48a2ce02cb232e84c63b60",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev300/scenarios.csv": "76a1cff471d9b929dab09bf5dd2da8e48deaffdcc33e32ca8ae229a0da09f58f",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev300/summary.json": "dbc96e13e0f12db9e5f444ece2e4567a006ed9123098166cd8a8ff513819c478",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev300/manifest.json": "8935f6c3d231e6ac048c06278c1362f45d704434f74d701c48ebbfeb3d58f1b7",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev300/completed.json": "1afc76a3f69f2678efe1a897b63e3b3162c88a7286a34f5a3af91e556fcb1758",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev300/scenarios.csv": "7b8b456580cae1dd37230d5dffbf9a269b1edd0f7eb6261a42fa4fb190853a19",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev300/summary.json": "40228e5d8c5ac8992f0346c1417ca2dbaddd9ff904b88aca83c2e95c3125dfff",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev300/manifest.json": "007fab6f2e0385409858b10541843ac2af416de84ae9b4d232e53a6f5da33dbb",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev300/completed.json": "2a866660c0f2627e5f8c71ff393c6c15fcb0f74f92df059b3767a6c73c837751",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev300/scenarios.csv": "b986fd221fe358182470168c48313fac1c8eb1eb8c839c46ad08473d1e7a5d73",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev300/summary.json": "76f9e10b36a66248f3f0d3cf579b6189db1e5cffd1a3029c1c977d9f9ac17417",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev300/manifest.json": "9c3dcfb649644bb03e5331ca05b065fa357955c243a0928a0aa7439e26ba4f1b",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev300/completed.json": "df22547abed51d37d9f836fb176bf8ee81ee8f54737908646907bd1a983fa567",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev300/scenarios.csv": "7886619cf6273296b641bd1695a507b0bde84612884091bd5fb12b23f4445277",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev300/summary.json": "8e00a1a2f7eefb91311198e777021ff5d6bda5d84af359bc0d4c4645fed58e8c",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev300/manifest.json": "26b8e01807c16ac0a9b05b75392e27ceac6da95bb777dc93afb58401d017d8f6",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev300/completed.json": "086765af2b9c43625e57ee9aef95823831bd262bd360691e2120ed7ef41f90e2",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev400/scenarios.csv": "3e46fc1b35f5f3c2b83c151946c2fb408114a37d2bd7a802326ff03915f1807a",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev400/summary.json": "bdb0f840eecd31a42c252be6e60299b505d74f15d845e7b0c180b6973091fa9d",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev400/manifest.json": "801cb08031c192a09842281b06aa2d42828eec57fb00c86bb4da534f430cc83d",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev400/completed.json": "ee262585f6ed3ddc8f451b1808f86a72e06ced05bde09caa5f89ed3e9f473cd9",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev400/scenarios.csv": "3c6902901c0b6d5e4d6eabe4513702f3837d928a0fed1f04edc262631b2ca3f0",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev400/summary.json": "91973721fd938aebd108b6dd82cc9cc92453bee8e4c3b0bd9d36e24efa252ce9",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev400/manifest.json": "dc44aad188b957ee71d943651956f0788fd154914835e87564fb3ad62bd43e7f",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev400/completed.json": "bbd86ee2d6de5ec8a9d81c283c18bb868228a2d9c4cc03823f3e192d537accec",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev400/scenarios.csv": "ac1ed3d325b6b9e63dedb0fdc3255948e863794c6f3a24223c4f5b275dbda6af",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev400/summary.json": "8aef102b2f83dce6d0cbeb65fc8a575b91c68c62e50ccc3c0834cc04361bc34b",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev400/manifest.json": "6d754a3cb895e067c0f2634169223f56f26433d0fda64413c02f82c721a5a890",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev400/completed.json": "698bed464416612795613b0e18e801d5a4f578104b02b05c887a48e1a50786b8",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev400/scenarios.csv": "809e3a2e523bf6d54af1b15fd3def746f88e9a281d45be416ac12d7587f48ee7",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev400/summary.json": "c7df3807332d2d04b24b4ae5cbe7d3ff88ffc26ea09f440f585336ddd0463c50",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev400/manifest.json": "3830e54a743e4d97ff370946931a27fc991e3cd54a4cd09cfcf20d8df003e094",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev400/completed.json": "2e23ce56e5b43e6d9409b18620ff394086b4db87748d94bcae82bcb87efbe90d",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev400/scenarios.csv": "674fadd30d429390f8e64e2b6990a60618acf63d415287e0aa6ba523d8989514",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev400/summary.json": "3003c5b9269dc9662d4290fcd4ab07586e3fd68ed99296c0a60850a95593a993",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev400/manifest.json": "f107b21dc9ffd462728cc1a9d27b6338637cd346e27eb0f265fab60083f73479",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev400/completed.json": "430b75a19f78703901ab904bd33128c8a8f457e399bef9b39d34a0ccae35e218",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev400/scenarios.csv": "16eb9f35f7f809d8615fcca9423723088ce66645c9e6ec99573740d6705c7c60",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev400/summary.json": "86cd7016c5c659cb72827d123a533eecae6a1ea157d25a147aa51c7dde7e64af",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev400/manifest.json": "30506ffd2c72fafa89eaa586059888c7e81075305992752b7562343e49209ea2",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev400/completed.json": "ca2e177cdfc8e8003ae1265a69f379a663a74d295e34a070e2f2d0e9059dfb36",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev400/scenarios.csv": "fc3b32e76270724f1c791abbea993df080752e5794825601242085f331e1fe14",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev400/summary.json": "5ba1fb3de2df10ed73d39641108ea6231556da38501a6cb016f273450ecbb7ef",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev400/manifest.json": "af4d3f97bd845ab8e2d4e4a56f1b5ecae8c0da8ebf58505e8857769e1b4ff464",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev400/completed.json": "4f18263881c1530a37e837176f12075cffa07aace5a16708fc24dd7ed928d7cd",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev400/scenarios.csv": "cfaa9846152cec85d92181241939fb35daebc1316093680c9069e4b7f47161e7",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev400/summary.json": "4a9a51af71fc4fae8fb62a6a45db97210dd9b33e90f49bbddec9bd1cdc3f2637",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev400/manifest.json": "a58172f1e5e2d9f0abf1d1b7f2ac894dcaba19abd629063574f576d2612a44b6",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev400/completed.json": "7c59c6b91875c0a670c55832fa7403d3561344df8b32220929348f3bfe9b8f5d",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev500/scenarios.csv": "0ecbf4a303231ca073cf39db33b4f252e23c7e0bce0ac768e19ceeb175cf7716",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev500/summary.json": "7443892dd3e2ca90dabdec1835c54b70f309a1410eac7d7127739b9fdfc5c1dc",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev500/manifest.json": "4e29e4bc4d52e0357c3065f790424d3801c495f9d0a50ba52b013ae9697c3dab",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev500/completed.json": "a010d81ecdac1d142dae5fb3f1541c638effcb39f242efbf85fd53de37dab683",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev500/scenarios.csv": "55943d76977fa7bf9c98002d96ec99ac4eaa12da6a473b6ef3ddf2d0ea63086f",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev500/summary.json": "a7e3456dd51c7c8fa4d76c65286ae6e93dcbce5586431275e33ef50127a15820",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev500/manifest.json": "7c69ed400e16fa5628d5e4af6dff305cd68492b23a64e013844bf5f5496bac73",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev500/completed.json": "5e3474f78a64fee59e929ba6554f21b17b192b6c20d2f0e85e3a4ef957b98474",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev500/scenarios.csv": "21fb3f81feffedbfbfbfe29b7478cedd88d3748e56a3778dc7e921f1c24a8ad3",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev500/summary.json": "4aaa49944564774816e209b50655e72711b890309a051676234e45a2585306ba",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev500/manifest.json": "b7e06ac2fa8be653d0d3ff4354f050f20ce7637b07e693539c6447426df449db",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev500/completed.json": "e80591998425f37decb3a2c52c35145461b7e53ea91c5b62b4a4328b1c114bde",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev500/scenarios.csv": "e00ad4fc5c92fb073bc4446a1ab666cac924dcfe84981441ceab63deb20fb81a",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev500/summary.json": "8f6f0ea495469c606c61b9bb5fba93988ef6a2f9555929fe8b62313b52b5afe0",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev500/manifest.json": "2913dba13956de86c8293eefb6f6dc737095d4ed713e5f2d1ed4e3e7ca8952e5",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev500/completed.json": "896d0dd2af1fc3283d2facf5bca01f7670dc5d0d0a43ce02ed908d976fea88e1",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev500/scenarios.csv": "05772f4b5ce1917e06f5f9e206ef54228ea02e970fccc543bf5440e28208526b",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev500/summary.json": "4f3060c0f70dd93c81005607e53bf563d2c1236bf806a2ebf114f2841c18fe99",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev500/manifest.json": "d44bc62087d04f56c87f2c1132639302709a8ef1f3662bab54d8ee02ac28f4c5",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev500/completed.json": "018b0b2caf2568c260c162d872fefc140e79a020b1b608085d4fab9c1dd5b595",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev500/scenarios.csv": "e25a8d2d6fca3823db761a6b345c47647a6a17cbc86d9cac9ff636e72804e05e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev500/summary.json": "8a8f24c848a259cf4ccde53d427eb4a2df7c2b14895f3925d50cf8c03bc91991",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev500/manifest.json": "f49bec14d328a4377296d6cb0042dcd6f267274e0c1fc1dc8000cd3fb7cd75bc",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev500/completed.json": "e0eb5bdc2851f24808020a5ad70d5db07aaa7f087fec96fbb0c89012dd31afe7",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev500/scenarios.csv": "94c14b8a0dc2175988ea9c1b0ded3033783257d27e4b16bff95b05c8bd272033",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev500/summary.json": "9599919915ffd9f22876892f187196d666d76cc6d5b80ba2074cb52ad8a2b147",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev500/manifest.json": "14cb7f8821c710d10d42cb5005ff5894295ab7b2b7ade73aaeab43c73593b178",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev500/completed.json": "d193b2f93beb68224d26cb910aa680aea04464cd60fa4c6cc338449af7d29597",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev500/scenarios.csv": "b5ee89807d3084c69b270df099cb4dd7af1f6d8037d6cba01357f58783485834",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev500/summary.json": "07db92f1252cd6d8795e97db78a500bb91ab3e02a97f8e96651bdce82d4cf940",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev500/manifest.json": "35d2db346829b4a010c61eef8f05a0fa2e1cd0a6866a58cbbf026ed7df3d86dc",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev500/completed.json": "f48dbcae6e6bce8c9235df1903f46ca01e7184e1515a524f3731a8e897522b56",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev600/scenarios.csv": "5e931572365d69d8322c48696f1600616e43bc6f7da18016c7a866cde641defe",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev600/summary.json": "8651c66cf22ec6f3d65678b422acb63436b3f01df2dbf8793cbb8deca17a610b",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev600/manifest.json": "c36e70f6e4cdcdfdbee6f1d0302150ca1bf294676b078532385be8d1447270a1",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev600/completed.json": "e71c394c82a6b0bdec89c7915f7c2fde0750dd267557e53c4252e4f8eef0e2b7",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev600/scenarios.csv": "bedc3814c7dc7f2170b06ec96adf6cbd629d97698913b133f03d82eae5a06eee",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev600/summary.json": "669717f609ba13f4acaa28f11e4bf4f4fdbe23b97b419b7e4ef75abdffefab10",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev600/manifest.json": "ca84743b82b789cc8f80faa7dbe7fc447e3e57efe537bd302e8e26b13fc6178e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev600/completed.json": "d73245ea13355d86dd231b64e096723914086b2cdd24359ef88c9a3467a61563",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev600/scenarios.csv": "a7ef01c9600b46efe4a2720a2f81fa2ea0d75421e61e02631b7b7d0724817888",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev600/summary.json": "0bd57400605678b053d1f7f480d6bd49bfff1b3a286b36c62e1d6eca853c70dd",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev600/manifest.json": "ca0eff6c98a86c0403900ab7403ea78422130e3a55452828443ef04eca8f583e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev600/completed.json": "ba611a5c8970d228e44be3493120f3312c193ea7422ed0dae9390787341df284",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev600/scenarios.csv": "761e8502175222cc99300a8e4d5bdcc0bc6e5258dde88c2d6895808dd73cdd7f",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev600/summary.json": "cc04fe36591d72eb1893a5a7d3420134b70987865d345b28b6bcbaa548e69ff4",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev600/manifest.json": "74f73ca55099d1d1c5c15860e2047cc9dcf0d661accc23c1c0fc959090ee7475",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev600/completed.json": "227e63ab1164552a52c7fb131081f156a5da390817eceac681ddcadc1fb4ed74",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev600/scenarios.csv": "607b7b7475f8b0a152efc037c72f504163380691529a319235d09ab0c24b43d3",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev600/summary.json": "75f124d129a668614e2eccdc8cd0d394ba901573419c642a480201153ab9598d",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev600/manifest.json": "84396e953951f90921f832421bf7ea9180a5b088f286bb5b14b2bcd06572da0e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev600/completed.json": "3743f844b5555eaf80764d3a5741ced1f211b645c16ae6ba952b52e1942ef6b0",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev600/scenarios.csv": "7611c9088129d9afebb142a90e5940631a1b2ed7cef88231b1b08e92c173051c",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev600/summary.json": "d2b2702705c9f0b1326adebc1b3059314b53a6016015c87e3a2378c2cb289197",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev600/manifest.json": "eb6537dc46843ad605a7dd8e24b7b3f6eabb410e2567301dbdc16148388ac2c5",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev600/completed.json": "8997ad2841712036040cfe387d30d11aae1221eab20b97cefafefe197d03c837",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev600/scenarios.csv": "75ebf1c908d70c03631650a44fd83d8ffd67fb69f9c3a7e99fd362eb6e89e16e",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev600/summary.json": "48d218019f67aaadf0a22d2428a380d667586d2e688f4dd8b72b52390df6544c",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev600/manifest.json": "ae39d9d946e8d741dcbd14f7f42b55d291b6b673c29a543fdd53870df8d536c6",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev600/completed.json": "055ed8a7a2872247a08445229bc428d9d287f1de0e056948de62aedb9a4c8e84",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev600/scenarios.csv": "1a85644c62f58d285b861eb59b1629cee4f872bcc0232f2d62331ade97f89c74",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev600/summary.json": "1236a9e07bc5cc7876d5d4d102112a2a1f18747817443bbc37ca49b09870bdad",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev600/manifest.json": "987ee9f8abfa05746a205d4f40cd9717e85c3f93694170550d1bc81901e2f920",
+    "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev600/completed.json": "fa0410e37771cd5c31e470319426aa713dbefa94108b5aa1187b036e76ae9d1f",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/XORSGAT/scenarios.csv": "473665d37af82876dd4110a80932e8aca5cc0f84603fba68927dab908b93124d",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/XORSGAT/summary.json": "96305482f1533318c6f8713054e5e345ff463266d1c725204fa1ae9ef61052fd",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/XORSGAT/manifest.json": "cf7d8dba918fab4644748c0d63fba5f13dbef6b5a2290131614088de5755af94",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/XORSGAT/completed.json": "8935ff8937ac10ca6db86a2ed9a6b23fbdb500271c7a4647cf09d276eeb2b839",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-mappo/scenarios.csv": "df097b169a4e89cd9de665ee0ef7fd3b30b09917208f08a50405f1870db929fa",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-mappo/summary.json": "d906ba7d79df8da2521631d2f88bd48ca248954658adc0bbdb6adc5318e9b9a3",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-mappo/manifest.json": "618c143af53de52e63e7471799352b4d672a6c7dd3d9d355af76cd57ca130ee3",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-mappo/completed.json": "da4fd82ff2e00730db3e1a8e4800236c752f38733ad9f14c0dbe943509187f8c",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/handcrafted(4prior)/scenarios.csv": "4ef66a752b3ac8f44c69cca7f397549d98067b52820f4c034e9e29a47673e048",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/handcrafted(4prior)/summary.json": "a11e533757fffab5e1ed7eb155bcad98e48a99aedf9be96e4e68421e0e33aea1",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/handcrafted(4prior)/manifest.json": "c6c1beba29b9c582589dafa67ca3390b8bddafa83e98c49087cfce7a5de32888",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/handcrafted(4prior)/completed.json": "0f946a0c4f6a79dcff0aaf78555c63998f96100766b39f03e667a58ea2ee2125",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Static/scenarios.csv": "573dce720f1a9c052381ef4ffed09011846344ac48f296eb0b2ec52260b19d74",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Static/summary.json": "de4132f938f9e1cac2160a25ff8e278ca45cc31c4b096c06320acb406402dc0f",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Static/manifest.json": "541c9b86b4998ed80d61d2bfa9417f951bee9d3077a7b3883cab168f50370eb5",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Static/completed.json": "0023f08fcf208a736a05ed891c89644ce72f15022b4d013a7819feb06c45a560",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/MFCSCN/scenarios.csv": "fc81a79aec7a50e419daa4c7df684b6031fb5819eb266a18567dda5b1a9bd5aa",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/MFCSCN/summary.json": "ec19176495dff407267ecb1647426dcc9a25d5eccf0a31d0f5525ee0269839e9",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/MFCSCN/manifest.json": "cb37a8e2c1e54987d66c594c36d4f966f021976efbd2e460c7348390b930a2af",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/MFCSCN/completed.json": "6907400793d27f5aebbb001cf45c7c68003e28649a35e412f3564160cffd963b",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/sa-madrl-m/scenarios.csv": "41e123de68192ca6d2a1f0ed1669c88d828163fb7eaa155134e4b53d7298a6f6",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/sa-madrl-m/summary.json": "d7f4ccf69881648f421974fbefb3bc802781fd6d8300debb27e6ff2d0f7de1d3",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/sa-madrl-m/manifest.json": "229e6531090db41eb162fcb894d345e15038a2173d02a128aaabd81d49591642",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/sa-madrl-m/completed.json": "d7bd7bb08add00f0b3f35999c9e2644143539429c7b1687e6ca3bde00b3ef9d6",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-d3qn-original/scenarios.csv": "1b1b6860fffb353ebf13f1f697422c87d82bab9bd54c6ecaccdfe0d81ba7e928",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-d3qn-original/summary.json": "8a508cf5fed0c335278ca198d693935228a1f1cc0f8d5ce6189a2a03e1631da4",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-d3qn-original/manifest.json": "003847b0edae932c3c418b877603094eab0cdb01af9550a8dde665e53755ec08",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-d3qn-original/completed.json": "32a46520d1b0b6f4e6785202b368326e587f292801b43ff1c71939083699ead1",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Greedy-gap/scenarios.csv": "69a17f34e0d3c63c4c512c67952d6b72547d523999d1fd9f218f1444b38f2def",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Greedy-gap/summary.json": "7ed31e037366f70c20f9897bfd9b0eedc39785e264f85a1346de379c4e4c1cc4",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Greedy-gap/manifest.json": "78d4e7007504cc9c3762b572a55db06346642a1a0698f171dc948cb1e5e1b780",
+    "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Greedy-gap/completed.json": "e1ba2f917d5d4ffc5fc00e3562548a8cb1bfdc951799be8abeaadb45237bcd19"
+  },
+  "case_directories": [
+    {
+      "model": "XORSGAT",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev300",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-mappo",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev300",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "handcrafted(4prior)",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev300",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Static",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev300",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "MFCSCN",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev300",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "sa-madrl-m",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev300",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-d3qn-original",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev300",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Greedy-gap",
+      "ev": 300,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev300",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "XORSGAT",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev400",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-mappo",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev400",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "handcrafted(4prior)",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev400",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Static",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev400",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "MFCSCN",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev400",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "sa-madrl-m",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev400",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-d3qn-original",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev400",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Greedy-gap",
+      "ev": 400,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev400",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "XORSGAT",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev500",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-mappo",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev500",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "handcrafted(4prior)",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev500",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Static",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev500",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "MFCSCN",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev500",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "sa-madrl-m",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev500",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-d3qn-original",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev500",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Greedy-gap",
+      "ev": 500,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev500",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "XORSGAT",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/XORSGAT/ev600",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-mappo",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-mappo/ev600",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "handcrafted(4prior)",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/handcrafted(4prior)/ev600",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Static",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Static/ev600",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "MFCSCN",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/MFCSCN/ev600",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "sa-madrl-m",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/sa-madrl-m/ev600",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "gat-d3qn-original",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/gat-d3qn-original/ev600",
+      "device": "cuda:0",
+      "reused_reference": false
+    },
+    {
+      "model": "Greedy-gap",
+      "ev": 600,
+      "directory": "extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/models/Greedy-gap/ev600",
+      "device": "cpu",
+      "reused_reference": false
+    },
+    {
+      "model": "XORSGAT",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/XORSGAT",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "gat-mappo",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-mappo",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "handcrafted(4prior)",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/handcrafted(4prior)",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "Static",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Static",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "MFCSCN",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/MFCSCN",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "sa-madrl-m",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/sa-madrl-m",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "gat-d3qn-original",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/gat-d3qn-original",
+      "device": "cpu",
+      "reused_reference": true
+    },
+    {
+      "model": "Greedy-gap",
+      "ev": 700,
+      "directory": "extended_results/comparison_among_models/ev700_mcs40_fcs5/models/Greedy-gap",
+      "device": "cpu",
+      "reused_reference": true
+    }
+  ],
+  "metrics": {
+    "charge_success_rate": {
+      "values_by_model": {
+        "XORSGAT": [
+          0.9612966422162944,
+          0.96340576769353,
+          0.9559373174660353,
+          0.9358681940719207,
+          0.9123598292295182
+        ],
+        "gat-mappo": [
+          0.9426072978845673,
+          0.9429968101279792,
+          0.9396192248146314,
+          0.9250133890386065,
+          0.8982741559088852
+        ],
+        "handcrafted(4prior)": [
+          0.9657093608137809,
+          0.9633288368760793,
+          0.9499884397807346,
+          0.9254540895528471,
+          0.9006056570633626
+        ],
+        "Static": [
+          0.9146299448717558,
+          0.8921255140523475,
+          0.8648950382103908,
+          0.8371282019174697,
+          0.8041051908760096
+        ],
+        "MFCSCN": [
+          0.8987017997260364,
+          0.8905311153618202,
+          0.8732082607407452,
+          0.8533874293764666,
+          0.8392285857137268
+        ],
+        "sa-madrl-m": [
+          0.9276335854020336,
+          0.9289439974460312,
+          0.9201397582084004,
+          0.9080292439197685,
+          0.8906977538375854
+        ],
+        "gat-d3qn-original": [
+          0.8545739404004585,
+          0.8599161407317042,
+          0.8649877799071504,
+          0.8574433799291619,
+          0.8406794146580784
+        ],
+        "Greedy-gap": [
+          0.8310536752365018,
+          0.8381305414344169,
+          0.8330216238844816,
+          0.8247927429673827,
+          0.8118768567778415
+        ]
+      },
+      "files": {
+        "success_rate_vs_evs.png": "2bf5d5be88a2c8ba1cde7c3c0c27d6fb40d3a47d15101d935e942b50d91230dc",
+        "success_rate_vs_evs.svg": "11040095e13e343e2524c80981e95fb561ab377434c8d7d2954acc5ff4d71b09"
+      }
+    },
+    "total_ev_charging_net_profit": {
+      "values_by_model": {
+        "XORSGAT": [
+          6470.92261040346,
+          9522.154197036358,
+          12368.77035792,
+          14966.734440775086,
+          17299.36230395401
+        ],
+        "gat-mappo": [
+          5912.801233907177,
+          8875.088838244525,
+          11766.395441795448,
+          14415.505883391348,
+          16723.157608535803
+        ],
+        "handcrafted(4prior)": [
+          6395.731937110286,
+          9323.162456217111,
+          12050.177391696745,
+          14496.070655803916,
+          16742.760761807564
+        ],
+        "Static": [
+          7840.908120944605,
+          10275.59681957859,
+          12538.106089195368,
+          14615.369814249205,
+          16455.858454264937
+        ],
+        "MFCSCN": [
+          5940.220427767761,
+          8661.084306255005,
+          11184.044228446388,
+          13497.37325618767,
+          15716.374837233969
+        ],
+        "sa-madrl-m": [
+          5680.362983696096,
+          8586.197371370465,
+          11345.08041758339,
+          13901.366303692432,
+          16296.828508861454
+        ],
+        "gat-d3qn-original": [
+          5274.730322626335,
+          7945.834348356959,
+          10626.799179250447,
+          13066.46067559022,
+          15317.959947300064
+        ],
+        "Greedy-gap": [
+          5893.692728069545,
+          8532.169355085836,
+          11000.37602592809,
+          13342.87661403539,
+          15487.424724131277
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_evs.png": "01deed96389a9dc1f547e4643dc284f32ab7bd3a1caf1adc7757a6383dbfa020",
+        "fcs_mcs_net_profit_vs_evs.svg": "234e9ff7d2b33a2d68c5632f3f0ca052f97df7fb1e2a532a8905531c3a114112"
+      }
+    },
+    "avg_ev_charging_delay_min": {
+      "values_by_model": {
+        "XORSGAT": [
+          1.3565914544297981,
+          1.4218119636724458,
+          1.9694241705920943,
+          2.9696119925151434,
+          3.9508169022783113
+        ],
+        "gat-mappo": [
+          2.33558099626117,
+          2.4679096717839957,
+          2.920012217139824,
+          3.676553164927535,
+          4.648527227221385
+        ],
+        "handcrafted(4prior)": [
+          1.0242367917121458,
+          1.2615362580423066,
+          2.0199803600781463,
+          3.0538053970430257,
+          3.984542412707597
+        ],
+        "Static": [
+          2.770873572364794,
+          3.7252850789794847,
+          4.769822291867829,
+          5.814308229140397,
+          6.911857609346559
+        ],
+        "MFCSCN": [
+          3.84869011699842,
+          4.250298784479508,
+          4.8935822622324325,
+          5.624168139370317,
+          6.121059137581103
+        ],
+        "sa-madrl-m": [
+          2.683351700400548,
+          2.7483100803822453,
+          3.155126658143599,
+          3.624488248161455,
+          4.380928128754209
+        ],
+        "gat-d3qn-original": [
+          5.291466337619167,
+          5.109879145210689,
+          5.025920127255913,
+          5.34602809759443,
+          5.88517502968063
+        ],
+        "Greedy-gap": [
+          6.39979526031249,
+          6.221553450053007,
+          6.3628608838270795,
+          6.674077540041334,
+          7.104391441608941
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_evs.png": "b5de292d52b5f9805e7e128b1dc18941a6f20f925c29960e1c2c8ca9ce29e62c",
+        "ev_waiting_time_vs_evs.svg": "d621be38928f8b96a4903d008c918f46a9e1945ca22f6f2fe716f0a414cecf23"
+      }
+    },
+    "avg_ev_detour_distance_km": {
+      "values_by_model": {
+        "XORSGAT": [
+          1.4106476652873006,
+          1.3912096637450402,
+          1.3850900532419685,
+          1.3806381266417198,
+          1.3856180804384022
+        ],
+        "gat-mappo": [
+          1.4664987909292804,
+          1.4451136069497037,
+          1.4158915684403142,
+          1.414384357567277,
+          1.4182022699745207
+        ],
+        "handcrafted(4prior)": [
+          1.2996641154525193,
+          1.3124534984156098,
+          1.316901329674343,
+          1.32216131025165,
+          1.3353391224210367
+        ],
+        "Static": [
+          1.0030586658613054,
+          1.0811995473257914,
+          1.143623229689783,
+          1.1981538369650955,
+          1.239855118383828
+        ],
+        "MFCSCN": [
+          1.6155356885678376,
+          1.6144063976454184,
+          1.6005536070640158,
+          1.581651378584327,
+          1.5480402684542869
+        ],
+        "sa-madrl-m": [
+          1.4333460396378417,
+          1.405057118515605,
+          1.3879503101972972,
+          1.3895013733177881,
+          1.3780058465914737
+        ],
+        "gat-d3qn-original": [
+          1.4668101711673225,
+          1.405698278152091,
+          1.3466089452795513,
+          1.3166042270047464,
+          1.3033369191014248
+        ],
+        "Greedy-gap": [
+          1.752513185147542,
+          1.6903231771635747,
+          1.6343546697889122,
+          1.5756611563653777,
+          1.533150691270983
+        ]
+      },
+      "files": {
+        "ev_detour_distance_vs_evs.png": "494bc96373be28bae2295a141047d5ab10b144d26051425ba43a2fc48070234d",
+        "ev_detour_distance_vs_evs.svg": "eeaacb209a809296e7fc1e18292d70735a9416cc60f6799624eaadc08930c12c"
+      }
+    },
+    "avg_mcs_idle_time_min": {
+      "values_by_model": {
+        "XORSGAT": [
+          848.165,
+          782.935,
+          730.375,
+          689.22,
+          648.24375
+        ],
+        "gat-mappo": [
+          856.1525,
+          791.82,
+          741.65875,
+          700.47125,
+          665.7175
+        ],
+        "handcrafted(4prior)": [
+          831.6025,
+          769.65625,
+          721.16875,
+          681.87,
+          637.71125
+        ],
+        "Static": [
+          842.015,
+          787.07,
+          741.7025,
+          702.31125,
+          670.33625
+        ],
+        "MFCSCN": [
+          866.79625,
+          820.33875,
+          775.9975,
+          735.3075,
+          690.27375
+        ],
+        "sa-madrl-m": [
+          853.09625,
+          799.50875,
+          745.4875,
+          694.1775,
+          648.29625
+        ],
+        "gat-d3qn-original": [
+          881.05875,
+          824.57,
+          760.35625,
+          711.545,
+          673.71125
+        ],
+        "Greedy-gap": [
+          897.7825,
+          849.8225,
+          799.4475,
+          747.35,
+          703.19875
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_evs.png": "b44173cb4e9ac50a0d5abd536f20b48f4a6e2c6d8d297aa50b87b43f6d4c7345",
+        "mcs_idle_time_vs_evs.svg": "b126db3524f6f015ebb40ba4dcb1320779d8180c56aa056a809d61a7a2989562"
+      }
+    },
+    "avg_fcs_idle_time_min": {
+      "values_by_model": {
+        "XORSGAT": [
+          660.85,
+          581.4,
+          572.3,
+          528.98,
+          456.0
+        ],
+        "gat-mappo": [
+          619.88,
+          537.1,
+          531.4,
+          503.53,
+          442.0
+        ],
+        "handcrafted(4prior)": [
+          665.0,
+          623.11,
+          608.08,
+          554.97,
+          469.48
+        ],
+        "Static": [
+          782.13,
+          698.91,
+          633.63,
+          577.44,
+          527.88
+        ],
+        "MFCSCN": [
+          691.34,
+          603.88,
+          541.41,
+          488.67,
+          439.74
+        ],
+        "sa-madrl-m": [
+          675.77,
+          603.02,
+          539.98,
+          479.59,
+          436.34
+        ],
+        "gat-d3qn-original": [
+          681.78,
+          587.06,
+          523.33,
+          519.54,
+          497.28
+        ],
+        "Greedy-gap": [
+          677.62,
+          592.34,
+          516.08,
+          480.02,
+          456.46
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_evs.png": "42e91f3fd83a4e4705498622367447b96a677f1343d9a09ffe2c0f32fa3ade44",
+        "fcs_idle_time_vs_evs.svg": "4cfd0d6a67f3f13264673118a93212802ffab19258ae7227966b519e2474856c"
+      }
+    },
+    "avg_mcs_movement_cost": {
+      "values_by_model": {
+        "XORSGAT": [
+          55.51576389299455,
+          51.30904181391763,
+          48.80344817155358,
+          46.03541281018229,
+          43.763252778257545
+        ],
+        "gat-mappo": [
+          68.69223874795536,
+          65.75515057482073,
+          62.50984585583211,
+          59.20153097169068,
+          56.400181443631006
+        ],
+        "handcrafted(4prior)": [
+          53.58066589962719,
+          50.89039702641958,
+          48.75246765166062,
+          46.84552798599715,
+          44.507349277819955
+        ],
+        "Static": [
+          1.6527430355448263,
+          2.4133347443745445,
+          3.0727678156943297,
+          3.6821446541783946,
+          4.1626614986978545
+        ],
+        "MFCSCN": [
+          55.68919008750813,
+          54.255459092745376,
+          51.923783219412236,
+          50.26845582728794,
+          48.63712040203352
+        ],
+        "sa-madrl-m": [
+          66.09679259025954,
+          62.19516748010516,
+          58.21916364150885,
+          55.31051559056912,
+          52.224604781530715
+        ],
+        "gat-d3qn-original": [
+          64.85352567444423,
+          62.591978792207875,
+          59.632919746269984,
+          56.91111572474259,
+          53.68584527916609
+        ],
+        "Greedy-gap": [
+          50.50975939223951,
+          49.74906256276985,
+          48.759838514309884,
+          46.500067133578675,
+          45.630923940330966
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_evs.png": "ea06a760e5999c8bdc69e924407b423ff307296300d14dc2b7cdfa77d3d8b97d",
+        "mcs_cost_vs_evs.svg": "5370c8a017981b13c5ad1e7dbdd5b6d803cd2037ae4c371c68991d4800c4e801"
+      }
+    },
+    "avg_mcs_ev_charging_revenue": {
+      "values_by_model": {
+        "XORSGAT": [
+          330.4697119622357,
+          448.2170049256115,
+          563.0988094608683,
+          654.3882450968996,
+          731.606482246453
+        ],
+        "gat-mappo": [
+          304.74794572405835,
+          414.57031326929695,
+          528.0077238456804,
+          623.2719732308447,
+          694.6820291018837
+        ],
+        "handcrafted(4prior)": [
+          354.7729398180394,
+          474.59661737941815,
+          586.5169728923456,
+          672.0977461970668,
+          750.8010071233516
+        ],
+        "Static": [
+          357.356737075915,
+          462.84894314424787,
+          551.8969626003542,
+          627.0459947674104,
+          686.6029957042956
+        ],
+        "MFCSCN": [
+          295.49190703845625,
+          388.0122797478363,
+          476.0183344250529,
+          555.3941815538293,
+          639.0737917571962
+        ],
+        "sa-madrl-m": [
+          314.834069101519,
+          425.73261004520987,
+          531.8706980420901,
+          629.4510007345891,
+          716.8970348627117
+        ],
+        "gat-d3qn-original": [
+          271.07464252547334,
+          377.3830648438118,
+          494.4166469517893,
+          599.2424833642424,
+          686.8948446229732
+        ],
+        "Greedy-gap": [
+          241.74033380218077,
+          337.7207634749305,
+          430.1068847244736,
+          528.5978500365587,
+          618.6241665890251
+        ]
+      },
+      "files": {
+        "avg_mcs_charging_revenue_vs_evs.png": "de00ac98f347c72db2ee748fd2937219a51b3363154051b0bdbb5d85c6de0861",
+        "avg_mcs_charging_revenue_vs_evs.svg": "1c0113cf1ad43c182dbe5cb4e49487ca9c2bce7a6bb1efcff0c409525857751b"
+      }
+    }
+  },
+  "plotted_mcs_cost": "fleet total/40; original total retained",
+  "profit_parts_saved": [
+    "mcs_ev_charging_net_profit",
+    "fcs_ev_charging_profit"
+  ],
+  "tables_sha256": {
+    "combined_summary.json": "687cb82543127553a64d4d5dd91331ecf663a5ab1f80eb5348f9086c3829535c",
+    "all_scenarios.csv": "ac79d74a8d2f2d472c7f24c6fadeb774546b4adc58110a5097ab7eee446c27ac",
+    "combined_summary.csv": "f5d1d406825a347421403be5a71a2cd1c01496ea7538824e5abbd339c85eb014",
+    "comparison_data.csv": "44eae1fa23ee6845b3900f249d648a55ddae8df52fe796b81c9559fdc4d33b1e"
+  },
+  "original_EV700_results_unchanged": true,
+  "no_training": true
+}

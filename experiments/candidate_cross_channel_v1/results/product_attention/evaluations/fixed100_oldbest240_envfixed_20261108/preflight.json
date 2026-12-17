@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "seed": 4100,
+  "steps": 200,
+  "deterministic_repeat": true,
+  "native_training_inference_parity": {
+    "seed": 4100,
+    "steps": 200,
+    "decisions": 1081,
+    "all_five_context_fields_equal": true,
+    "native_Agent_actions_equal": true,
+    "observations_and_physics_equal": true,
+    "nonzero_neighbor_counts_observed": true
+  },
+  "repaired_environment_reference_matched": true,
+  "eight_metrics_present_and_finite": true,
+  "shared_evaluator_reused": true
+}

@@ -1,0 +1,26 @@
+{
+  "completed_at": "2026-11-02T14:14:32+08:00",
+  "new_cells": 30,
+  "new_scenarios": 3000,
+  "policies": [
+    "xor_attention_candidate_supply_demand",
+    "Static",
+    "Random"
+  ],
+  "total_cells_per_policy": 35,
+  "ev_counts": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700
+  ],
+  "all_initial_states_paired": true,
+  "original_RL_cells_unchanged": true,
+  "image_formats": [
+    "png",
+    "svg"
+  ]
+}

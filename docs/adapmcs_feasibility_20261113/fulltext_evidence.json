@@ -1,0 +1,76 @@
+{
+  "created_at": "2026-11-13T19:57:08.303917+08:00",
+  "paper": {
+    "path": "/home/codex1/.codex/attachments/500c6b26-fe94-45c3-a955-2a6dc2b15116/Adaptive Dispatching of Mobile Charging Stations using Multi-Agent Graph Convolutional Cooperative-Competitive.pdf",
+    "sha256": "27e53c0c0302ae25565842df77cb20f915d0c1f73fede22c7b463e8b6797578b",
+    "pages": 11,
+    "doi": "10.1145/3678717.3691262",
+    "full_text_obtained": true,
+    "provided_by_user": true
+  },
+  "paper_page_map": {
+    "problem_definition": [
+      3,
+      4
+    ],
+    "agent_observation_action_reward": [
+      4
+    ],
+    "ADR": [
+      4,
+      5
+    ],
+    "MAC": [
+      5
+    ],
+    "invalid_action_masking": [
+      5,
+      6
+    ],
+    "policy_learning": [
+      6
+    ],
+    "simulation_and_customer_choice": [
+      6,
+      7
+    ],
+    "metrics": [
+      7
+    ],
+    "architecture_hyperparameters": [
+      7
+    ],
+    "ablation_table": [
+      9
+    ],
+    "deployment_and_generalization": [
+      8
+    ]
+  },
+  "comparison_model": "xor_attention_candidate_cross_channel / XORSGAT, current registered legacy checkpoint family",
+  "local_sources_sha256": {
+    "AGENTS.md": "e239fcc8bb70f0dae1b77ff368aa37d76a1535b49f349a36d8fa72dd104ee074",
+    "extended_results/compared_models_checkpoints/manifest.json": "3257c0a4daa8c8b0d251924d8045242b79b60dd3179806aeebc8ee60eb3d79e4",
+    "legacy_environment/demo/observation_v15.py": "07a04eed1057e24aa809e6929f026caef4cf2d5c76050d076321ed055123bddf",
+    "legacy_environment/demo/global_signed_graph_v15.py": "16ab5bc1a5af385172d1187b720bdc3c79baf181bed0f8a9418e354f17c7186c",
+    "legacy_environment/experiments/xor-attention/xa_encoder.py": "9c68de72c818744f0eeae022126a11bee4a061a2b06ea290325c3fbbaf7a05f2",
+    "legacy_environment/experiments/candidate_supply_demand_v1/model.py": "467df6fd5bdb0851e9a00fd0d0fdc43c41b142b162373b66a16bbe3481bcb0ee",
+    "legacy_environment/experiments/candidate_cross_channel_v1/model.py": "cd5446822db1246482ae031f26f70ea6f38ac2437f830a8346086214bc42afad",
+    "legacy_environment/experiments/candidate_cross_channel_v1/results/xor_attention/config.json": "e016eb24740f23658bd6fad3470ad40b99f42bd01f1255df4a031f218dcc69ef",
+    "legacy_environment/experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506",
+    "legacy_environment/experiments/local_outcome_v1/lo_reward.py": "e0c2600eaef18b71c6e41d757837da3f3e349302c60596b766ab35eafe00afbd",
+    "legacy_environment/experiments/mean_gcn_ppo_only_local_outcome_v1/po_rollout.py": "8ea160b40f7148942f228d9b0d784e3daf2ca479228bd0054826210eeefeb595",
+    "legacy_environment/demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+    "legacy_environment/demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+    "legacy_environment/demo/metrics_v15_xorsgcn.py": "c6d8a4258d1330f740376c55f10ba8d5303f287f8355cf3bf9f72284b26ec2d6",
+    "legacy_environment/experiments/baselines/nodeonly/self_feature/evaluation/metrics.py": "25897a074749776a2236abd4b3926ab9d37e7945138d8176b3e0ad94f9d53019"
+  },
+  "scope": "Paper analysis and comparison only; no model/environment/metric edits; no training or evaluation",
+  "remaining_reproduction_gaps": [
+    "Exact GCN layer count/configuration",
+    "Zero-distance and self-loop inverse-distance handling",
+    "Full PPO hyperparameters",
+    "Exact fixed location/hub/Stay action indexing",
+    "Code-level reward and service interruption details"
+  ]
+}

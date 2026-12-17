@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "cells": 9,
+  "workers": 4,
+  "largest_peak_reserved_mib": 24.0,
+  "free_gpu_mib": 23421.125
+}

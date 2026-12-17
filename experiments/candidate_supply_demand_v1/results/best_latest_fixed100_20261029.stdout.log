@@ -1,0 +1,28 @@
+VALIDATED [{"kind": "best", "episode": 800, "source_bridge": {"migration_record": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/migration.json", "sha256": "c71f8a167ffc9ded7e117063e1ac55729f0806743aa78b7b4425f196956999e4", "inference_sources_unchanged": true, "training_only_change": "verified numeric PPO replay guard"}}, {"kind": "latest", "episode": 1500, "source_bridge": null}]
+PARITY {"kind": "best", "seed": 4100, "steps": 200, "decisions": 1106, "all_five_context_fields_equal": true, "native_Agent_actions_equal": true, "observations_and_physics_equal": true, "nonzero_neighbor_counts_observed": true}
+SCENE {"kind": "best", "complete": 1, "total": 100, "seed": 4100, "success": 0.8248175182481752, "net_profit": 7467.507791161252, "elapsed_seconds": 2.4523276729742065}
+SCENE {"kind": "best", "complete": 10, "total": 100, "seed": 4109, "success": 0.8692579505300353, "net_profit": 8122.566490233096, "elapsed_seconds": 25.131696399999782}
+SCENE {"kind": "best", "complete": 20, "total": 100, "seed": 4119, "success": 0.8071428571428572, "net_profit": 6636.340450483134, "elapsed_seconds": 50.055685205967166}
+SCENE {"kind": "best", "complete": 30, "total": 100, "seed": 4129, "success": 0.8345588235294118, "net_profit": 7544.085359297366, "elapsed_seconds": 75.26234257995384}
+SCENE {"kind": "best", "complete": 40, "total": 100, "seed": 4139, "success": 0.85, "net_profit": 7594.468014513557, "elapsed_seconds": 100.40008726698579}
+SCENE {"kind": "best", "complete": 50, "total": 100, "seed": 4149, "success": 0.8892857142857142, "net_profit": 8418.863654790091, "elapsed_seconds": 125.73585289699258}
+SCENE {"kind": "best", "complete": 60, "total": 100, "seed": 4159, "success": 0.875886524822695, "net_profit": 7827.668198312589, "elapsed_seconds": 150.7072159909876}
+SCENE {"kind": "best", "complete": 70, "total": 100, "seed": 4169, "success": 0.8453237410071942, "net_profit": 7737.959068728807, "elapsed_seconds": 175.68389563797973}
+SCENE {"kind": "best", "complete": 80, "total": 100, "seed": 4179, "success": 0.8129496402877698, "net_profit": 7157.800953949525, "elapsed_seconds": 201.22968031599885}
+SCENE {"kind": "best", "complete": 90, "total": 100, "seed": 4189, "success": 0.8398576512455516, "net_profit": 7811.081762345486, "elapsed_seconds": 226.10335801600013}
+SCENE {"kind": "best", "complete": 100, "total": 100, "seed": 4199, "success": 0.900709219858156, "net_profit": 8665.942475032338, "elapsed_seconds": 251.10302813496673}
+MODEL_COMPLETE best
+PARITY {"kind": "latest", "seed": 4100, "steps": 200, "decisions": 1079, "all_five_context_fields_equal": true, "native_Agent_actions_equal": true, "observations_and_physics_equal": true, "nonzero_neighbor_counts_observed": true}
+SCENE {"kind": "latest", "complete": 1, "total": 100, "seed": 4100, "success": 0.864963503649635, "net_profit": 7823.554721852274, "elapsed_seconds": 2.4720747779938392}
+SCENE {"kind": "latest", "complete": 10, "total": 100, "seed": 4109, "success": 0.8586572438162544, "net_profit": 8168.864670501553, "elapsed_seconds": 25.499842366029043}
+SCENE {"kind": "latest", "complete": 20, "total": 100, "seed": 4119, "success": 0.8428571428571429, "net_profit": 7047.056968286538, "elapsed_seconds": 50.44925604504533}
+SCENE {"kind": "latest", "complete": 30, "total": 100, "seed": 4129, "success": 0.8419117647058824, "net_profit": 7633.311117911353, "elapsed_seconds": 75.88955144601641}
+SCENE {"kind": "latest", "complete": 40, "total": 100, "seed": 4139, "success": 0.8464285714285714, "net_profit": 7526.019955738108, "elapsed_seconds": 101.33490549604176}
+SCENE {"kind": "latest", "complete": 50, "total": 100, "seed": 4149, "success": 0.8785714285714286, "net_profit": 8185.093131484146, "elapsed_seconds": 126.94116335001308}
+SCENE {"kind": "latest", "complete": 60, "total": 100, "seed": 4159, "success": 0.8900709219858156, "net_profit": 8203.05455631895, "elapsed_seconds": 151.95791151298909}
+SCENE {"kind": "latest", "complete": 70, "total": 100, "seed": 4169, "success": 0.8633093525179856, "net_profit": 7732.447674275505, "elapsed_seconds": 176.8575957250432}
+SCENE {"kind": "latest", "complete": 80, "total": 100, "seed": 4179, "success": 0.7949640287769785, "net_profit": 7033.6561100801755, "elapsed_seconds": 202.36466464900877}
+SCENE {"kind": "latest", "complete": 90, "total": 100, "seed": 4189, "success": 0.8469750889679716, "net_profit": 7868.17379597697, "elapsed_seconds": 227.17296296101995}
+SCENE {"kind": "latest", "complete": 100, "total": 100, "seed": 4199, "success": 0.925531914893617, "net_profit": 8976.779602077238, "elapsed_seconds": 252.1960825890419}
+MODEL_COMPLETE latest
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention/evaluations/best_latest_seeds4100_4199_20261029

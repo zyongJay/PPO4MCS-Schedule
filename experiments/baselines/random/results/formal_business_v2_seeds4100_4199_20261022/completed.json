@@ -1,0 +1,12 @@
+{
+  "completed_at": "2026-10-22T17:44:39+08:00",
+  "scenarios": 100,
+  "historical_metrics_unchanged": true,
+  "initial_worlds_match_nodeonly": true,
+  "files_sha256": {
+    "manifest.json": "1412d2963e49ec54af33fc5abc7627741a1f667b36e5b73b6553171fee5d1e8b",
+    "scenarios.csv": "a58e830668bd4892a2c7d47eff06bb66cefd75ead2bc0665a0c7e0bbf7bd5bce",
+    "summary.csv": "420d3ce2340870bbb35c47d016d51b414019b67d17ea99a9adf8e92b22d76e8b",
+    "summary.json": "c759bdd57dec197b0b87a75eca3e8207a422dfa850271a082831ff9a3f90b260"
+  }
+}

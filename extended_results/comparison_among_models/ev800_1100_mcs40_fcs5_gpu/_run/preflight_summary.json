@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "completed_at": "2026-11-08T15:00:10+08:00",
+  "reports": 32,
+  "paired_initial_worlds": true,
+  "largest_peak_reserved_mib": 1570.0,
+  "free_mib": 23421.125,
+  "total_mib": 24071.875,
+  "formal_workers": 4,
+  "old_cpu_ev700_contract_passed": true,
+  "full200_steps_at_ev1100": true
+}

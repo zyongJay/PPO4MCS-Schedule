@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-11-05T23:51:49+08:00",
+  "status": "completed_with_failures",
+  "current_model": null,
+  "current_stage": null,
+  "concurrency": 1,
+  "jobs": [
+    {
+      "key": "gat_mappo",
+      "display_name": "gat-mappo",
+      "order": 1,
+      "status": "failed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+      "stage": "gpu_startup_check",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_mappo/gpu_startup_check.log",
+      "failed_at": "2026-11-06T00:13:51+08:00",
+      "error": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 111, in main\n    run_stage(job,'gpu_startup_check',smoke)\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 64, in run_stage\n    if code:raise RuntimeError(f\"{job['display_name']} stage {stage} failed ({code}); {logfile}\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: gat-mappo stage gpu_startup_check failed (1); /srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_mappo/gpu_startup_check.log\n"
+    },
+    {
+      "key": "nodeonly",
+      "display_name": "handcrafted(4prior)",
+      "order": 2,
+      "status": "failed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449",
+      "stage": "gpu_startup_check",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/nodeonly/gpu_startup_check.log",
+      "failed_at": "2026-11-06T00:13:52+08:00",
+      "error": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 111, in main\n    run_stage(job,'gpu_startup_check',smoke)\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 64, in run_stage\n    if code:raise RuntimeError(f\"{job['display_name']} stage {stage} failed ({code}); {logfile}\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: handcrafted(4prior) stage gpu_startup_check failed (1); /srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/nodeonly/gpu_startup_check.log\n"
+    },
+    {
+      "key": "mfcscn",
+      "display_name": "MFCSCN",
+      "order": 3,
+      "status": "failed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo",
+      "stage": "gpu_startup_check",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/mfcscn/gpu_startup_check.log",
+      "failed_at": "2026-11-06T01:01:27+08:00",
+      "error": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 111, in main\n    run_stage(job,'gpu_startup_check',smoke)\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 64, in run_stage\n    if code:raise RuntimeError(f\"{job['display_name']} stage {stage} failed ({code}); {logfile}\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: MFCSCN stage gpu_startup_check failed (1); /srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/mfcscn/gpu_startup_check.log\n"
+    },
+    {
+      "key": "sa_madrl_m_optimized",
+      "display_name": "sa-madrl-m",
+      "order": 4,
+      "status": "failed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449",
+      "stage": "gpu_startup_check",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/sa_madrl_m_optimized/gpu_startup_check.log",
+      "failed_at": "2026-11-06T01:01:28+08:00",
+      "error": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 111, in main\n    run_stage(job,'gpu_startup_check',smoke)\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 64, in run_stage\n    if code:raise RuntimeError(f\"{job['display_name']} stage {stage} failed ({code}); {logfile}\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: sa-madrl-m stage gpu_startup_check failed (1); /srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/sa_madrl_m_optimized/gpu_startup_check.log\n"
+    },
+    {
+      "key": "gat_d3qn_original",
+      "display_name": "gat-d3qn-original",
+      "order": 5,
+      "status": "failed",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449",
+      "stage": "gpu_startup_check",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_d3qn_original/gpu_startup_check.log",
+      "failed_at": "2026-11-06T01:01:29+08:00",
+      "error": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 111, in main\n    run_stage(job,'gpu_startup_check',smoke)\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py\", line 64, in run_stage\n    if code:raise RuntimeError(f\"{job['display_name']} stage {stage} failed ({code}); {logfile}\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: gat-d3qn-original stage gpu_startup_check failed (1); /srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_d3qn_original/gpu_startup_check.log\n"
+    }
+  ],
+  "started_at": "2026-11-05T23:51:49+08:00",
+  "updated_at": "2026-11-06T01:01:29+08:00",
+  "sgat_finished_before_queue": false,
+  "finished_at": "2026-11-06T01:01:29+08:00"
+}

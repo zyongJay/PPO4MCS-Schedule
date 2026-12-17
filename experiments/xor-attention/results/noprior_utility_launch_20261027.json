@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-10-27T20:58:46.093518+08:00",
+  "unit": "ppo-xor-attention-noprior-utility-1500-20261027.service",
+  "model": "xor_attention_noprior_action_utility_v1",
+  "episodes": 1500,
+  "device": "cuda",
+  "utility_coefficient": 0.1,
+  "feature_mask": "MCS[14:18],FCS[6:10],EV[9:13] fixed to zero",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/noprior_utility",
+  "stdout_log": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/noprior_utility_training_20261027.log",
+  "seed": 42,
+  "validation_seeds": [
+    4000,
+    4015
+  ],
+  "reserved_test_seeds": [
+    4100,
+    4199
+  ]
+}

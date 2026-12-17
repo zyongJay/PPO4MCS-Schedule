@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-05T21:35:53.259902+08:00",
+  "model": "product_attention_candidate_cross_channel",
+  "version": "candidate_cross_channel_v1_product_attention_withprior_ppo_only",
+  "baseline": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention",
+  "all_original_hyperparameters_unchanged": true,
+  "repaired_XORSGAT_hyperparameters_matched": true,
+  "changed_historical_sources": [
+    "demo/core.py",
+    "demo/environment.py",
+    "demo/world.py",
+    "experiments/local_outcome_v1/lo_env.py",
+    "experiments/local_outcome_v1/test_local.py"
+  ],
+  "added_source_files": [
+    "demo/test_verify_world_reset.py"
+  ],
+  "dataset": {
+    "path": "/srv/AI_projects/zyongjay/PPO_v10/data/track/20140803.csv",
+    "sha256": "382d95eb5f60472b6b28b2f87157dae53022beb3be2b93ca994d2a1d114b5657"
+  },
+  "initial_weights_bit_identical_to": {
+    "historical_SGAT": true,
+    "repaired_XORSGAT": true
+  },
+  "actor_parameters": 65221,
+  "critic_parameters": 82721,
+  "product_route_in_actor_and_critic": true,
+  "fresh_initialization": true,
+  "no_resume": true,
+  "actual_collector": "/srv/AI_projects/zyongjay/PPO_v10/experiments/mean_gcn_ppo_only_local_outcome_v1/po_rollout.py",
+  "scenes": [
+    {
+      "seed": 42,
+      "ev_count": 300,
+      "trajectory_mismatch": 0,
+      "energy_mismatch": 0,
+      "reset_calls": 0
+    },
+    {
+      "seed": 4100,
+      "ev_count": 300,
+      "trajectory_mismatch": 0,
+      "energy_mismatch": 0,
+      "reset_calls": 0
+    },
+    {
+      "seed": 4199,
+      "ev_count": 300,
+      "trajectory_mismatch": 0,
+      "energy_mismatch": 0,
+      "reset_calls": 0
+    }
+  ],
+  "train_seeds": [
+    42,
+    1541
+  ],
+  "validation_seeds": [
+    4000,
+    4015
+  ],
+  "reserved_test_seeds": [
+    4100,
+    4199
+  ],
+  "shared_environment": "lo_env.Engine -> demo.World.init_world; preserve first accepted normal samples and own tracks; no second reset",
+  "matching_formula_unchanged": true
+}

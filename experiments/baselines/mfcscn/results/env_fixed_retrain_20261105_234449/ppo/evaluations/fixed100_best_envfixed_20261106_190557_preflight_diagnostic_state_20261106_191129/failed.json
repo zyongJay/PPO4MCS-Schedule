@@ -1,0 +1,4 @@
+{
+  "failed_at": "2026-11-06T19:10:22+08:00",
+  "traceback": "Traceback (most recent call last):\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py\", line 405, in <module>\n    try:main()\n        ^^^^^^\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py\", line 385, in main\n    checked=native_parity()\n            ^^^^^^^^^^^^^^^\n  File \"/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py\", line 325, in native_parity\n    assert physical_state(mine)==physical_state(reference)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

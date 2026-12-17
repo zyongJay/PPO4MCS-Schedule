@@ -1,0 +1,155 @@
+--- historical/demo/core.py
++++ repaired/demo/core.py
+@@ -237,6 +237,8 @@
+         self.pos = list(pos)
+         self.last_pos = list(pos)
+         self.remain = remain_kwh
++        self.detour_dist_km = 0.0
++        self.is_arrive = False
+         # self.total_distance = total_distance_km
+ 
+         # ── 轨迹 ──
+--- historical/demo/environment.py
++++ repaired/demo/environment.py
+@@ -23,8 +23,9 @@
+         return new_obs_n, old_obs_n, reward_n, done_n
+ 
+     def reset(self):
+-        """重置环境, 返回初始观测"""
+-        self.world.reset_world()
++        """为本场新建的World执行初始匹配，返回初始观测。"""
++        # 每个场景均新建World，保留init_world()生成的位置和电量。
++        # self.world.reset_world()
+         self.world.match_and_get_neibor()                   # 产生第一轮的agents
+         new_obs_n, _old_obs_n, _done_n = self.world.get_obs_n()      # 初始局部obs
+         return new_obs_n
+--- historical/demo/world.py
++++ repaired/demo/world.py
+@@ -121,6 +121,8 @@
+         self.EVs.clear()
+         self.MCSs.clear()
+         self.FCSs.clear()
++        # 按EV身份保存首次通过需求筛选的电量，供同一场景reset恢复。
++        self._initial_ev_remain_kwh: Dict[int, float] = {}
+ 
+         # MCS
+         for i in range(NUM_MCS):
+@@ -174,11 +176,12 @@
+             ev.track_index = 0
+             ev.destination = ev.track[-1]
+             ev.set_charge()
++            self._initial_ev_remain_kwh[ev.id] = float(remain)
+             self.EVs.append(ev)
+             counter += 1
+ 
+     def reset_world(self):
+-        """重置世界状态 — 保留实体当前位置/电量，仅清除运行时状态"""
++        """清理运行状态，恢复每辆EV自身的轨迹起点和首次筛选后的电量。"""
+         self.agents.clear()
+         self.last_agents.clear()
+         self.current_step = 0
+@@ -214,15 +217,12 @@
+         for fcs in self.FCSs:
+             fcs.reset()
+ 
+-        # reset ev
+-        ev_track_data = pd.read_csv(TRACK_DATA_PATH)
+-        shuffled_indices = ev_track_data.index.tolist()
+-        random.shuffle(shuffled_indices)
+-        for idx, ev in enumerate(self.EVs):
+-            index = shuffled_indices[idx]
+-            row = ev_track_data.loc[index]
+-            remain = np.random.normal(loc=EV_POWER_MEAN, scale=EV_POWER_STD)
+-            ev.reset([float(row['lng']), float(row['lat'])], remain)
++        # init_world()筛选过CSV行；EV列表下标不再对应原始洗牌行序。
++        # 保留轨迹、终点和总里程；恢复首次通过筛选的电量，不重新采样。
++        for ev in self.EVs:
++            ev.reset(list(ev.track[0]), self._initial_ev_remain_kwh[ev.id])
++            # 与init_world中的第二次set_charge一致，恢复初始等待/失败状态。
++            ev.set_charge()
+ 
+     # ============================================================
+     # ① update(action_n) — 执行动作, 移动智能体, 更新环境
+--- historical/experiments/baselines/mfcscn/environment/physics/core.py
++++ repaired/experiments/baselines/mfcscn/environment/physics/core.py
+@@ -237,6 +237,8 @@
+         self.pos = list(pos)
+         self.last_pos = list(pos)
+         self.remain = remain_kwh
++        self.detour_dist_km = 0.0
++        self.is_arrive = False
+         # self.total_distance = total_distance_km
+ 
+         # ── 轨迹 ──
+--- historical/experiments/baselines/mfcscn/environment/physics/world.py
++++ repaired/experiments/baselines/mfcscn/environment/physics/world.py
+@@ -121,6 +121,8 @@
+         self.EVs.clear()
+         self.MCSs.clear()
+         self.FCSs.clear()
++        # 按EV身份保存首次通过需求筛选的电量，供同一场景reset恢复。
++        self._initial_ev_remain_kwh: Dict[int, float] = {}
+ 
+         # MCS
+         for i in range(NUM_MCS):
+@@ -174,11 +176,12 @@
+             ev.track_index = 0
+             ev.destination = ev.track[-1]
+             ev.set_charge()
++            self._initial_ev_remain_kwh[ev.id] = float(remain)
+             self.EVs.append(ev)
+             counter += 1
+ 
+     def reset_world(self):
+-        """重置世界状态 — 保留实体当前位置/电量，仅清除运行时状态"""
++        """清理运行状态，恢复每辆EV自身的轨迹起点和首次筛选后的电量。"""
+         self.agents.clear()
+         self.last_agents.clear()
+         self.current_step = 0
+@@ -214,15 +217,12 @@
+         for fcs in self.FCSs:
+             fcs.reset()
+ 
+-        # reset ev
+-        ev_track_data = pd.read_csv(TRACK_DATA_PATH)
+-        shuffled_indices = ev_track_data.index.tolist()
+-        random.shuffle(shuffled_indices)
+-        for idx, ev in enumerate(self.EVs):
+-            index = shuffled_indices[idx]
+-            row = ev_track_data.loc[index]
+-            remain = np.random.normal(loc=EV_POWER_MEAN, scale=EV_POWER_STD)
+-            ev.reset([float(row['lng']), float(row['lat'])], remain)
++        # init_world()筛选过CSV行；EV列表下标不再对应原始洗牌行序。
++        # 保留轨迹、终点和总里程；恢复首次通过筛选的电量，不重新采样。
++        for ev in self.EVs:
++            ev.reset(list(ev.track[0]), self._initial_ev_remain_kwh[ev.id])
++            # 与init_world中的第二次set_charge一致，恢复初始等待/失败状态。
++            ev.set_charge()
+ 
+     # ============================================================
+     # ① update(action_n) — 执行动作, 移动智能体, 更新环境
+--- historical/experiments/local_outcome_v1/lo_env.py
++++ repaired/experiments/local_outcome_v1/lo_env.py
+@@ -68,7 +68,9 @@
+         self.world.reward_builder = NoLegacyReward()
+         self.matcher = LocalMatcher(); self.world.immediate_matcher = self.matcher
+         self.world.obs_builder = OptimizedObservationBuilder(self.world)
+-        self.world.reset_world(); self.world.obs_builder.invalidate()
++        # Each scene constructs a fresh World; retain its initial positions/energy.
++        # self.world.reset_world()
++        self.world.obs_builder.invalidate()
+         self.world.match_and_get_neibor()
+         self.initial = episode_business_metrics(self.world)
+         self.current = self.initial
+--- historical/experiments/local_outcome_v1/test_local.py
++++ repaired/experiments/local_outcome_v1/test_local.py
+@@ -313,7 +313,8 @@
+                 torch.manual_seed(42); agent = Agent(model)
+                 engine = Engine(seed, 200, RewardConfig())
+                 baseline = World(seed, verbose=False); baseline.reward_builder = NoLegacyReward()
+-                baseline.reset_world(); baseline.match_and_get_neibor()
++                # Engine keeps the newly constructed scene's positions/energy.
++                baseline.match_and_get_neibor()
+                 recharge = RechargeMatcher()
+                 for _ in range(200):
+                     prepared = engine.prepare(agent)

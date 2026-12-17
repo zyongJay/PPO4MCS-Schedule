@@ -1,0 +1,5 @@
+VALIDATION {"charge_success_rate": 0.7836446360153256, "total_ev_charging_net_profit": 7216.067157532046, "avg_ev_charging_delay_min": 7.649545019157088, "episode_makespan_reward": -914.0522163506583, "initial_makespan_min": 42.86581227132997, "final_makespan_min": 956.9180286219882, "episode": 0, "scenarios": 2}
+START {"device": "cuda", "first_episode": 1, "target": 8, "auxiliary": "none"}
+VALIDATION {"charge_success_rate": 0.7124640804597702, "total_ev_charging_net_profit": 6935.939327765156, "avg_ev_charging_delay_min": 9.419839559386972, "episode_makespan_reward": -919.2765987714919, "initial_makespan_min": 42.86581227132997, "final_makespan_min": 962.1424110428218, "episode": 8, "scenarios": 2}
+UPDATE {"episode": 8, "td_loss": 103.72609972889916, "gradient_norm": 170.034105271101, "learner_steps": 64, "replay_size": 9530, "epsilon": 0.9696, "auxiliary_loss": 0.0, "learning_seconds": 11.439928488005535, "update_index": 1, "total_gradient_steps": 64}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025

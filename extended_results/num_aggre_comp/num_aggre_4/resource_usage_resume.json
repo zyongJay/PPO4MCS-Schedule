@@ -1,0 +1,10 @@
+{
+  "finished_at": "2026-11-07T11:44:49+08:00",
+  "num_aggre": 4,
+  "device": "cuda",
+  "elapsed_seconds": 450.34548431797884,
+  "episodes": 1500,
+  "resume": true,
+  "max_cuda_allocated_mib": 1801.3271484375,
+  "max_cuda_reserved_mib": 1974.0
+}

@@ -1,0 +1,11 @@
+{
+  "entropy_coef": 0.01,
+  "run": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431",
+  "actor_lr": 0.0003,
+  "critic_lr": 0.0005,
+  "layers": 2,
+  "config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/config.json",
+  "best_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/best_model.pt",
+  "latest_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431/checkpoints/latest_model.pt",
+  "retrain_baseline": false
+}

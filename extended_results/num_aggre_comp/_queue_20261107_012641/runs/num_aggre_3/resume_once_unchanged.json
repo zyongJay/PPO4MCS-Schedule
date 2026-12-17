@@ -1,0 +1,21 @@
+{
+  "stage": "resume_once_unchanged",
+  "num_aggre": 3,
+  "pid": 568058,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/run_training.py",
+    "--num-aggre",
+    "3",
+    "--device",
+    "cuda",
+    "--resume"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/runs/num_aggre_3/resume_once_unchanged.log",
+  "started_at": "2026-11-07T06:00:21+08:00",
+  "returncode": 0,
+  "finished_at": "2026-11-07T07:10:39+08:00",
+  "elapsed_seconds": 4218.049601747887
+}

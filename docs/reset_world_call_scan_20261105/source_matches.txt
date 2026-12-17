@@ -1,0 +1,533 @@
+./demo/environment.py:28:        # self.world.reset_world()
+./docs/reset_track_fix_20261105/before/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./docs/reset_track_fix_20261105/before/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./demo/test_verify_world_reset.py:63:                with patch.object(World, 'reset_world',
+./demo/test_verify_world_reset.py:76:                with patch.object(World, 'reset_world',
+./demo/test_verify_world_reset.py:98:                with patch.object(World, 'reset_world',
+./demo/test_verify_world_reset.py:118:                world.reset_world()
+./demo/test_verify_world_reset.py:133:                world.reset_world()
+./demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./docs/reset_track_fix_20261105/before/demo/world.py:180:    def reset_world(self):
+./docs/reset_track_fix_20261105/before/demo/environment.py:27:        self.world.reset_world()
+./docs/reset_track_audit_20261105/reproduce.py:83:    instance.reset_world()
+./docs/reset_track_audit_20261105/reproduce.py:126:                            if isinstance(node, ast.FunctionDef) and node.name == 'reset_world')
+./demo/world.py:180:    def reset_world(self):
+./demo/centralized_env.py:116:        self.world.reset_world()
+./docs/reset_track_audit_20261105/historical_source/ef0052d/world.py:176:    def reset_world(self):
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./docs/reset_track_audit_20261105/historical_source/ef0052d/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./docs/reset_track_audit_20261105/historical_source/8ef562d/world.py:176:    def reset_world(self):
+./docs/reset_track_audit_20261105/historical_source/8ef562d/environment.py:27:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_geometry/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/noprior_geometry/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/best880_source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/best880_source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./extended_results/xor_attention_candidate_cross_channel/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/mcs_extension/paired_world.py:52:                    super().reset_world()
+./extended_results/xor_attention_candidate_cross_channel/mcs_extension/source_snapshot/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/mcs_extension/source_snapshot/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/world_adapter.py:17:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/world_adapter.py:22:                super().reset_world()
+./extended_results/xor_attention_candidate_cross_channel/ev_extension/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/ev_extension/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/analysis_environment_changes/compare.py:105:            self.reset_world()
+./experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/world_adapter.py:17:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/world_adapter.py:22:                super().reset_world()
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/evaluate.py:166:    with patch.object(EV, 'set_target', capture), patch.object(World, 'reset_world',
+./extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/evaluate.py:167:            side_effect=AssertionError('Current OURS probe must not call reset_world')):
+./extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/evaluation_v2/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/xor_attention_candidate_cross_channel/waiting_limit_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/waiting_limit_sensitivity/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xor-attention/results/noprior_geometry/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/rule_baselines/source_snapshot/paired_world.py:34:        def reset_world(self):
+./extended_results/rule_baselines/source_snapshot/paired_world.py:37:                with reference_generation(): super().reset_world()
+./extended_results/rule_baselines/paired_world.py:34:        def reset_world(self):
+./extended_results/rule_baselines/paired_world.py:37:                with reference_generation(): super().reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xor-attention/results/withprior_ppo_only/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/withprior_ppo_only/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/Static/metrics_v2/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/Static/metrics_v2/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./extended_results/evaluation_v2/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/Static/metrics_v2/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./extended_results/evaluation_v2/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/comparison_among_models/ev300_700_mcs40_fcs5_gpu/_run/source_snapshot/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/Static/metrics_v2/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/gat_mappo_withprior_context_v1/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/Static/metrics_v2/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xor-attention/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xorsgcn_ppo_only_local_outcome_v1/results/noprior/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_ppo_only/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/withprior_ppo_only/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_ppo_only/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/Static/metrics_v2/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/Static/metrics_v2/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/xor_attention_candidate_cross_channel/metrics_v2/waiting/extension_wait30/source_snapshot/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./extended_results/evaluation_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/evaluation_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/xor-attention/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/evaluation_v2/source_snapshot/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/evaluation_v2/source_snapshot/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xor-attention/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/evaluation_v2/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xor-attention/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_20261028/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/Static/metrics_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/Static/metrics_v2/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/evaluation_v2/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/Static/metrics_v2/source_snapshot/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/Static/metrics_v2/source_snapshot/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xor-attention/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/xor-attention/results/noprior_ppo_only/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/acceptance_cpu8_v2_20261028/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/candidate_rank_short_horizon_local_outcome_v3/results/formal_20261019/xorsgcn/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xor-attention/results/sgcn_product_ppo_only/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn64_local_outcome_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_utility/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xor-attention/results/noprior_utility/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_optimized/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/evaluation_v2/source_revisions/303b2fbd12a092ce/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/mean_gcn_ppo_only_local_outcome_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_utility/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:47:        def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/xor_attention_candidate_supply_demand/mcs_extension/paired_world.py:52:                    super().reset_world()
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/world.py:180:    def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/evaluation_v2/loaders.py:136:        def reset_world(self):
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/extended_results/evaluation_v2/loaders.py:138:                super().reset_world()
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_utility/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xor-attention/results/noprior_utility/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./extended_results/comparison_among_models/ev700_mcs40_fcs5/_run/greedy_gap/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/handcrafted/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xor-attention/results/noprior_utility/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/candidate_supply_demand_v1/results/product_attention/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior-gpu-review/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m/results/acceptance_cpu8_mf3_20261027/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/handcrafted/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/handcrafted/results/acceptance_training8_seed42_49_20261024/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/resume_history/episode_1176_20261029_181851/resumed_source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/nodeonly/results/self-feature-gpu-review/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat-mappo/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/acceptance_gpu8_20261025/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/continued_to2000_20261026/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/acceptance_cpu8_intention_fix_20261026/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/product_attention/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_supply_demand_v1/results/xor_attention/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/xorsgcn_edge_geometry_v1/results/noprior/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/nodeonly/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/nodeonly/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/nodeonly/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_20261028/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/optimized_acceptance_gpu8_20261028/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/self-feature/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/candidate_cross_channel_v1/results/xor_attention/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/sa_madrl_m_original/results/archive/pre_intention_fix_20261026/acceptance_cpu8_20261025/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn_original/results/acceptance_local_q_gpu8_20261026/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/gat_d3qn/results/acceptance_gpu8_20261025/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/xorsgcn_edge_geometry_v1/results/lambda_0p2/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/local_outcome_v1/results/auxiliary_utility_v1/xorsgcn/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/nodeonly/results/gpu_review/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/local_outcome_v1/lo_env.py:72:        # self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/gat_d3qn/results/formal/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/forecaster/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_20261027/forecast_data/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecaster/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_20261027/forecaster/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/forecaster/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_20261027/forecast_data/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecaster/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/mfcscn/results/acceptance_20261027/forecaster/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecast_data/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/forecast_data/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_20261027/continuous/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_20261027/resumed/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_20261027/continuous/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/mfcscn/results/acceptance_20261027/resumed/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/ppo/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/pipeline_acceptance_20261027/ppo/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/acceptance_local_20261028/ppo/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/static_review_20261027/continuous_final/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/static_review_20261027/continuous_final/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/static_review_20261027/forecaster/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/static_review_20261027/forecaster/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery_final/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/static_review_20261027/crash_recovery_final/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/static_review_20261027/continuous/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/static_review_20261027/continuous/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/forecaster/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/forecaster/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/forecast_data/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/forecast_data/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/ppo/forecaster/source_snapshot/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/common/environment.py:90:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/ppo/forecaster/source_snapshot/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/nodeonly/environment.py:20:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/local_outcome_v1/lo_env.py:71:        self.world.reset_world(); self.world.obs_builder.invalidate()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/local_outcome_v1/test_local.py:316:                baseline.reset_world(); baseline.match_and_get_neibor()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/mfcscn/environment/engine.py:51:        world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/experiments/baselines/mfcscn/environment/physics/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/centralized_env.py:116:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/world.py:180:    def reset_world(self):
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/environment.py:27:        self.world.reset_world()
+./experiments/baselines/mfcscn/results/full_training/ppo/source_snapshot/demo/collect_v15_xorsgcn.py:37:        self.world.reset_world()

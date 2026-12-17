@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "completed_at": "2026-11-05T23:48:56+08:00",
+  "models": [
+    "gat_mappo",
+    "nodeonly",
+    "mfcscn",
+    "sa_madrl_m_optimized",
+    "gat_d3qn_original"
+  ],
+  "native_entrypoints": true,
+  "optimizer_steps": true,
+  "checkpoint_save_load": true,
+  "forecast_rebuilt_in_cpu_smoke": true
+}

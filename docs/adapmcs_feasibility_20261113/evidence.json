@@ -1,0 +1,78 @@
+{
+  "created_at": "2026-11-13T19:37:11.090181+08:00",
+  "task": "AdapMCS literature research and feasibility analysis only",
+  "paper": {
+    "doi": "10.1145/3678717.3691262",
+    "venue": "ACM SIGSPATIAL 2024",
+    "pages": "410–420",
+    "full_text_obtained": false
+  },
+  "author_repository": {
+    "url": "https://github.com/Shimon-W/AdapMCS",
+    "default_branch": "main",
+    "commit": "389ae930279deec7d7a0f9c739f8f05a284c7053",
+    "readme_blob_sha": "ac87de9daecbfa23ae22524c0d8dffc88fc66616",
+    "tree_truncated": false,
+    "tree_paths": [
+      "README.md",
+      "assets",
+      "assets/Inference_Time_Per_MCS.pdf",
+      "assets/Inference_Time_Per_MCS.png",
+      "assets/Inference_Time_Per_Requests.png",
+      "assets/Req_Per_Day_Inference_Time.pdf"
+    ],
+    "executable_source_in_observed_default_tree": false
+  },
+  "sources": [
+    {
+      "url": "https://research.uni-hannover.de/en/publications/adaptive-dispatching-of-mobile-charging-stations-using-multi-agen/",
+      "status": "metadata and abstract inspected"
+    },
+    {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3678717.3691262",
+      "status": "403; PDF not obtained"
+    },
+    {
+      "url": "https://api.openalex.org/works/https://doi.org/10.1145/3678717.3691262",
+      "status": "metadata inspected; is_oa false; no PDF URL"
+    },
+    {
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3678717.3691262?fields=title,openAccessPdf,url",
+      "status": "metadata inspected; openAccessPdf CLOSED and empty URL"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3678717.3691262",
+      "status": "metadata inspected; publisher DOI and PDF links only"
+    },
+    {
+      "url": "https://api.github.com/repos/Shimon-W/AdapMCS/git/trees/main?recursive=1",
+      "status": "full default-branch tree inspected"
+    },
+    {
+      "url": "https://www.ccf.org.cn/Academic_Evaluation/Cross_Compre_Emerging/",
+      "status": "direct open 405; official search-index excerpt shows SIGSPATIAL in C category"
+    }
+  ],
+  "local_sources_sha256": {
+    "AGENTS.md": "e239fcc8bb70f0dae1b77ff368aa37d76a1535b49f349a36d8fa72dd104ee074",
+    "legacy_environment/README.md": "1f34a9d237e7c53ebc67a2be3704d84b340a3ddcb4a82b9849789048a242f1e9",
+    "extended_results/compared_models_checkpoints/manifest.json": "3257c0a4daa8c8b0d251924d8045242b79b60dd3179806aeebc8ee60eb3d79e4",
+    "legacy_environment/demo/observation.py": "ff7591ccb14f560504370891320be92564b83f2e0c4f780a67de584952b632f5",
+    "legacy_environment/demo/global_signed_graph_v15.py": "16ab5bc1a5af385172d1187b720bdc3c79baf181bed0f8a9418e354f17c7186c",
+    "legacy_environment/experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506",
+    "legacy_environment/experiments/local_outcome_v1/lo_reward.py": "e0c2600eaef18b71c6e41d757837da3f3e349302c60596b766ab35eafe00afbd",
+    "legacy_environment/experiments/mean_gcn_ppo_only_local_outcome_v1/po_rollout.py": "8ea160b40f7148942f228d9b0d784e3daf2ca479228bd0054826210eeefeb595",
+    "legacy_environment/experiments/baselines/gat-mappo/model.py": "ed438c79202c3c9a9f79c6acf8b9318c85c5e0c5640888526d7a912c41a52448",
+    "legacy_environment/experiments/baselines/gat_d3qn/observation.py": "10f74e17a9713955130f1513d6a494c225fa9686f5afe2312d3d303391e88fce",
+    "legacy_environment/experiments/candidate_cross_channel_v1/model.py": "cd5446822db1246482ae031f26f70ea6f38ac2437f830a8346086214bc42afad",
+    "legacy_environment/experiments/candidate_supply_demand_v1/model.py": "467df6fd5bdb0851e9a00fd0d0fdc43c41b142b162373b66a16bbe3481bcb0ee",
+    "legacy_environment/experiments/candidate_cross_channel_v1/results/xor_attention/config.json": "e016eb24740f23658bd6fad3470ad40b99f42bd01f1255df4a031f218dcc69ef"
+  },
+  "model_or_environment_changed": false,
+  "training_started": false,
+  "evaluation_started": false,
+  "limitations": [
+    "Full graph, action, ADR and MAC definitions have not been verified from full text.",
+    "Feasibility proposals are project-specific analysis, not claims of the original paper implementation."
+  ]
+}

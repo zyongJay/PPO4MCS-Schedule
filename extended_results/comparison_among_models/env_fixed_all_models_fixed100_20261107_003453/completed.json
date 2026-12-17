@@ -1,0 +1,33 @@
+{
+  "completed_at": "2026-11-07T00:40:49+08:00",
+  "models": 7,
+  "independent_checkpoint_evaluations": 13,
+  "model_scene_rows": 1300,
+  "all100_initial_states_paired": true,
+  "source_inputs_unchanged": true,
+  "files_sha256": {
+    "latest_minus_best.csv": "94bb245f81cbfce3a7a8f04a2227d8a17f33d803ac7e6cf9d5ad6025bcf9a954",
+    "registry_kind_paired_differences.png": "0a8657dd2959320dc015ee93f230cc1c03b2259d1121d0ed71b3cc300ad36297",
+    "best_latest_summary.csv": "59c81d575d124a5a02d4b0dd6bf9533b3d7a089a052e43d4d3bb91b742b3274f",
+    "aliases.json": "e7fb01ff3c09367797cf6faaa3129da10a41785ef79b6833a77621ce3f6ade27",
+    "registry_kind_summary.json": "5069d2f8d3289a1a25e4d69710801feee7db9340b5e248594af3e198393c450f",
+    "best_latest_metrics.pdf": "b534526aae2f785e2643599b5676216f5ce88165ecf5aad36faf2c8cb9321aac",
+    "all_checkpoints_summary.csv": "b08c56a51b1da3ef53d9c2840bca601ffb090f1eeee76086da2e90ca0e41dafe",
+    "best_summary.json": "b0f5c4a093ea82be0edc5a7bf28bcd925579e98d6f29d41da5057a5ebeb25264",
+    "all_scenarios.csv": "e743e0b2d3fe39aa3cb9e5dc79dc8b0a13c8c4b275f0fbbcdcfb4f187b7b58b8",
+    "best_latest_metrics.png": "c246094cf571a314dcb9759862538ec23e2326ecfd0369625a3c3aa7b228076b",
+    "registry_kind_paired_differences.pdf": "b2e03a00cc62b77ae6492af97935328291aef46f25140fdbc71a9911604de4ff",
+    "latest_summary.csv": "642dadc2978435d043f99b70039891ae81245253c8557886107eee076e8707da",
+    "latest_summary.json": "56d740c0bc501afdf49ec38c8649d91c8672ee56011e5b061caa5f901fa134b8",
+    "registry_kind_summary.csv": "669751792ceec4057a87c4d9686167220cfae68150fd82b71c9a8912b42d255a",
+    "compare.py": "0587618a6d0c73e3d0609200a383f7374fc80a9f763891a7b70c7056f9b56f80",
+    "paired_vs_xorsgat.csv": "b3a7746b17baa4a87b8fb1c16c1def50641a56528dc3d933b6087efa52f459f1",
+    "best_summary.csv": "c19c0ba80bb3469eec9d64e7e0eec3f01ec2135fe88157e5d575bd0a8c219b3c",
+    "all_checkpoints_summary.json": "ca388f1ca84d7bd9d1e8e515228b0662def11735215a102d5d0b32ca0e39bb1c",
+    "coverage.json": "0adcadb966c495271a108441f08a12d1308662ee6043969f4aadc35938933f4f",
+    "REPORT.md": "ddb21727c62980a3a379dbdfa1fcdb16a37f5e282df3ee8115e713ae348c0962",
+    "provenance.json": "b18aa925aaf85d075d4005aab286378762a1b8e7ecdf5c4fa5b760ea43208078",
+    "plan.json": "7907b04e5100962e2a600ba997f0bed242840673394c54b5472873ac14090314",
+    "historical_registry_snapshot.json": "3257c0a4daa8c8b0d251924d8045242b79b60dd3179806aeebc8ee60eb3d79e4"
+  }
+}

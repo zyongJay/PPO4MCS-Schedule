@@ -1,0 +1,5 @@
+{
+  "enforcement": "advisory_user_requested",
+  "finite_loss_gradient_checks_unchanged": true,
+  "advisory_sha256": "55727bb484eb3d271e68e3e5127f8fae0f33c003b2bee7f2eb53fa6a36eaba2e"
+}

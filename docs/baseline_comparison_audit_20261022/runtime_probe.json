@@ -1,0 +1,31 @@
+{
+  "scenario_seed": 4000,
+  "steps": 200,
+  "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xorsgcn_edge_geometry_v1/results/formal/checkpoints/best_model.pt",
+  "checkpoint_episode": 1500,
+  "candidate_checks": 1052,
+  "old_and_current_candidate_ids_masks_equal": true,
+  "zero_reserved_manual_columns": true,
+  "actual_manual_observations_nonzero": 978,
+  "legacy_nodeonly_on_current_observation_error": "v15 policy self-state width mismatch: 10313 != 9963",
+  "legacy_raw_dims": [
+    14,
+    8,
+    12
+  ],
+  "current_raw_dims": [
+    18,
+    10,
+    13
+  ],
+  "legacy_self_width": 9963,
+  "current_self_width": 10313,
+  "legacy_delay_all_evs_total_wait_time_min": 25.478233202406674,
+  "current_delay_resolved_wait_steps_min": 6.215277777777778,
+  "legacy_mean_mcs_booked_profit": 453.7632778428768,
+  "current_total_ev_charging_net_profit": 7945.927565103182,
+  "success_count": 250,
+  "failure_count": 38,
+  "no_outcome_count": 12,
+  "reward_entries": 1017
+}

@@ -1,0 +1,47 @@
+{
+  "started_at": "2026-11-06T11:16:39+08:00",
+  "unit": "ppo-baselines-env-fixed-queue-20261105-234449-recovery-20261106-111639.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-baselines-env-fixed-queue-20261105-234449-recovery-20261106-111639",
+    "--property=Type=exec",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/queue.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=CUDA_VISIBLE_DEVICES=0",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/run_queue.py"
+  ],
+  "startup_state": {
+    "MainPID": "2715598",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "concurrency": 1,
+  "after_unit": "ppo-sgat-product-env-fixed-20261105-213505.service",
+  "model_order": [
+    "gat-mappo",
+    "handcrafted(4prior)",
+    "MFCSCN",
+    "sa-madrl-m",
+    "gat-d3qn-original"
+  ],
+  "live_monitoring": false,
+  "fresh_training": true,
+  "full_episodes": 1500,
+  "wait_for_external_gpu_processes": false,
+  "resume_sgat_before_baselines": false,
+  "per_model_cpu_startup_checks_passed": true,
+  "gpu_startup_check_before_each_full_training": true,
+  "gpu_lock": "/srv/AI_projects/zyongjay/PPO_v10/.env_fixed_gpu_training_queue.lock",
+  "automatic_fixed100_evaluation": false
+}

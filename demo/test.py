@@ -4,7 +4,10 @@
 
 1. 一个或多个指定 checkpoint 的 RL 策略；
 2. 与 run_test.py 一致的随机调度策略；
-3. 不调度策略：IEV 沿轨迹行驶；空闲 MCS 不主动移动或补电，但仍可被
+3. greedy-maxneedpower：固定阈值 High + 同一合法 Low 候选中最大缺电量；
+4. greedy-emergency：固定阈值 High + 同一合法 Low 候选中最高紧急度；
+5. random-walk：与贪心相同的固定阈值 High/Option，在合法 Top-K quasi 中随机选择；
+6. 不调度策略：IEV 沿轨迹行驶；空闲 MCS 不主动移动或补电，但仍可被
    环境的即时匹配器分配 IEV 任务并自动执行服务。
 
 默认评测 V1（training_results_gpu）以及 V2--V5 的 Episode 300 checkpoint，
@@ -48,6 +51,7 @@ from config import (
     MCS_FEAT_DIM_tgt,
     MCS_HIGH_FEAT_DIM,
     MCS_RECHARGE_THRESHOLD,
+    TOP_K_MCS_CANDIDATES,
     TRACK_DATA_PATH,
 )
 from core import EV, MCS
@@ -87,7 +91,7 @@ class PolicySpec:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description='在相同固定场景中评测 RL、随机和不调度策略'
+        description='在相同固定场景中评测 RL、随机、贪心和不调度策略'
     )
     parser.add_argument(
         '--checkpoints',
@@ -99,7 +103,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         '--baselines',
         nargs='*',
-        choices=('random', 'no_schedule'),
+        choices=('random', 'no_schedule', 'greedy-maxneedpower', 'greedy-emergency', 'random-walk'),
         default=['random', 'no_schedule'],
         help='要评测的基线；传入空列表可只评测 checkpoint',
     )
@@ -165,7 +169,7 @@ def build_policy_specs(args: argparse.Namespace) -> List[PolicySpec]:
         specs.append(PolicySpec(name, 'rl', path))
 
     for baseline in args.baselines:
-        name = 'random' if baseline == 'random' else 'no_schedule'
+        name = baseline
         if name in seen_names:
             continue
         seen_names.add(name)
@@ -702,6 +706,15 @@ def build_decision_policy(
         return RLDecisionPolicy(agent)
     if spec.policy_type == 'random':
         return RandomDecisionPolicy(seed)
+    if spec.policy_type == 'greedy-maxneedpower':
+        from greedy_maxneedpower import GreedyMaxNeedPowerPolicy
+        return GreedyMaxNeedPowerPolicy(seed)
+    if spec.policy_type == 'greedy-emergency':
+        from greedy_emergency import GreedyEmergencyPolicy
+        return GreedyEmergencyPolicy(seed)
+    if spec.policy_type == 'random-walk':
+        from random_walk import RandomWalkPolicy
+        return RandomWalkPolicy(seed)
     if spec.policy_type == 'no_schedule':
         return NoScheduleDecisionPolicy()
     raise ValueError(f'未知策略类型: {spec.policy_type}')
@@ -1190,6 +1203,8 @@ def main() -> None:
             ],
             'seeds': list(args.seeds),
             'max_steps': min(args.max_steps, MAX_STEPS_PER_EPISODE),
+            'mcs_top_k_candidates': int(TOP_K_MCS_CANDIDATES),
+            'mcs_quasi_candidate_capacity': max(int(TOP_K_MCS_CANDIDATES) - 1, 0),
             'hidden_dim': args.hidden_dim,
             'device': device,
             'torch_threads': args.torch_threads,
@@ -1201,6 +1216,40 @@ def main() -> None:
                 'success / (success + failure)'
             ),
             'checkpoint_metadata': metadata_by_policy,
+            'baseline_definitions': {
+                name: {
+                    'high_controller': 'existing threshold High at option boundaries',
+                    'recharge_threshold_kwh': MCS_RECHARGE_THRESHOLD,
+                    'low_selector': (
+                        {
+                            'greedy-emergency': 'argmax candidate_urgencies over legal quasi',
+                            'greedy-maxneedpower': 'argmax candidate_need_power_kwh over legal quasi',
+                            'random-walk': 'uniform random choice over legal quasi; exclude stay when quasi exist',
+                        }[name]
+                    ),
+                    **({'urgency_definition': 'existing low_spatial.quasi_transition_urgency'}
+                       if name == 'greedy-emergency' else {}),
+                    'action_space': 'unchanged observation mask and safety-filtered Top-K',
+                    'ties': 'first in existing candidate order',
+                    'no_quasi': 'existing stay action',
+                    'option_lifecycle': 'CheckpointLowAblationPolicy unchanged',
+                    **({'random_seed': 'scenario_seed', 'rng': 'random.Random'}
+                       if name == 'random-walk' else {}),
+                }
+                for name in dict.fromkeys(args.baselines)
+                if name in ('greedy-maxneedpower', 'greedy-emergency', 'random-walk')
+            } | ({
+                'random': {
+                    'high_controller': 'per-step recharge request below threshold when legal; no option state',
+                    'recharge_threshold_kwh': MCS_RECHARGE_THRESHOLD,
+                    'low_selector': 'uniform random choice over all local safe quasi',
+                    'action_space': 'communication and return-energy safety filter; no Top-K',
+                    'no_quasi': 'Wait',
+                    'option_lifecycle': 'RandomDecisionPolicy unchanged',
+                    'random_seed': 'scenario_seed',
+                    'rng': 'random.Random',
+                },
+            } if 'random' in args.baselines else {}),
         }
         config_history = append_config_history(config_path, current_config)
         config_path.write_text(

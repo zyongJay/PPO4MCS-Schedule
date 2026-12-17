@@ -1,0 +1,163 @@
+{
+  "source_sha256": {
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/comparison_data.csv": "6cbcd36649b1e9053ff8a18f4b2e7c6b643b44a16bda9fec2f6e1d466a89e143",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/models_all_scenarios.csv": "a9cf7c5f35d64380e991a6789c256b29c048cd52b827b4943b44776c9f406db8",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev800_1100_mcs40_fcs5_gpu/tables/comparison_data.csv": "cd1a7ca25f72c8607fd543d129916d3e86ffb277ce5bfff480002a9e24f9b242",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev800_1100_mcs40_fcs5_gpu/tables/all_scenarios.csv": "05eef2bbff3b139cc5d18eb6cc0a8b10f8faf0340e961174a2d2cfb928026507"
+  },
+  "script_sha256": "50e363fbf275d9f768925188c7752985d69a4c9bca41bbe6a98fc9791ec98ecb",
+  "cells": 130,
+  "scene_records": 13000,
+  "paired_intervals": 912,
+  "audits": [
+    {
+      "mcs": 10,
+      "ev": 100,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 10,
+      "ev": 200,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 10,
+      "ev": 300,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 10,
+      "ev": 400,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 10,
+      "ev": 500,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 10,
+      "ev": 600,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 10,
+      "ev": 700,
+      "models": 7,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 300,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 400,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 500,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 600,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 700,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 800,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 900,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 1000,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    },
+    {
+      "mcs": 40,
+      "ev": 1100,
+      "models": 9,
+      "scenarios_per_model": 100,
+      "paired_initial_states": true,
+      "profit_ledger_reconciled": true
+    }
+  ],
+  "method": "within-cell paired scene bootstrap; 5000 replicates; percentile95%; no training-seed uncertainty",
+  "bootstrap_seed": 20261113,
+  "all_input_files_unchanged": true,
+  "scope": "old checkpoint/old physical environment; MCS10 seven models; MCS40 nine models",
+  "notes": [
+    "No new simulation or training.",
+    "MCS40 includes original-fixedpoints variant; it changes the action representation and training objective.",
+    "CPU/GPU differ at historical EV700; cross-EV slope interpretation is descriptive.",
+    "Confidence intervals are pointwise and unadjusted for multiple comparisons."
+  ],
+  "artifacts_sha256": {
+    "REPORT.md": "7ca536b7c78ab904f090f1c8a5c70f8e5a7652d43d78fa77225517a38312457e",
+    "mechanism_metrics.csv": "70dae2f0e6b578be256aa80b5aed19e4d2d8dae88033fce6bb0dbf82b8ba8199",
+    "paired_vs_xorsgat.csv": "760a3089e30a37141ddde253dc13fff524959fdb41e176772244502e00a57d58",
+    "leaders_by_load.csv": "1227e31f8845b951455c249867258a0d27d590f941fccfe0bac327a6ec5f92a8",
+    "pareto_success_profit.csv": "3a29c8f8faac992fbef1c2b4ae37578d8c6a4e156aefbf4ae09ac593e3f12281",
+    "descriptive_model_summary.csv": "7fe849ee6672db4318791a9ddfd29e2a5b13802ab173fc53f63cb0e64dd82716",
+    "mechanism_evidence.png": "62c196f55b784dda46fb4c6a9b35ff039b1fbd386fb203c7d2876cf070fbf429",
+    "mechanism_evidence.pdf": "a96eec3355d23a9ad11c04455e3daf310242cb77875568c9743e222e6a1be722",
+    "references/sources.json": "d110bc44aa8df805fd2a67cb206bd9882947aca45088dc31dbf03308733790c1"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-03T20:44:33+08:00",
+  "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+  "paired_scenes": 100,
+  "full_native_baseline_parity": true,
+  "scenario_seed": 4100,
+  "steps": 200,
+  "graph_audit": {
+    "physical_counts": {
+      "fcs": 5,
+      "mcs": 10,
+      "ev": 300
+    },
+    "graph_nodes": 315,
+    "policy_state_width": 10313,
+    "last_mcs_index_tested": 9,
+    "actor_parameters": 65221,
+    "strict_weight_loading": true,
+    "raw_count_denominators": [
+      300,
+      300,
+      10,
+      15
+    ],
+    "readout_count_denominators": [
+      300,
+      14
+    ],
+    "persistent_XOR_channels": true
+  },
+  "metrics": {
+    "policy": "xor_attention_candidate_cross_channel",
+    "checkpoint_kind": "best",
+    "checkpoint_episode": 880,
+    "num_fcs": 5,
+    "num_mcs": 10,
+    "num_ev": 300,
+    "scenario_seed": 4100,
+    "steps": 200,
+    "initial_world_sha256": "da383935ca305e09672458ff53b245d742191633e5fb90b101703ae8d6af4386",
+    "charge_success_rate": 0.8321167883211679,
+    "total_ev_charging_net_profit": 7572.03255843213,
+    "avg_ev_charging_delay_min": 6.313868613138686,
+    "avg_mcs_idle_time_min": 554.5,
+    "avg_fcs_idle_time_min": 610.0,
+    "mcs_cost": 358.0100887940966,
+    "mcs_ev_charging_profit": 4468.333119382991,
+    "fcs_ev_charging_profit": 3427.607447731253,
+    "mcs_nonservice_movement_cost": 323.90800868211386,
+    "success_count": 228,
+    "failure_count": 46,
+    "no_outcome_count": 26,
+    "mcs_success_count": 152,
+    "fcs_success_count": 76,
+    "active_unresolved_count": 0,
+    "normal_ev_count": 26,
+    "rollout_seconds": 2.461900564027019
+  },
+  "original_scene_generation_preserved": true
+}

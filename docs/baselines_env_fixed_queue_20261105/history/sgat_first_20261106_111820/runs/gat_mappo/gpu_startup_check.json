@@ -1,0 +1,19 @@
+{
+  "stage": "gpu_startup_check",
+  "model": "gat-mappo",
+  "started_at": "2026-11-06T11:16:39+08:00",
+  "pid": 2715600,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py",
+    "--key",
+    "gat_mappo",
+    "--device",
+    "cuda"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_mappo/gpu_startup_check.log",
+  "returncode": 0,
+  "finished_at": "2026-11-06T11:16:46+08:00"
+}

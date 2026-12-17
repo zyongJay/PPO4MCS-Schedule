@@ -1,0 +1,23 @@
+{
+  "version": "mfcscn_forecast_quasi_mappo_local_outcome_v2",
+  "status": "completed",
+  "current_stage": null,
+  "started_at": "2026-10-28T01:28:54+08:00",
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.baselines.mfcscn.train",
+    "--device",
+    "cuda",
+    "--output-dir",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/ppo",
+    "--forecaster",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/forecaster"
+  ],
+  "predictor_training": false,
+  "forecaster_model_sha256": "13fb8d35c5e2332925720a2421ab36f08c95af1e52cad19d9fe40abfe99d415d",
+  "forecaster_metadata_sha256": "a70f503c6887b302383d1a971846661ab63de8542f6c2cbcea291f8b6ff4ba6d",
+  "finished_at": "2026-10-28T02:57:37+08:00",
+  "returncode": 0
+}

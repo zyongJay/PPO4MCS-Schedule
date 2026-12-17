@@ -1,0 +1,218 @@
+{
+  "passed": true,
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "checks": [
+    {
+      "flow": "V11MultiAgentEnv",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "V12MultiAgentEnv",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "V13MultiAgentEnv",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "V14MultiAgentEnv",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "V15MultiAgentEnv",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "demo_training_entry",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "demo_training_entry",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "demo_training_entry",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "OURS_training_entry",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "OURS_training_entry",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "OURS_training_entry",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "centralized",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "centralized",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "centralized",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "xorsgcn",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "xorsgcn",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "xorsgcn",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "rule_engine",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "rule_engine",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "rule_engine",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "node_training",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "node_training",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "node_training",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "OURS_native_inference",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "OURS_native_inference",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "OURS_native_inference",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "MFCSCN_physical",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "MFCSCN_physical",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "MFCSCN_physical",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "world_reset_after_motion",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "world_reset_after_motion",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "world_reset_after_motion",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "experiments.baselines.mfcscn.environment.physics.world_reset_after_motion",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "experiments.baselines.mfcscn.environment.physics.world_reset_after_motion",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    },
+    {
+      "flow": "experiments.baselines.mfcscn.environment.physics.world_reset_after_motion",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 0
+    }
+  ]
+}

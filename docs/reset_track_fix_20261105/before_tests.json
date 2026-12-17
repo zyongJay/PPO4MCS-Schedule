@@ -1,0 +1,26 @@
+{
+  "passed": false,
+  "tests_run": 4,
+  "failures": 14,
+  "errors": 0,
+  "checks": [
+    {
+      "flow": "direct_reset_after_motion",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatched_EV_count": 295
+    },
+    {
+      "flow": "direct_reset_after_motion",
+      "seed": 4100,
+      "ev_count": 300,
+      "mismatched_EV_count": 299
+    },
+    {
+      "flow": "direct_reset_after_motion",
+      "seed": 4199,
+      "ev_count": 300,
+      "mismatched_EV_count": 296
+    }
+  ]
+}

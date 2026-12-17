@@ -1,0 +1,3 @@
+
+2026-10-27T21:59:12+08:00 COMMAND /srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python -u -m experiments.baselines.mfcscn.forecasting.fit --output-dir /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/forecaster --data-dir /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/forecast_data --threads 1 --holdout-fraction 0.2
+{"output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/forecaster", "validation": {"mae": 0.16012110520131534, "rmse": 0.24775672052411077}, "persistence": {"mae": 0.16717253625392914, "rmse": 0.30484211444854736}}

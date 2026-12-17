@@ -1,0 +1,127 @@
+from pathlib import Path
+import sys,json,csv,statistics,hashlib
+import numpy as np
+import torch
+ROOT=Path('/srv/AI_projects/zyongjay/PPO_v10')
+sys.path.insert(0,str(ROOT))
+from experiments.baselines.nodeonly import bootstrap
+from experiments.baselines.nodeonly.inference import InferenceEngine,InferenceAgent
+from observation_v14 import GlobalGraphSnapshotBuilder
+from observation_v15 import V15_LAYOUT
+from v15_nodeonly import V15NodeOnlyActor
+from config import AREA_LON_MIN,AREA_LON_MAX,AREA_LAT_MIN,AREA_LAT_MAX
+OUT=ROOT/'experiments/baselines/nodeonly/analysis/20261022_old_vs_remade'
+OUT.mkdir(parents=True,exist_ok=True)
+torch.set_num_threads(1);torch.manual_seed(42)
+paths={
+ 'legacy':ROOT/'training_results_v15_nodeonly',
+ 'legacy_outcome':ROOT/'training_results_v15_nodeonly_outcome_reward',
+ 'remade':ROOT/'experiments/baselines/nodeonly/results/formal',
+ 'xor_reference':ROOT/'experiments/xorsgcn_edge_geometry_v1/results/formal'}
+report={'scope':'Read-only analysis; no training, optimizer steps, or formal evaluation; seed4100 input/logit diagnostic only','runs':{}}
+keys=['charge_success_rate','low_stay_selection_rate','low_active_stay_selection_rate','low_forced_stay_selection_rate','stay_fraction','low_valid_action_count','low_entropy','entropy','low_explained_variance','critic_explained_variance','low_preupdate_logprob_max_abs_error','preupdate_logprob_max_abs_error','low_preupdate_ratio_min','low_preupdate_ratio_max','avg_low_selected_urgency_rank','avg_low_raw_quasi_count','avg_low_safe_quasi_count','avg_low_topk_truncated_count','episode_low_step_weighted','episode_low_event_weighted']
+for name,p in paths.items():
+ rows=list(csv.DictReader((p/'training_log.csv').open()))
+ result={'path':str(p),'episodes':len(rows),'windows':{}}
+ for lo,hi in [(1,100),(401,500),(801,900),(901,1000),(1021,1120)]:
+  selected=[r for r in rows if lo<=int(float(r['episode']))<=hi]
+  if selected:result['windows'][f'{lo}-{hi}']={k:statistics.mean(float(r[k]) for r in selected if r[k]) for k in keys if k in selected[0]}
+ if (p/'validation.csv').exists():
+  result['validation']=[{k:float(v) for k,v in x.items()} for x in csv.DictReader((p/'validation.csv').open())]
+ report['runs'][name]=result
+old_ck=paths['legacy']/'model_episode_1000.pt'
+new_ck=paths['remade']/'checkpoints/latest_model.pt'
+old=torch.load(old_ck,map_location='cpu',weights_only=False)
+agent,meta=InferenceAgent.load(new_ck,'cpu')
+legacy=V15NodeOnlyActor(old['hidden_dim'],old['graph_hidden_dim'],old['graph_layers'],old['attention_heads'])
+legacy.load_state_dict(old['low_actor']);legacy.set_diagnostics_enabled(False)
+report['checkpoints']={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [old_ck,new_ck]}
+report['latest_saved_episode']=meta['episode']
+engine=InferenceEngine(4100,200)
+old_builder=GlobalGraphSnapshotBuilder(engine.world)
+legacy_states=[];cs=[];masks=[];q_old=[];q_new=[];own_old=[];own_new=[]
+count_flip=0;decision_total=0;choice_rows=0;count_kl=[];valid_counts=[];coords=[]
+class Probe:
+ def choose(self,observations,remaining_time):
+  global count_flip,decision_total,choice_rows
+  if not observations:return []
+  states=torch.tensor(np.array([o['low_self_state'] for o in observations]))
+  candidates=torch.tensor(np.array([o['low_candidates'] for o in observations]))
+  mask=torch.tensor(np.array([o['low_candidate_mask'] for o in observations]),dtype=torch.bool)
+  context=torch.zeros((len(observations),5));context[:,0]=remaining_time
+  with torch.no_grad():
+   logits,_=agent.actor(states,candidates,context)
+   changed=states.clone();changed[:,1:181].reshape(-1,10,18)[:,:,-4:]=0
+   changed[:,181:].reshape(-1,300,13)[:,:,-4:]=0
+   logits_zero,_=agent.actor(changed,candidates,context)
+   a=logits.masked_fill(~mask,-1e9).argmax(-1);b=logits_zero.masked_fill(~mask,-1e9).argmax(-1)
+   count_flip+=int((a!=b).sum());decision_total+=len(observations);choice_rows+=int((mask.sum(-1)>1).sum())
+   p=logits.masked_fill(~mask,-1e9).softmax(-1);q=logits_zero.masked_fill(~mask,-1e9).softmax(-1)
+   count_kl.extend((p*(p.clamp_min(1e-30).log()-q.clamp_min(1e-30).log())).sum(-1).tolist())
+  om=old_builder._mcs_features();of=old_builder._fcs_features();oe=old_builder._ev_features()
+  raw=np.r_[om.ravel(),of.ravel(),oe.ravel()]
+  for i,o in enumerate(observations):
+   current=int(states[i,0]);own_old.append(om[current]);own_new.append(states[i,1:181].reshape(10,18)[current].numpy())
+   valid_counts.append(int(mask[i].sum()))
+   for j in torch.where(mask[i])[0].tolist():
+    idx=int(candidates[i,j,6])
+    if idx>=0:q_old.append(oe[idx]);q_new.append(states[i,181:].reshape(300,13)[idx].numpy());coords.append(engine.world.EVs[idx].pos[:])
+   if len(legacy_states)<128:
+    legacy_states.append(np.r_[current,raw,np.zeros(V15_LAYOUT.graph_dim-len(raw),np.float32)].astype(np.float32))
+    cs.append(candidates[i].numpy());masks.append(mask[i].numpy())
+  return a.tolist()
+for _ in range(200):
+ prepared=engine.prepare(Probe())
+ if engine.execute(prepared):break
+q_old=np.array(q_old);q_new=np.array(q_new);coords=np.array(coords);own_old=np.array(own_old);own_new=np.array(own_new)
+report['input_probe']={
+ 'seed':4100,'steps':engine.step,'low_decisions':decision_total,'decisions_with_choice':choice_rows,
+ 'mean_valid_action_count':statistics.mean(valid_counts),'max_valid_action_count':max(valid_counts),
+ 'legal_quasi_samples':len(q_old),
+ 'old_candidate_next_displacement_nonzero_fraction':float((np.linalg.norm(q_old[:,2:4],axis=1)>1e-7).mean()),
+ 'new_candidate_next_displacement_nonzero_fraction':float((np.linalg.norm(q_new[:,2:4],axis=1)>1e-7).mean()),
+ 'candidate_outside_configured_bounds_fraction':float(((coords[:,0]<AREA_LON_MIN)|(coords[:,0]>AREA_LON_MAX)|(coords[:,1]<AREA_LAT_MIN)|(coords[:,1]>AREA_LAT_MAX)).mean()),
+ 'old_candidate_need_clipped_fraction':float((q_new[:,5]>2).mean()),
+ 'candidate_count_feature_std':q_new[:,-4:].std(0).tolist(),
+ 'mcs_count_feature_std':own_new[:,-4:].std(0).tolist(),
+ 'count_zeroing_argmax_flips':count_flip,'count_zeroing_argmax_flip_fraction':count_flip/decision_total,
+ 'count_zeroing_mean_KL':statistics.mean(count_kl),
+ 'count_zeroing_caveat':'Out-of-distribution inference intervention, evidence of dependence only; not a retrained feature ablation or measured success-rate contribution.'}
+s=torch.tensor(np.array(legacy_states));c=torch.tensor(np.array(cs));mask=torch.tensor(np.array(masks),dtype=torch.bool)
+with torch.no_grad():
+ legacy.eval();d0=legacy.distribution(s,c,mask);selected=d0.probs.argmax(-1);lp0=d0.log_prob(selected)
+ lp1=legacy.distribution(s,c,mask).log_prob(selected)
+ report['dropout_probe']={'samples':len(s),'dropout_modules':sum(isinstance(m,torch.nn.Dropout) for m in legacy.modules()),'all_eval_replay_max_abs_error':float((lp1-lp0).abs().max())}
+ legacy.train();d0=legacy.distribution(s,c,mask);lp0=d0.log_prob(selected)
+ lp1=legacy.distribution(s,c,mask).log_prob(selected)
+ report['dropout_probe']['train_mode_replay_max_abs_error']=float((lp1-lp0).abs().max())
+ for module in legacy.modules():
+  if isinstance(module,torch.nn.Dropout):module.eval()
+ lp0=legacy.distribution(s,c,mask).log_prob(selected);lp1=legacy.distribution(s,c,mask).log_prob(selected)
+ report['dropout_probe']['only_dropout_disabled_replay_max_abs_error']=float((lp1-lp0).abs().max())
+report['source_guard']={}
+for name in ['remade','xor_reference']:
+ cfg=json.load((paths[name]/'config.json').open());mismatches=[k for k,h in cfg['source_sha256'].items() if hashlib.sha256((ROOT/k).read_bytes()).hexdigest()!=h]
+ report['source_guard'][name]={'count':len(cfg['source_sha256']),'mismatches':mismatches}
+(OUT/'evidence.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+print(json.dumps({k:v for k,v in report.items() if k!='runs'},ensure_ascii=False,indent=2))
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+fig,axs=plt.subplots(3,1,figsize=(11,10),sharex=True)
+colors={'legacy':'#bf4c3e','legacy_outcome':'#bb9841','remade':'#2075b3','xor_reference':'#539658'}
+for name,p in paths.items():
+ rows=list(csv.DictReader((p/'training_log.csv').open()))
+ rows=[x for x in rows if int(float(x['episode']))<=1120]
+ xs=np.array([int(float(x['episode'])) for x in rows]);ys=np.array([float(x['charge_success_rate'])*100 for x in rows]);smooth=np.convolve(ys,np.ones(40)/40,'valid')
+ axs[0].plot(xs[39:],smooth,label=name,color=colors[name])
+ err_key='low_preupdate_logprob_max_abs_error' if name.startswith('legacy') else 'preupdate_logprob_max_abs_error'
+ ent_key='low_entropy' if name.startswith('legacy') else 'entropy'
+ axs[1].plot(xs[39:],np.convolve([float(x[err_key]) for x in rows],np.ones(40)/40,'valid'),color=colors[name])
+ axs[2].plot(xs[39:],np.convolve([float(x[ent_key]) for x in rows],np.ones(40)/40,'valid'),color=colors[name])
+axs[0].set_ylabel('Training success (%)');axs[0].axhline(80,color='gray',linestyle=':',linewidth=1);axs[0].legend(ncol=2)
+axs[1].set_ylabel('Pre-update log-prob error');axs[1].set_yscale('log')
+axs[2].set_ylabel('Policy entropy');axs[2].set_xlabel('Episode')
+for ax in axs:ax.grid(alpha=.2)
+fig.suptitle('Legacy vs remade NodeOnly: existing logs, rolling mean 40\nTraining runs differ in features, reward, architecture and action set')
+fig.tight_layout();fig.savefig(OUT/'training_comparison.png',dpi=160)

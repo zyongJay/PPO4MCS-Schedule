@@ -1,0 +1,2 @@
+model,checkpoint_episode,scenarios,charge_success_rate,total_ev_charging_net_profit,avg_fcs_idle_time_min,avg_mcs_idle_time_min,avg_mcs_movement_cost,avg_mcs_ev_charging_revenue,avg_ev_detour_distance_km,avg_ev_charging_delay_min,legacy_avg_ev_detour_distance_km
+MFCSCN,1360,1,0.8102189781021898,7435.520816555454,598.0,586.0,41.57780545668006,835.7105545390281,1.8000080105686695,7.153284671532846,1.882141484297035

@@ -1,0 +1,646 @@
+{
+  "generated_at": "2026-11-02T15:59:11+08:00",
+  "policy": "Random",
+  "image_formats": [
+    "png",
+    "svg"
+  ],
+  "styles": {
+    "10": {
+      "color": "black",
+      "linestyle": "-",
+      "marker": "s"
+    },
+    "20": {
+      "color": "red",
+      "linestyle": "--",
+      "marker": "o"
+    },
+    "30": {
+      "color": "blue",
+      "linestyle": "--",
+      "marker": "^"
+    },
+    "40": {
+      "color": "#e377c2",
+      "linestyle": "--",
+      "marker": "v"
+    },
+    "50": {
+      "color": "green",
+      "linestyle": "--",
+      "marker": "D"
+    }
+  },
+  "metrics": {
+    "charge_success_rate": {
+      "values_by_mcs": {
+        "10": [
+          0.8539494702785417,
+          0.8223465260100702,
+          0.7772895574854469,
+          0.7362917957581564,
+          0.6952504725285987,
+          0.6558420990648769,
+          0.6207774942766
+        ],
+        "20": [
+          0.9043963933536854,
+          0.8931282276777377,
+          0.8652725892243355,
+          0.8364760356733271,
+          0.8069360658400853,
+          0.7741793111755026,
+          0.738817630168231
+        ],
+        "30": [
+          0.9189742940972614,
+          0.915556383935812,
+          0.9043993249189957,
+          0.8851055500097789,
+          0.8593475240530336,
+          0.83508873450168,
+          0.810246865064548
+        ],
+        "40": [
+          0.9269162585447027,
+          0.9273981307760687,
+          0.9204653458665112,
+          0.9112862899505518,
+          0.8973196337946231,
+          0.872185442037376,
+          0.8501656691003068
+        ],
+        "50": [
+          0.9340298331124317,
+          0.9344955116831681,
+          0.9290869827617232,
+          0.9246933504799801,
+          0.917651486250889,
+          0.9025190618657574,
+          0.8834272938523111
+        ]
+      },
+      "files": {
+        "success_rate_vs_evs.png": "a90c195b486e89c558582d8bb71d5dc07b9429f3864e26ae6111eb42f797d015",
+        "success_rate_vs_evs.svg": "89d222259b2d02b1ffffd16bad7a1cbf682a8c74ffc711490bc50687d2e7dc48"
+      }
+    },
+    "total_ev_charging_net_profit": {
+      "values_by_mcs": {
+        "10": [
+          2202.0635484529917,
+          4692.927603182982,
+          6929.502196385496,
+          8990.966570906736,
+          10812.545610445844,
+          12305.118531213166,
+          13623.604367193971
+        ],
+        "20": [
+          1735.0490139064905,
+          4367.380519386351,
+          6833.434027671418,
+          9151.205940545522,
+          11343.622158231205,
+          13262.057700423415,
+          14930.402589400219
+        ],
+        "30": [
+          1220.7180345180075,
+          3791.768788851825,
+          6456.059557397804,
+          8947.807495181152,
+          11259.331172685474,
+          13410.862579306884,
+          15430.701593125612
+        ],
+        "40": [
+          702.4264086839489,
+          3206.1419024439297,
+          5900.638681005692,
+          8559.05908966453,
+          11076.809805300845,
+          13310.349506697226,
+          15482.018272156072
+        ],
+        "50": [
+          199.76964650779155,
+          2614.8869856063475,
+          5266.599315057938,
+          8018.788683557368,
+          10689.870635000863,
+          13146.799164579483,
+          15477.270512247647
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_evs.png": "dadf0f720651e1f25b68d90683c4b4677b4d64e7afcb4ffe0a99f9b49c07cf1c",
+        "fcs_mcs_net_profit_vs_evs.svg": "0aa22f3c48dfcf35cbaec0dd2379b70f0adfe4af3ca905de45cf67a65e33749a"
+      }
+    },
+    "avg_ev_charging_delay_min": {
+      "values_by_mcs": {
+        "10": [
+          5.153826540435784,
+          6.335291664080886,
+          7.706612171507271,
+          9.025782895507122,
+          10.261940738277573,
+          11.337056942419224,
+          12.247452161325555
+        ],
+        "20": [
+          3.22016550460529,
+          3.791681462800254,
+          4.795538717721013,
+          5.781132660886153,
+          6.750276187038495,
+          7.85852805259267,
+          8.985640985476659
+        ],
+        "30": [
+          2.618236021602188,
+          2.8567243093490915,
+          3.2935412552259584,
+          4.048413696382571,
+          4.960493424873974,
+          5.781112547833082,
+          6.563185316246472
+        ],
+        "40": [
+          2.2868451303167787,
+          2.3920440300495263,
+          2.6539826955106234,
+          3.0168248899767947,
+          3.6213896885182453,
+          4.485728647275491,
+          5.245768520502209
+        ],
+        "50": [
+          2.0469824207129315,
+          2.1259636245880857,
+          2.2968569360326168,
+          2.4938236348804557,
+          2.7849988182510437,
+          3.370781765075431,
+          4.130861561660925
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_evs.png": "a76bdaaa29ff9d658012ba0bdb1eae0ba87997626cb08bb51a79e57956adc149",
+        "ev_waiting_time_vs_evs.svg": "376eef7b56f29899287b67e1e14b12b1689ba2d43937f31c8e5f68367ef15e3f"
+      }
+    },
+    "avg_mcs_idle_time_min": {
+      "values_by_mcs": {
+        "10": [
+          833.325,
+          701.99,
+          601.675,
+          532.33,
+          492.38,
+          463.55,
+          438.2
+        ],
+        "20": [
+          914.72,
+          797.86,
+          719.4,
+          652.415,
+          578.07,
+          530.5225,
+          504.3325
+        ],
+        "30": [
+          941.905,
+          869.5633333333333,
+          782.1966666666667,
+          725.8566666666667,
+          677.6466666666668,
+          627.4183333333334,
+          579.3483333333334
+        ],
+        "40": [
+          955.07375,
+          908.73625,
+          837.0475,
+          773.1625,
+          727.67375,
+          693.37125,
+          656.64625
+        ],
+        "50": [
+          963.475,
+          927.5880000000001,
+          880.628,
+          815.971,
+          766.671,
+          732.135,
+          701.704
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_evs.png": "333b608b787ec5c08b980a88ee6277390d18f00302cf76e681029bf3dcc3e281",
+        "mcs_idle_time_vs_evs.svg": "45d3bb84837684502b448c1c1263f4770ea3b0fd7b9d39f6a6d6dc15afadde2f"
+      }
+    },
+    "avg_fcs_idle_time_min": {
+      "values_by_mcs": {
+        "10": [
+          858.06,
+          745.71,
+          633.86,
+          554.0,
+          504.07,
+          462.78,
+          421.58
+        ],
+        "20": [
+          933.76,
+          747.89,
+          716.02,
+          632.9,
+          529.05,
+          490.2,
+          465.51
+        ],
+        "30": [
+          959.92,
+          816.71,
+          685.4,
+          685.75,
+          636.42,
+          539.16,
+          467.43
+        ],
+        "40": [
+          971.65,
+          892.26,
+          697.07,
+          646.43,
+          661.23,
+          623.03,
+          549.74
+        ],
+        "50": [
+          975.57,
+          926.26,
+          785.36,
+          618.74,
+          619.51,
+          628.78,
+          593.68
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_evs.png": "36d9161fb7947f1417335dc26421d786f1bf7900b6cd17a1c625167185ffa472",
+        "fcs_idle_time_vs_evs.svg": "ea30c641ab2eb5d77d4bb34b409f4ab570fec0850de3ba99677f6edae8595ccb"
+      }
+    },
+    "avg_mcs_movement_cost": {
+      "ylabel": "Average MCS movement cost (CNY/MCS)",
+      "definition": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+      "source_metric": "mcs_cost",
+      "plotted_metric": "avg_mcs_movement_cost",
+      "source_total_values": {
+        "10": [
+          426.2481933735149,
+          411.7300217227047,
+          379.1856283238755,
+          350.9740446279095,
+          335.77247105874784,
+          330.41631116329603,
+          321.41137642241387
+        ],
+        "20": [
+          934.822108816367,
+          946.5714381571318,
+          896.7027166792108,
+          859.7388956227726,
+          779.8211342133102,
+          736.8873313120325,
+          710.7569849419447
+        ],
+        "30": [
+          1453.5192470752525,
+          1557.1119921528639,
+          1477.0145132373927,
+          1416.603985131689,
+          1348.8685109585017,
+          1282.1146452987641,
+          1189.128496099071
+        ],
+        "40": [
+          1967.4707279923155,
+          2162.491178389955,
+          2114.6182191393377,
+          2013.6296006960235,
+          1922.4196544755341,
+          1856.6930578112547,
+          1761.327992598602
+        ],
+        "50": [
+          2477.8125794477296,
+          2761.756470935296,
+          2785.2067282217877,
+          2672.09717916214,
+          2541.7492216685087,
+          2438.758756829368,
+          2337.0575636026174
+        ]
+      },
+      "num_mcs_by_series": {
+        "10": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "20": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "30": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "40": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "50": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_evs.png": "bc12ff5d1837c57bee91494cefbf0a81925f48b64942139f6e4ee43fc4f78227",
+        "mcs_cost_vs_evs.svg": "c6f55eb58d1cdc224b0cd357ca7336c718b8308f6cb67521021935d5d811910c"
+      },
+      "derived_tables_sha256": {
+        "mcs_cost_vs_evs_data.csv": "a43128a20c2a05f8eefd5bef9ad254010c373ac8a8378598f18c14d3e06a5a2d",
+        "mcs_cost_vs_evs_scenarios.csv": "42ab5b60e7a97418e5664494b46616842d377292d4c3e431aa7603249393fd95"
+      },
+      "values_by_mcs": {
+        "10": [
+          42.62481933735149,
+          41.17300217227047,
+          37.91856283238755,
+          35.09740446279095,
+          33.57724710587478,
+          33.041631116329604,
+          32.14113764224139
+        ],
+        "20": [
+          46.741105440818345,
+          47.328571907856585,
+          44.835135833960535,
+          42.98694478113863,
+          38.99105671066551,
+          36.844366565601625,
+          35.537849247097235
+        ],
+        "30": [
+          48.45064156917508,
+          51.903733071762126,
+          49.23381710791309,
+          47.220132837722964,
+          44.96228369861672,
+          42.73715484329214,
+          39.637616536635704
+        ],
+        "40": [
+          49.18676819980789,
+          54.06227945974888,
+          52.86545547848344,
+          50.34074001740059,
+          48.06049136188835,
+          46.41732644528137,
+          44.033199814965045
+        ],
+        "50": [
+          49.556251588954595,
+          55.23512941870592,
+          55.704134564435755,
+          53.441943583242804,
+          50.834984433370174,
+          48.77517513658736,
+          46.74115127205235
+        ]
+      }
+    }
+  },
+  "input_sha256": {
+    "extended_results/Random/result_5_10_100/summary.json": "1ffd379311d39246cce03700198ff178a6af0fc62a5fa1f00ae46275d370123b",
+    "extended_results/Random/result_5_10_100/scenarios.csv": "0cc8434b57b9d57ef179015abdec0b3ba425781e41e046e8dceed4ea7e87d849",
+    "extended_results/Random/result_5_10_100/completed.json": "5be28959dee92ab5d7b5b4a218054089e5bc74e8f1acd640c6978c2647fe6a7d",
+    "extended_results/Random/result_5_10_200/summary.json": "cd3d903e77f2ec629bcb681777483df3e744ec3ebc42ce675eab420e34da935b",
+    "extended_results/Random/result_5_10_200/scenarios.csv": "b06af68be03c2ebb04edea8cab655ceeb906d3f7d6f5edfeeb3dff9ba0ac76c2",
+    "extended_results/Random/result_5_10_200/completed.json": "436bb985a187a156d19316a33d9b3da7287aecda856209b960deb51a0218f504",
+    "extended_results/Random/result_5_10_300/summary.json": "4bd2483b09190fd2c944acf8932a3a5b20c506d777b7fb5ae0d6570edeca9bb6",
+    "extended_results/Random/result_5_10_300/scenarios.csv": "c819a445981751927a77759cd49ce2de51e1ecf577290beead183904154eb93d",
+    "extended_results/Random/result_5_10_300/completed.json": "16e1713ad3163b88895942579581c4451f471584f84bd89abd33825271c1f2c7",
+    "extended_results/Random/result_5_10_400/summary.json": "fa57a7a550169c69084143173b63ddc28e48c062297714db24298a68db957c6d",
+    "extended_results/Random/result_5_10_400/scenarios.csv": "8d7781a4a5fceeacf23abc2c92ff6cd9dce67dbeabf85b5d30930db611ec6d83",
+    "extended_results/Random/result_5_10_400/completed.json": "3d70c26eb52738c4c6c5f1781a516bdaaced53fc424b07cb5a30f4ad6998657c",
+    "extended_results/Random/result_5_10_500/summary.json": "42c78ac73233396c1ec74a18f3bfc7b3b8ed7de986ed282f9398ceb3fc5abe26",
+    "extended_results/Random/result_5_10_500/scenarios.csv": "947c7fa56ee1a7a54adffcf41e0908e164cc2ea055db0208f4c57c77056e6fea",
+    "extended_results/Random/result_5_10_500/completed.json": "611fc3cedb70d0966b6db1d5d734a7b975951b523dfdbbfb6e9251b03222ba2c",
+    "extended_results/Random/result_5_10_600/summary.json": "081bdedab800448f0f18c11b03107750eda8bd184a6a002d4a8418f0d539554f",
+    "extended_results/Random/result_5_10_600/scenarios.csv": "ebeb1fd95be74e4e1df9dfa90816374a1e715a38de5395747a31161dac292b59",
+    "extended_results/Random/result_5_10_600/completed.json": "7a44459b85642c2f4e71c89437f55cd415aa71c79b20c030da9258354f066504",
+    "extended_results/Random/result_5_10_700/summary.json": "7e18eee8625cea3b9fb318697b86a389c68d9be21c02bff114e8c73186f508af",
+    "extended_results/Random/result_5_10_700/scenarios.csv": "821283a93fdf3c7dbcb4edef5129d5a1e4c29c004684091e266b08beb294d08c",
+    "extended_results/Random/result_5_10_700/completed.json": "6a8ad23ab158fcaacf02ed416987b14be2f020e072f05aedabe3df17846e8779",
+    "extended_results/Random/result_5_20_100/summary.json": "bb03483ab278d14cd007f229076e734e5cdf12ad333c107d57a6c6af391e28d7",
+    "extended_results/Random/result_5_20_100/scenarios.csv": "ca3b5a0af6f10c5f8cc5131be9c41d1c1f3b8fb71e829b41bb5f52809b856e18",
+    "extended_results/Random/result_5_20_100/completed.json": "81491a99122a0f2df0382a87a5e344d7d2bb4700f59d7ab90687d23503533448",
+    "extended_results/Random/result_5_20_200/summary.json": "5d55f838efdf3bb4c0340f1900dc0d930ce52f627894dff28b70fdbca5b51e55",
+    "extended_results/Random/result_5_20_200/scenarios.csv": "adb3e0573e5dd2dda5f33f2111f6c84aff8b9631b269fe3119d5a496d41ffc88",
+    "extended_results/Random/result_5_20_200/completed.json": "9cb4f8c74d69affd582c02539991f8388391365d8b3b992884cbb81ad138e7af",
+    "extended_results/Random/result_5_20_300/summary.json": "1a43949a743ccc75edb9c5a5e913feced3bbc91643c16f01496f548e886c1fe2",
+    "extended_results/Random/result_5_20_300/scenarios.csv": "54c1ca648dbe64d585af38d057f10187fe9f18bee4316bd6ffb752fc7ac97263",
+    "extended_results/Random/result_5_20_300/completed.json": "ce71be97991f46d80389bd0d3b23a45b0be69e6486df8fee1f84dcf658f4aa55",
+    "extended_results/Random/result_5_20_400/summary.json": "7bd23d383870d6b081df586018a3672cbb3fa166403e43f2a597c09c7398c28c",
+    "extended_results/Random/result_5_20_400/scenarios.csv": "e2a672f62dc149df86646f9850012cde094cb9e68421495280909fcffb98e1eb",
+    "extended_results/Random/result_5_20_400/completed.json": "cfa1fe1047b5205b0d0786e8dd1e46cbade87b60049f87332de424e280921633",
+    "extended_results/Random/result_5_20_500/summary.json": "81cc9572160459385f60430d3d187b1c94d305a236f8a972cbe98c51a8ff6754",
+    "extended_results/Random/result_5_20_500/scenarios.csv": "e34f7c88e099726ae96b038e5678c975d8d28c9c39e7fe577f7272910dd21b90",
+    "extended_results/Random/result_5_20_500/completed.json": "7b87fa62c83334c5e71e7d1348e21372938953580cf9d4948e0a1bbdbdda1518",
+    "extended_results/Random/result_5_20_600/summary.json": "1ff760be14862f13328711803502ae85a7449645d62915277583caf7f2e62540",
+    "extended_results/Random/result_5_20_600/scenarios.csv": "1f13895db31cb8f9ee0f89ef0ff7f2769f92ff271996728cdadacc9b49322e74",
+    "extended_results/Random/result_5_20_600/completed.json": "e01d84d4335d8f945937697e66a220e62ca6ed1201e9b7a47ef8c2358579f536",
+    "extended_results/Random/result_5_20_700/summary.json": "735fa8c2e7a8700c921f55201c3ee4710f216ca98a6f90b0ad302bbe71f39211",
+    "extended_results/Random/result_5_20_700/scenarios.csv": "b6ee808bdc41a218cdb2fc3f57b88d6b613dd72161026a243dbd473e078b5957",
+    "extended_results/Random/result_5_20_700/completed.json": "befba0f7d121171c7bc84d7f5bac5a79607af3ec218a674632ecc8839bfa62de",
+    "extended_results/Random/result_5_30_100/summary.json": "8789033f25d3321b23976288f7759206e1dd4c950f682cb6c63a8ac78442cb31",
+    "extended_results/Random/result_5_30_100/scenarios.csv": "8096ad06dccf47d4067b49e3acf292f15874a301d2d9efede3db2ccc9adf1fb8",
+    "extended_results/Random/result_5_30_100/completed.json": "b9321f9e6de46701c6ab25cc0667359de6221ebe6fba064a6bdd6cc73772d78c",
+    "extended_results/Random/result_5_30_200/summary.json": "98a91ca31fb8480b39b3316e1994f88ea378729939ee7d3d11a8dc35517fdcdc",
+    "extended_results/Random/result_5_30_200/scenarios.csv": "63e399ddd0dcee05eaa59e45be3c4eed251ea4972c14068df96b8d75bf40cb39",
+    "extended_results/Random/result_5_30_200/completed.json": "a5a12bddbe08c68e7136c01b246128c2485057c76e90ae82e5e6f9e368e25ee0",
+    "extended_results/Random/result_5_30_300/summary.json": "3455cd356936f970b0228c440e5549b2b946329be656ad30b61c0ee8a767c60e",
+    "extended_results/Random/result_5_30_300/scenarios.csv": "983535173efe47c7f87dd057a82b070b3b1cf3dc9af4a3e6320235d820500a6e",
+    "extended_results/Random/result_5_30_300/completed.json": "2605e7df4c3eeb680fdf424d9c93b47059b4bde252304a594e9fbb6a2237cfc4",
+    "extended_results/Random/result_5_30_400/summary.json": "6e9898dc375e75b5191056ba24dc1e0c281ff5fe5992ef91cfe744711a08a59a",
+    "extended_results/Random/result_5_30_400/scenarios.csv": "05ccf7f68885341e36999267c845c22770ce5a99e3431f3080fde27abcace313",
+    "extended_results/Random/result_5_30_400/completed.json": "b682c60077baa925c3abbae84539b0e9cfddbb5129f72fa1852d1e9c54eefe8d",
+    "extended_results/Random/result_5_30_500/summary.json": "f3fc828843b340f50246b439122b67f6eeacf7745d2ad1fb24ba699665186dcb",
+    "extended_results/Random/result_5_30_500/scenarios.csv": "429497759d5fe15de0a8c94842e70a9b5644cc9560299e79e5ebd39b004a16eb",
+    "extended_results/Random/result_5_30_500/completed.json": "84bb0970d6d9e6d10f5130a12df55a64c250331c6b134da742058c2ca1ba603a",
+    "extended_results/Random/result_5_30_600/summary.json": "4bbe569929aec1866dc400de53da220579632328faa4301803451435fb1982b9",
+    "extended_results/Random/result_5_30_600/scenarios.csv": "a85a9150119fdd753a53053ad5d9f4e04d20d6e539f2de5d1e8081006bd0ca1c",
+    "extended_results/Random/result_5_30_600/completed.json": "42c6384eb6c8b15089de5adba34f7b97ff660a89581003d1ac26b3b8ae4d6a65",
+    "extended_results/Random/result_5_30_700/summary.json": "5139b5a6e3c0c78862be4c9671e8c315dbf93cb5ae63563bf579ae3ef2e38873",
+    "extended_results/Random/result_5_30_700/scenarios.csv": "d0b64f610e1b1c8629a12554bd1b609202789880a62aaf8b83c7361b95ae1c71",
+    "extended_results/Random/result_5_30_700/completed.json": "7ac76576010ac6e84dae5a0c7c2d54a38d151f49e7a8020a1e53c6658cea66d6",
+    "extended_results/Random/result_5_40_100/summary.json": "e03dbafc16322377ac44fd079e90c007ee6e1a9d2288857b6b83501088ae37e0",
+    "extended_results/Random/result_5_40_100/scenarios.csv": "1eb2dc9eeab73c78840fbcd574417bd355c393caf1eb97531abfb9951db5f469",
+    "extended_results/Random/result_5_40_100/completed.json": "fdd5eeae98730bc766224cd32efe9b15cf2b9ef257569c4c38841245ec8388bf",
+    "extended_results/Random/result_5_40_200/summary.json": "1570b6187b2c8608d34c85a7fbaac62feaa224c7047159cabefcf39d31dc1dba",
+    "extended_results/Random/result_5_40_200/scenarios.csv": "2093b4cd1f0ba11425e66dff007f8e9cd3b196a5270ac30f94b37791f188777d",
+    "extended_results/Random/result_5_40_200/completed.json": "d7520b7f2269eebdb91f6007ce1a461841ffe44091e7a8f25c39a4bccf55f7fd",
+    "extended_results/Random/result_5_40_300/summary.json": "8cc672966a534ba9428b1dd543898fb4d47a73750b7b446d31f11dd53fbabc18",
+    "extended_results/Random/result_5_40_300/scenarios.csv": "6bc4759096e39e8302b44d0a1c5362c2b4b6fb8ed278bedce5cf0fb8756b6362",
+    "extended_results/Random/result_5_40_300/completed.json": "66d3008a5ca0134cd25543bb5ad1e95476187e3635883f402380336b6de0a719",
+    "extended_results/Random/result_5_40_400/summary.json": "d3307b5765ab2c8018b13aa717a5caa72b2502373dc0106cddea84f059748244",
+    "extended_results/Random/result_5_40_400/scenarios.csv": "758c29d024e6ca0fec4b8bb3f963c8a651ead815473b804cce6362221b4c3e1e",
+    "extended_results/Random/result_5_40_400/completed.json": "b1e4470661b90406a629b519c87b806bee69eb5f91ac16aced4ad66aa9ff08da",
+    "extended_results/Random/result_5_40_500/summary.json": "12b0ef15996d625d614a17a52945a3d4b28a14f48ee7b19f3424ea7f549bfb50",
+    "extended_results/Random/result_5_40_500/scenarios.csv": "01165a1ac4d10b8f580fb1db618b65403d3ad574224a4fb3e54e1e6595a855ae",
+    "extended_results/Random/result_5_40_500/completed.json": "f7524aa8ac4d5168c26e6b9169e6fc9365ab6b45fa80146a4de35c7bada84916",
+    "extended_results/Random/result_5_40_600/summary.json": "206e439296011964fe73f10ff12c7470056b9857e41f5aa77a012b9d61031232",
+    "extended_results/Random/result_5_40_600/scenarios.csv": "b3e90dd85ac425ab1a3a37d9e2e10614b2e4d8b517d3ae70cb95f7aaabff411c",
+    "extended_results/Random/result_5_40_600/completed.json": "4d689e945c60960bc0aaf2ee8763ca9d1b377857afb381faf7de751756a6729d",
+    "extended_results/Random/result_5_40_700/summary.json": "62152ec4d1f12cb91f72160da7310a08772e275b0616ce85f2a259b19baa1a37",
+    "extended_results/Random/result_5_40_700/scenarios.csv": "672766432f71582aaa991a016b517ff9213a6d22282c1482bea7a4e24770c070",
+    "extended_results/Random/result_5_40_700/completed.json": "03c8e94f31d386658940fbe2399f91606dcdc4f3502002ac7e324ea347fbcf19",
+    "extended_results/Random/result_5_50_100/summary.json": "c99370e450e95efa7e433df7ec281945ddaa14ed8882d3c3c42d2675338154d0",
+    "extended_results/Random/result_5_50_100/scenarios.csv": "89e84aa713f67dfdbab6f56f57e7da7751cd4091cefbc4c2ff81cd7960c57959",
+    "extended_results/Random/result_5_50_100/completed.json": "b696baea48d3db95701b1217f94d01cbe2a757dd172bfcf669776dcf9cfb490e",
+    "extended_results/Random/result_5_50_200/summary.json": "4e6ba0e7e14b457bde8353ea66056e08aecf7e4e379b8f2cbad060e8b2b2b9b1",
+    "extended_results/Random/result_5_50_200/scenarios.csv": "8f412466cb634b934564f93b95a7ce818a352fa067ba3125815a37393b8fe354",
+    "extended_results/Random/result_5_50_200/completed.json": "a69e848295555f9435afa8478db42474e674d37e6fa55806c459ed1e9ec197e0",
+    "extended_results/Random/result_5_50_300/summary.json": "b673c7057309a25ec55f751953f4330de3869db3cd4aa0c39c3c119372613394",
+    "extended_results/Random/result_5_50_300/scenarios.csv": "6e9394660ed95aace9b36b31652f94cdc651e95c6635105357ac16c3e5dd9f38",
+    "extended_results/Random/result_5_50_300/completed.json": "b78b7334101a980e22aacb78b285789ce34fd6dfefd19f8f1686cfb8eb75f744",
+    "extended_results/Random/result_5_50_400/summary.json": "b121c4aa7ba6a6fd386e64b0f96cb06f689e7a04d920385028865d6dad9f87f6",
+    "extended_results/Random/result_5_50_400/scenarios.csv": "efa4e1fef63ad0d51d440434bf7185fd9674e2de88232c139a4167d2bd539c42",
+    "extended_results/Random/result_5_50_400/completed.json": "3c0bb095a4c74fa7135e4aa19d14a7edd4288afe0bed5d185614d9254d151a5f",
+    "extended_results/Random/result_5_50_500/summary.json": "6b1f073132ab48f9a78530d582a755472895d942ce4fff185d321501d29eacdc",
+    "extended_results/Random/result_5_50_500/scenarios.csv": "5703720c5adeabfae6d5cbddc9c50176d71bf6f62f07367f9deeb9180513e27b",
+    "extended_results/Random/result_5_50_500/completed.json": "ba5a735b20dff0f5730e553d565e140a6ef78f880fd4e82c01b310c77cefd8a2",
+    "extended_results/Random/result_5_50_600/summary.json": "8a1895a3f5109194ecf7431a3fdead5c08a55edac072ba67ab44c2437440e5c3",
+    "extended_results/Random/result_5_50_600/scenarios.csv": "fd739596542d0efdcdef461aa9cfc29860689c55606a6da25ff9da6f898dffa2",
+    "extended_results/Random/result_5_50_600/completed.json": "1809c99e327d00ecc97eb1ae14329859334cc5ac611ef1b7664216f83dde44a3",
+    "extended_results/Random/result_5_50_700/summary.json": "e347d38d2e030fb3f8075b8e9c4c5cdf8924191cac697000f37b2ce54e792816",
+    "extended_results/Random/result_5_50_700/scenarios.csv": "c228ba9404488b26bd0ac03f8c9ffaf3f405f146b6043c3cda4e0ba01fe4f7cf",
+    "extended_results/Random/result_5_50_700/completed.json": "51e9bbaf12649f253638f7187b98a73a46af342cd6f74e4ef343431d663882ab"
+  },
+  "aggregation": "equal arithmetic mean of100 per-scene metrics",
+  "ev_counts": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700
+  ],
+  "mcs_counts": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "no_new_evaluation": true,
+  "test_results_unchanged": true,
+  "plotting_source_sha256": {
+    "extended_results/rule_baselines/plot_results.py": "fc534d6c029dba0167f84cc36af80df3357a35eda56b1c65c69e3eaebdee7835",
+    "extended_results/rule_baselines/protocol.py": "87e99ca5ac2b656d4345d03912d769289dfd92389790eb01779eeb8af0727dc7"
+  },
+  "mcs_cost_total_plot_before_normalization": {
+    "values_by_mcs": {
+      "10": [
+        426.2481933735149,
+        411.7300217227047,
+        379.1856283238755,
+        350.9740446279095,
+        335.77247105874784,
+        330.41631116329603,
+        321.41137642241387
+      ],
+      "20": [
+        934.822108816367,
+        946.5714381571318,
+        896.7027166792108,
+        859.7388956227726,
+        779.8211342133102,
+        736.8873313120325,
+        710.7569849419447
+      ],
+      "30": [
+        1453.5192470752525,
+        1557.1119921528639,
+        1477.0145132373927,
+        1416.603985131689,
+        1348.8685109585017,
+        1282.1146452987641,
+        1189.128496099071
+      ],
+      "40": [
+        1967.4707279923155,
+        2162.491178389955,
+        2114.6182191393377,
+        2013.6296006960235,
+        1922.4196544755341,
+        1856.6930578112547,
+        1761.327992598602
+      ],
+      "50": [
+        2477.8125794477296,
+        2761.756470935296,
+        2785.2067282217877,
+        2672.09717916214,
+        2541.7492216685087,
+        2438.758756829368,
+        2337.0575636026174
+      ]
+    },
+    "files": {
+      "mcs_cost_vs_evs.png": "03a159d5260d3f8166815e1aad08485fc184fb5b58c59763a15273db8b5c17bd",
+      "mcs_cost_vs_evs.svg": "4a1a432304179b7161d643e48ff3f2398f921ce0fcff63fd8b861f7ea6773ffc"
+    }
+  },
+  "mcs_cost_postprocessing": {
+    "source": "average_mcs_cost.py",
+    "source_sha256": "6cc59fef9e4ac1e2a52da3ddd87c7916b6c4a9e70bf33e29b1b7b0b78b4b6723",
+    "normalization": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+    "original_cell_data_unchanged": true
+  }
+}

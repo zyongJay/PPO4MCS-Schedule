@@ -1,0 +1,30 @@
+{
+  "started_at": "2026-11-11T16:44:53+08:00",
+  "unit": "ppo-threshold-energy-supplement-20261111-164453.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-threshold-energy-supplement-20261111-164453",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_cross_channel/metrics_v2/energy_threshold/_supplement_20261111/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_cross_channel/metrics_v2/energy_threshold/_supplement_20261111/code/experiment.py"
+  ],
+  "new_cells": 17,
+  "new_scenarios": 1700,
+  "reused_cells": 15,
+  "device": "cpu",
+  "workers": 4,
+  "environment": "legacy_before_reset_fix",
+  "checkpoint": "XORSGAT Best880",
+  "automatic_monitor": false
+}

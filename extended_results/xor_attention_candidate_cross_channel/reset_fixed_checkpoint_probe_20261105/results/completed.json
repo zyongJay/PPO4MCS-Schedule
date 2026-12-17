@@ -1,0 +1,26 @@
+{
+  "completed_at": "2026-11-05T14:15:53+08:00",
+  "unique_scenarios": 5,
+  "total_runs": 6,
+  "steps_per_scene": 200,
+  "matched_EV_count_unique_seeds": 1265,
+  "legacy_scene_equal_mean_km": 1.8800902266868813,
+  "actual_position_scene_equal_mean_km": 1.8800902266868813,
+  "max_absolute_event_difference_km": 8.881784197001252e-16,
+  "differing_matches_unique_seeds": 0,
+  "initial_position_track_mismatches": 0,
+  "max_unmatched_position_track_gap_km": 0.0,
+  "legacy_negative_count_unique_seeds": 0,
+  "all_matches_equal_within_tolerance": true,
+  "deterministic_repeat_seed4100_passed": true,
+  "actor_unchanged": true,
+  "checkpoint_unchanged": true,
+  "sources_and_dataset_unchanged": true,
+  "old_results_overwritten": false,
+  "files_sha256": {
+    "manifest.json": "b7cbc438c6b0455334189856deaa4ba61368501b0d83beb8267b3a3ca4017875",
+    "scenarios.csv": "16ddc70874cafda36cbdb61c72aea15793bbf42bdf081c4f0cd91fcfd8aecbac",
+    "matching_events.csv": "2f60eebe1b9f48562ec66dd3a60508529394854e78c68c12002e889266c95d1f",
+    "summary.json": "895b8d9d13869b58f45e62262928aeb18401de926c2d18fcb3bf661dab68d13d"
+  }
+}

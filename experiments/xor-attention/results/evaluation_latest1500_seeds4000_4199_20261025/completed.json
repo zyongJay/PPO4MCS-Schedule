@@ -1,0 +1,7 @@
+{
+  "scenarios": 200,
+  "policy": "xor_attention_latest",
+  "checkpoint_episode": 1500,
+  "initial_graphs_equal": true,
+  "completed_at": "2026-10-25T19:08:30.850719+08:00"
+}

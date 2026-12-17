@@ -1,0 +1,19 @@
+{
+  "stage": "gpu_startup_check",
+  "model": "handcrafted(4prior)",
+  "started_at": "2026-11-06T14:07:54+08:00",
+  "pid": 2973879,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py",
+    "--key",
+    "nodeonly",
+    "--device",
+    "cuda"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/nodeonly/gpu_startup_check.log",
+  "returncode": 0,
+  "finished_at": "2026-11-06T14:08:00+08:00"
+}

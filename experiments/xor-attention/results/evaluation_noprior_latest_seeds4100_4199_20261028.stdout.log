@@ -1,0 +1,25 @@
+PARITY {"model": "geometry", "seed": 4100, "steps": 200, "decisions": 1080, "inputs_actions_physics_equal": true}
+PARITY {"model": "utility", "seed": 4100, "steps": 200, "decisions": 1143, "inputs_actions_physics_equal": true}
+{"policy": "geometry", "complete": 1, "total": 100, "seed": 4100, "success": 0.8284671532846716, "net_profit": 7493.96553654438}
+{"policy": "utility", "complete": 1, "total": 100, "seed": 4100, "success": 0.8321167883211679, "net_profit": 7593.4995714172765}
+{"policy": "geometry", "complete": 10, "total": 100, "seed": 4109, "success": 0.872791519434629, "net_profit": 8187.251056358962}
+{"policy": "utility", "complete": 10, "total": 100, "seed": 4109, "success": 0.8586572438162544, "net_profit": 8247.317167924446}
+{"policy": "geometry", "complete": 20, "total": 100, "seed": 4119, "success": 0.8078291814946619, "net_profit": 6481.585899841495}
+{"policy": "utility", "complete": 20, "total": 100, "seed": 4119, "success": 0.8185053380782918, "net_profit": 6823.57163958809}
+{"policy": "geometry", "complete": 30, "total": 100, "seed": 4129, "success": 0.8051470588235294, "net_profit": 7239.581781991482}
+{"policy": "utility", "complete": 30, "total": 100, "seed": 4129, "success": 0.8161764705882353, "net_profit": 7396.71345245033}
+{"policy": "geometry", "complete": 40, "total": 100, "seed": 4139, "success": 0.8535714285714285, "net_profit": 7617.028727014099}
+{"policy": "utility", "complete": 40, "total": 100, "seed": 4139, "success": 0.85, "net_profit": 7575.404253659782}
+{"policy": "geometry", "complete": 50, "total": 100, "seed": 4149, "success": 0.8754448398576512, "net_profit": 8063.370986210672}
+{"policy": "utility", "complete": 50, "total": 100, "seed": 4149, "success": 0.8754448398576512, "net_profit": 8176.550193401248}
+{"policy": "utility", "complete": 60, "total": 100, "seed": 4159, "success": 0.8971631205673759, "net_profit": 8160.27397150169}
+{"policy": "geometry", "complete": 60, "total": 100, "seed": 4159, "success": 0.8829787234042553, "net_profit": 8034.384269039281}
+{"policy": "utility", "complete": 70, "total": 100, "seed": 4169, "success": 0.8057553956834532, "net_profit": 7356.267825059707}
+{"policy": "geometry", "complete": 70, "total": 100, "seed": 4169, "success": 0.8525179856115108, "net_profit": 7674.3723745950965}
+{"policy": "geometry", "complete": 80, "total": 100, "seed": 4179, "success": 0.8129496402877698, "net_profit": 6953.859004967049}
+{"policy": "utility", "complete": 80, "total": 100, "seed": 4179, "success": 0.802158273381295, "net_profit": 6992.865634313826}
+{"policy": "geometry", "complete": 90, "total": 100, "seed": 4189, "success": 0.8256227758007118, "net_profit": 7746.856388296771}
+{"policy": "utility", "complete": 90, "total": 100, "seed": 4189, "success": 0.8149466192170819, "net_profit": 7632.884241137227}
+{"policy": "geometry", "complete": 100, "total": 100, "seed": 4199, "success": 0.8971631205673759, "net_profit": 8646.625968015946}
+{"policy": "utility", "complete": 100, "total": 100, "seed": 4199, "success": 0.8687943262411347, "net_profit": 8721.381821422407}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/evaluation_noprior_latest_seeds4100_4199_20261028

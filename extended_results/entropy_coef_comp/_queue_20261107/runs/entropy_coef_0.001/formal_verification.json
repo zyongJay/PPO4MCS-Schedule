@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-08T02:31:36+08:00",
+  "episodes": 1500,
+  "updates": 188,
+  "entropy_coef": 0.001,
+  "actor_lr": 0.0003,
+  "critic_lr": 0.0005,
+  "selection": {
+    "max_success": 0.8685373364234248,
+    "selected_success": 0.8685373364234248,
+    "selected_profit": 8166.180842889717,
+    "selected_episode": 240
+  }
+}

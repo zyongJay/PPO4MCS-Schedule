@@ -1,0 +1,11 @@
+{
+  "scenarios_per_policy": 100,
+  "policies": [
+    "xorsgcn",
+    "gcn"
+  ],
+  "initial_graphs_equal": true,
+  "reward_contract_equal": true,
+  "checkpoint_hashes_unchanged": true,
+  "completed_at": "2026-10-18T18:59:14.817502+08:00"
+}

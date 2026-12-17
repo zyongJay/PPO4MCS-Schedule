@@ -1,0 +1,17 @@
+{
+  "kind": "synthetic GPU PPO acceptance; not a formal training run",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "rollout_steps": 2048,
+  "epochs": 10,
+  "minibatch": 64,
+  "seconds": 0.5762199130258523,
+  "peak_memory_bytes": 23639040,
+  "parameters_changed": true,
+  "policy_loss": -0.07472933138487861,
+  "value_mse": 91.68665752410888,
+  "joint_entropy": 8.953934422135353,
+  "grad_norm": 20.58621968626976,
+  "approx_kl": 0.008641345932846888,
+  "clip_fraction": 0.166162109375,
+  "transitions": 2048
+}

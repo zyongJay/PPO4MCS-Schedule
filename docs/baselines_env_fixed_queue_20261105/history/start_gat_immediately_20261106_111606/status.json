@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-11-06T11:12:57+08:00",
+  "status": "waiting_for_gpu",
+  "current_model": null,
+  "current_stage": null,
+  "concurrency": 1,
+  "jobs": [
+    {
+      "key": "gat_mappo",
+      "display_name": "gat-mappo",
+      "order": 1,
+      "status": "pending",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449"
+    },
+    {
+      "key": "nodeonly",
+      "display_name": "handcrafted(4prior)",
+      "order": 2,
+      "status": "pending",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449"
+    },
+    {
+      "key": "mfcscn",
+      "display_name": "MFCSCN",
+      "order": 3,
+      "status": "pending",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo"
+    },
+    {
+      "key": "sa_madrl_m_optimized",
+      "display_name": "sa-madrl-m",
+      "order": 4,
+      "status": "pending",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_retrain_20261105_234449"
+    },
+    {
+      "key": "gat_d3qn_original",
+      "display_name": "gat-d3qn-original",
+      "order": 5,
+      "status": "pending",
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449"
+    }
+  ],
+  "started_at": "2026-11-06T11:12:57+08:00",
+  "updated_at": "2026-11-06T11:12:57+08:00",
+  "waiting_for": {
+    "after_sgat": false,
+    "gpu_processes": [
+      "2621752, python"
+    ]
+  }
+}

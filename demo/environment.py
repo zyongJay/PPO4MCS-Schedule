@@ -23,8 +23,9 @@ class MultiAgentEnv:
         return new_obs_n, old_obs_n, reward_n, done_n
 
     def reset(self):
-        """重置环境, 返回初始观测"""
-        self.world.reset_world()
+        """为本场新建的World执行初始匹配，返回初始观测。"""
+        # 每个场景均新建World，保留init_world()生成的位置和电量。
+        # self.world.reset_world()
         self.world.match_and_get_neibor()                   # 产生第一轮的agents
         new_obs_n, _old_obs_n, _done_n = self.world.get_obs_n()      # 初始局部obs
         return new_obs_n

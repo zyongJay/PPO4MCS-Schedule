@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-06T11:18:29+08:00",
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "experiments.candidate_cross_channel_v1.product_attention.train",
+    "--device",
+    "cuda",
+    "--episodes",
+    "1500",
+    "--output-dir",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505",
+    "--resume",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/product_attention/env_fixed_retrain_20261105_213505/checkpoints/latest_model.pt"
+  ],
+  "replay_thresholds_unchanged": true,
+  "returncode": 0,
+  "finished_at": "2026-11-06T11:20:59+08:00"
+}

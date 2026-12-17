@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-06T14:07:54+08:00",
+  "episode": 1500,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449",
+  "selection": {
+    "max_success": 0.8606150862681721,
+    "selected_success": 0.8603781667826386,
+    "selected_profit": 8087.2126966140795,
+    "selected_episode": 560
+  },
+  "historical_files_preserved": true
+}

@@ -1,0 +1,1437 @@
+{
+  "generated_at": "2026-11-04T12:39:42+08:00",
+  "schema": "seven_policy_comparison_v1",
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "num_mcs": 10,
+  "num_fcs": 5,
+  "ev_counts": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700
+  ],
+  "models": [
+    "XORSGAT",
+    "gat-mappo",
+    "handcrafted(4prior)",
+    "Static",
+    "MFCSCN",
+    "sa-madrl-m",
+    "gat-d3qn-original"
+  ],
+  "styles": {
+    "XORSGAT": {
+      "color": "#800080",
+      "marker": "s",
+      "linestyle": "-"
+    },
+    "gat-mappo": {
+      "color": "#1f77b4",
+      "marker": "o",
+      "linestyle": "--"
+    },
+    "handcrafted(4prior)": {
+      "color": "#e377c2",
+      "marker": "^",
+      "linestyle": "--"
+    },
+    "Static": {
+      "color": "#7f7f7f",
+      "marker": "v",
+      "linestyle": "--"
+    },
+    "MFCSCN": {
+      "color": "#2ca02c",
+      "marker": "D",
+      "linestyle": "--"
+    },
+    "sa-madrl-m": {
+      "color": "#ff7f0e",
+      "marker": "P",
+      "linestyle": "--"
+    },
+    "gat-d3qn-original": {
+      "color": "#8c564b",
+      "marker": "X",
+      "linestyle": "--"
+    }
+  },
+  "seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124,
+    4125,
+    4126,
+    4127,
+    4128,
+    4129,
+    4130,
+    4131,
+    4132,
+    4133,
+    4134,
+    4135,
+    4136,
+    4137,
+    4138,
+    4139,
+    4140,
+    4141,
+    4142,
+    4143,
+    4144,
+    4145,
+    4146,
+    4147,
+    4148,
+    4149,
+    4150,
+    4151,
+    4152,
+    4153,
+    4154,
+    4155,
+    4156,
+    4157,
+    4158,
+    4159,
+    4160,
+    4161,
+    4162,
+    4163,
+    4164,
+    4165,
+    4166,
+    4167,
+    4168,
+    4169,
+    4170,
+    4171,
+    4172,
+    4173,
+    4174,
+    4175,
+    4176,
+    4177,
+    4178,
+    4179,
+    4180,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187,
+    4188,
+    4189,
+    4190,
+    4191,
+    4192,
+    4193,
+    4194,
+    4195,
+    4196,
+    4197,
+    4198,
+    4199
+  ],
+  "scenarios_per_cell": 100,
+  "max_steps": 200,
+  "case_directories": [
+    {
+      "series": "XORSGAT",
+      "x": 100,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 100,
+      "directory": "gat-mappo/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 100,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 100,
+      "directory": "Static/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 100,
+      "directory": "MFCSCN/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 100,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 100,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "XORSGAT",
+      "x": 200,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 200,
+      "directory": "gat-mappo/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 200,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 200,
+      "directory": "Static/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 200,
+      "directory": "MFCSCN/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 200,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 200,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "XORSGAT",
+      "x": 300,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 300,
+      "directory": "gat-mappo/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 300,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 300,
+      "directory": "Static/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 300,
+      "directory": "MFCSCN/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 300,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 300,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "XORSGAT",
+      "x": 400,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 400,
+      "directory": "gat-mappo/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 400,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 400,
+      "directory": "Static/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 400,
+      "directory": "MFCSCN/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 400,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 400,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "XORSGAT",
+      "x": 500,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 500,
+      "directory": "gat-mappo/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 500,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 500,
+      "directory": "Static/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 500,
+      "directory": "MFCSCN/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 500,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 500,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "XORSGAT",
+      "x": 600,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 600,
+      "directory": "gat-mappo/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 600,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 600,
+      "directory": "Static/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 600,
+      "directory": "MFCSCN/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 600,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 600,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "XORSGAT",
+      "x": 700,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-mappo",
+      "x": 700,
+      "directory": "gat-mappo/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "handcrafted(4prior)",
+      "x": 700,
+      "directory": "handcrafted(4prior)/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "Static",
+      "x": 700,
+      "directory": "Static/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "MFCSCN",
+      "x": 700,
+      "directory": "MFCSCN/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "sa-madrl-m",
+      "x": 700,
+      "directory": "sa-madrl-m/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "gat-d3qn-original",
+      "x": 700,
+      "directory": "gat-d3qn-original/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10"
+    }
+  ],
+  "inputs_sha256": {
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "43e1c98acaa6d4f37bd55119dc52d12f447bbe3ca387ab702f598bab075731de",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "cbca9109800f8e91d86a4eb5e241a7b045ca289913e8455c565fd38c940909f2",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "7fb28d78adda4355a6dfed3238d4c5f2c17a0900f87ac16a85201c0b136b3dfb",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "4bc0a009075956b4e1ec726d37118ae3217ed27d52513152b983e85c93e99943",
+    "gat-mappo/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "882bed85b5fa9626ac7c890a052322920d6a38c2cee37c393efd83f75a4eae1a",
+    "gat-mappo/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "126e449b219bc87ccb276985c864e0d270123b0ee3ac44d8766faa6c0e1097e4",
+    "gat-mappo/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "d65be6436c0abb16bb7af232d7405079d7b30d6b21e8484653d8b21f31398031",
+    "gat-mappo/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "6a8d35299d329c8ce8d9336929689fab635d21fee87ff9585dd61c84ada5a44b",
+    "handcrafted(4prior)/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "711f5c4fd2a4875a6193f416c33d6b22e91837b81eddd00070b6fd3715e04433",
+    "handcrafted(4prior)/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "12140329f98a3cf9b0a0bbff7a7f1c6aa797b1c29f34ff251dee42ccfa54d863",
+    "handcrafted(4prior)/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "1ec3cc267b5b0b51e4773e199adccbde34ad4094768495818188817fcc1a1232",
+    "handcrafted(4prior)/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "e4f5fb87c460abe257e0fa1eb2c90a18e28fe3495d0c092325e93402629c6354",
+    "Static/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "fb5e418da045d6243d3011ca4b9db46a26c7b735b9245c3099eb897914fdd727",
+    "Static/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "74ea53ccce67c42e6ed51cfa6c76ea7a38737ca58072d917888a9b5806ba660d",
+    "Static/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "bc3a5e847b9ed90acebc70bb5ac9ffe0757786ed9e16603f29dfe5e176c07aa3",
+    "Static/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "dc9be9019c9288eab60c7e5441186104f89d05db68e7ab42f25cd3664cc59e64",
+    "MFCSCN/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "6344cb9f56c30d80d5eb78e8cf077a89d956d8586a522aba3a6c9003e18c246c",
+    "MFCSCN/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "e241dce52f1b7ced1203c4efc0ee806242a46cafdd63a5a4e147b371136c8bfb",
+    "MFCSCN/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "676f8e3fcbea278793556efb8715069ac36bf92e3760d637a73358bb5831ebeb",
+    "MFCSCN/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "77ca8321e0d587e62ae4692e6c4ebb3a463cc03a3c4ac4f6b56ce7deea0b01fb",
+    "sa-madrl-m/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "736fb624f87311b9de6f8ba22fbc486e2f2c3b3ea99f60205e08c5d991227c28",
+    "sa-madrl-m/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "166ce901e47721b8b59c2dff318bb5aea206fda0d26540100f490914151247c2",
+    "sa-madrl-m/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "525ed0bbe69b7488f1858b85f28c6ec2a807ea8d7c02f849c5de7cb455acac6c",
+    "sa-madrl-m/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "3742c90cc36721947f01edaa997c5a8e80c75caadebc1e31acfebd0a15079325",
+    "gat-d3qn-original/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/summary.json": "e9091466bafb0629214bb07de4a2aaad710657df1d161a692eaaa50f0ee7114c",
+    "gat-d3qn-original/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c88cdc121dc72bc8dc256fb1d6d56ac7a4b86cbef81f9d8afbec24d3f7c4d3c7",
+    "gat-d3qn-original/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/manifest.json": "91f35e04a1126c4e9368e86d5fdc603a86ec13d1dd7a1ce5a326da51eaccbbed",
+    "gat-d3qn-original/metrics_v2/cells/ev100_mcs10_mean40_std16_wait20_low10/completed.json": "097cc3edeeb0d552e3ee61b6f512d73f88918525abb5f44541a272294c3ccc14",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "c1c95285add628dd2631830292505bb183be4f9f205744bbcd44ad6d328886ce",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "82f35b8ca7d2ec7821c83e398d46d87b7b6fe17719f7de982926f452924841a2",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "9d5b8f1b9a839bd0f720ab9335092f177d834889286594afe47632031d16d765",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "be56a8903e6a81ffcac8347fd9d27061c3217bdcb63285aa6aa511f45f02c914",
+    "gat-mappo/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "4ac2329a52b21fa826aa02d7ec2915ea1fc1ff95abdcdccc089120bcd0f60c55",
+    "gat-mappo/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "bc6ff9f4870b93564e09ab3a7df2f11be69e8028ab57a793d0bbd5ecd6b2999b",
+    "gat-mappo/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "97f5576d6f89c5689a0958970d494e24ab153439efa90164c4bebf0d6ef4d652",
+    "gat-mappo/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "844203b6efe8f94e0ffa3957cad1910ca786109415274448604f8f2604a00fda",
+    "handcrafted(4prior)/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "c83dd0606f5ed645367e4cd32a02db060a1eaf0bfc91f8302e896e6fb0cfce71",
+    "handcrafted(4prior)/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "b3f6af7cb940e6d14314cd4696f0ea14adf29f49e89e5800de9e7d9d1bb3ba6d",
+    "handcrafted(4prior)/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "db72aa2de0b615447e3464892dd569b5c586ca4ab9a1645c14fdcb3f14c43070",
+    "handcrafted(4prior)/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "d29d93cc866b388204b68daacfebd16e2403e3d77180b9a11d1466961623bdb8",
+    "Static/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "81518db5a4337e3dc8e4ed242612a562bed82ac9635b12e5d2ed1bf8a6badd2d",
+    "Static/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "65a13c835b4307827ab8d6d2d7021bae0862edf8bf527c3095ff7b4011697e71",
+    "Static/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "de36aec981c784bffd2309dd2108701c49d7a9323ed414d6f9281e6678b28c91",
+    "Static/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "fb284588cd0dcdd6d911db02c51b94581410f195df413466f46ec0c12d45c5b4",
+    "MFCSCN/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "8e182fa87d106565c659d7d106f0c80d3c5539a993ce9d52a4879536f634b934",
+    "MFCSCN/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "092fd70424f764d8df3ba07fafe1975740f9fb314153ec943bc55ee5abe82f37",
+    "MFCSCN/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "b33b8b2a7167df90b2d8ac68b27dc9bbed59eaee93812ca5e9c4fe9cc6cdf6ac",
+    "MFCSCN/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "e57c5f4d91ca8ef057fc504963f63d2a427f495e45a0789e6dca3fe05a9a84f7",
+    "sa-madrl-m/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "60d16f9056c95229c3b23a839158eef79aa3a655dd1a4231f7ce2780c47cd8d7",
+    "sa-madrl-m/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "75c87a5e79754b0cf00e0fcebb7b869007444085cd7293d247e05ecb1441e0f5",
+    "sa-madrl-m/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "7db32748c2706114fef8f8a024dc538c12c5933b5cf1bb652896a14080a041b7",
+    "sa-madrl-m/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "c622f1ae84ab52c92d3ccf4c4f2946d1e6158856913b5c3657aee3d0e6da26ab",
+    "gat-d3qn-original/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/summary.json": "c08f0624c39f5ac34609db3e0db441998cccf6c05a3526d36c270176005622c5",
+    "gat-d3qn-original/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/scenarios.csv": "1cd36d3b9c72949410d24e4b75bed5a78234ce79300224c9b4ec28ea74dcdcda",
+    "gat-d3qn-original/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/manifest.json": "05c8c31b6a6caf01e74c7b52e309e59d50c6db00c635d21f44d8d156c79a6361",
+    "gat-d3qn-original/metrics_v2/cells/ev200_mcs10_mean40_std16_wait20_low10/completed.json": "2e35f5783337136bc14a2e6a96bac7c6a73847e81b37e4127700604462b2fad8",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "fa8275e207aaf6c349ac4011cf4695c114753856fa4e7cf281f6dceb8543a805",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c7940403ee6f11ff4e9c7e81aff3bee1cc3c004f87c245da8edf0eed6f07f717",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "024c4d3fb749095acab31e3c869cbe3c9f3a7a389ddb1af02a293478a40574e3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "f5fdc00293dd134054d3b639ff051528ee659ea948dd0307b9e190934cd322d1",
+    "gat-mappo/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "6369eb5d9880f021f8d3d7f1027414d245a46226f958beb326132cd084680d1d",
+    "gat-mappo/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "6a7ecf587c9cfb9d43646d294785f860ba47cfc36b3477ddec1c395433d14f83",
+    "gat-mappo/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "b446acdb94576efa1010d84c33e9bfc372188702f2ffcd79a21f0b34f0940814",
+    "gat-mappo/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "ad620bdc70aef549c29084e7ecc7aa93e112c023c12eec5801da33ed3cdb982d",
+    "handcrafted(4prior)/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "00bd39c06661acbe3a6b5b4f866b39d09855760799502cf01a819ddef9be458a",
+    "handcrafted(4prior)/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "82368589eeebfba5d7544b2ebf15604403d299169c3bd026ac28c1e883283f6c",
+    "handcrafted(4prior)/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "f2fc9b30144ca64e495f1d99ee6e0c2a294581e54849bbaf5a641cecd5648904",
+    "handcrafted(4prior)/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "d3d4d66ea1a2f4c2eb18aab00a25dc83f6f6989515283f3d61d4972f47c43524",
+    "Static/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "ba05b4a19190eb13926d9f6abfd5a3b2000cc96e7325b6f8d01728652ae86947",
+    "Static/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "8d2661cdbf8d43609efcd0d97a5b469f44d184dbe8841fcea2ba6868795ad5b9",
+    "Static/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "fe4ee8437a36092548f36ce0b2722d19f0459ded6dfa65eb73a7dffa56738432",
+    "Static/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "e8776fc646519ec95a751a99b8e500f735a242e2018c6780e0d6d4c8e24e097d",
+    "MFCSCN/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "efd5c2a02799be31ad0c2d6fd585b0ee24a5455d14cacb7ab92daa63c4800dc6",
+    "MFCSCN/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "1d4c8898d6945f90ec1da2970a40dcc87343feb4e50877fa660d43fc586bba54",
+    "MFCSCN/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "62a403079c73428953c3c11cd024e3873c5d829d08972141e38c891c2075eb1a",
+    "MFCSCN/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "5eac6708cc2987fc7e7416368daf4883d492d0a379053d4ec29bf33c49cf3b8f",
+    "sa-madrl-m/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "e205c48cea0c94b9f0a4636b1a5228b4b05b1eb88c222b1ca96e881c11e980fa",
+    "sa-madrl-m/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "306adb7d47eb7138cb7da69fbddbbe6e785995198fcc100f11623b4a6e0a1a08",
+    "sa-madrl-m/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "f505f15d56c6fd4c38411922bfa7638f74986b4e2cd6780c24ecbddbce52f2d5",
+    "sa-madrl-m/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "01a913d0b9b7d43df62e4dedbfc097884fff7d993b413ec59566613c4f0510d5",
+    "gat-d3qn-original/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "cef3343aed11f8434d29826dc966bbbad7f937176a3f7b04e0ea087c96cea1a2",
+    "gat-d3qn-original/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "065bccf052188899761ff6059b70ace5ca4f4282a095b7cfe0851e1ce7a33f24",
+    "gat-d3qn-original/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "29642f3e9b2e04339eba9df35033f3eb1744ce56804c02ddaa74617171097125",
+    "gat-d3qn-original/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/completed.json": "c112dffc7d6e143b72313de787e8df366cfc21057fb31b9c217ea63edc865695",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "2668c428a3b0a062f27f6160a814ab6552667af491353bf529ee07da26e4d15b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "3b90253b660c665693739b991f72f4f8cd15bfd67384ee3d1137d3743a26f9ea",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "9d94d5a7adb87dd910640983df8f8aefb46aca34d2af9fba7e2edbdd725fb057",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "78cfa5c1dee22e43d365c078debf2080cdc3e6d9f81c5c3561d06ccebf7e9169",
+    "gat-mappo/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "fb8690aeae46871e45b0926f831e55fd772f68822ce6c1a14516619bd29c4c5b",
+    "gat-mappo/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "4d36e62a0e9098d3433bff2df5d820e5174e9eed5f38a16bc2625110673e538f",
+    "gat-mappo/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "14bf9d66f948f8970bcb18c48865e0b728ad7188bdf7f336e42fdfc6e7ecb4fa",
+    "gat-mappo/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "ead5d98cd6a8033781a1f778ff54abcbee5ad2b455ceed134668970a10bf6e2c",
+    "handcrafted(4prior)/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "cd3d28461ced576522c9658e1fadd9be734716311b392fe893d11ea04894c4cf",
+    "handcrafted(4prior)/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "0576c699f634afc1529263c8b140ba42ef1576284ba4e6a23a1a19de9f0b2ac9",
+    "handcrafted(4prior)/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "9e2154db57a170fd639f5ad71c0d8c1e6e55b441c9fca8201e0e6563af97bda7",
+    "handcrafted(4prior)/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "b41e02f8529dbd164a256e4fe8861b818637708b93695545ff9d59ddb81c35e2",
+    "Static/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "fa6322cca2e4bb40df7742f98daf9487dfc85be08c7cbb85bb93ea2ecb894109",
+    "Static/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "14fd26632471e274591dcf090ac0a6582985006cca542321d2271042708d82bc",
+    "Static/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "99c93f31a018be27c272cf5d9b8b53fe31c40b5c687b6e4060d13f6abd38c512",
+    "Static/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "20e344f3aadfca97dd84d20b94306b9d5ea590111389b5866fac1f3f37d9c622",
+    "MFCSCN/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "e28c07c774fc1d98b867f5e744c6f88e8e594fe971e13dc8cb2acccfab01b125",
+    "MFCSCN/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "7560f97491c9d924548a7cf8820536c38c3beb88930b7d64e09743622949727a",
+    "MFCSCN/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "4a586c5ef703210b2b3758be969b167435e9773e1cff70144e49b360a3d9bdf9",
+    "MFCSCN/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "2605597b3e6326bce77528cb78c222cfac0dc81a0562c4ac31c659bcc26e7cab",
+    "sa-madrl-m/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "ffeaa13a0364a9147a290c5e584315ccf3e1fb8197fb35a5a32405999505941c",
+    "sa-madrl-m/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "66ac3ec5385b654205ae4490ea6a8cd919bd016d08dcef89cfa5ac36168b526b",
+    "sa-madrl-m/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "87d2cdd84968a26f1790594ca772fc75f235ed1ab0d930af5e2a4b3b29b03ada",
+    "sa-madrl-m/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "9079f6f77ea8bf4e3bb006b128feee0873f1d422f673a49c01211286c1d17a95",
+    "gat-d3qn-original/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/summary.json": "9ee73430b905283fd64838ffdb7bd7d4677ac6c3ba1d95c2817a656acf49f3f3",
+    "gat-d3qn-original/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/scenarios.csv": "ec5a3808873f8c0c260ec16d1ce5a3931c735468a33822efd1285805bea391be",
+    "gat-d3qn-original/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/manifest.json": "b17d0a062c8e63c900e22732a0078003445a5263d5d2e222088e195fa165e73f",
+    "gat-d3qn-original/metrics_v2/cells/ev400_mcs10_mean40_std16_wait20_low10/completed.json": "32e5220eaf5183d62e04691866706f8a2623fe22a9372d9873e621501f5d58ef",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "fea95f2973fe62962e5433114258c76c972b146f53181398a1e7f63eb4a777d7",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c66b4ef618d1cbaf21a98d6f240816085044d0aa0038e166b650ecd87ff10901",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "2f94163836de3e16cba5f069d0c6632db6300da387a561857417fa06d7ea9ef9",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "4d694a559dc321e32ef42f690c4efb26dea19074ecf73d176d35a804554f24a4",
+    "gat-mappo/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "67569882ac32aad90a301d70526091d09d0216b611eca4c7d037b4baa1a6c9dc",
+    "gat-mappo/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "4ef37968faa694ddbf87993a26cbf7591b9cfd2a162e6f8ddc613b477dd3bb97",
+    "gat-mappo/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "d36c782517f163730b42625283535c23cf4bf6d539f7d7e24b5d065341b0a31d",
+    "gat-mappo/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "5be1b787ec7a29223ecdeb03811ac3c78724bd0ef3f8263c1352c838e26c189c",
+    "handcrafted(4prior)/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "b8d75b97df12052fccac403590842e2b9b2ef8cfc79bcffbb1f2dbac353e6e86",
+    "handcrafted(4prior)/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "0fd3d4da3ee18c4cb6a0cefd728c6485227fec8e5bbefa2423c38ec66783f835",
+    "handcrafted(4prior)/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "ae72bcf0636db77c0de5b70dae0469b512e5dd95693032b3f532294d5f2a5970",
+    "handcrafted(4prior)/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "e782c1867e537ad89cbf3505e73e7c0b7588802ebf06a7f5e56df876b2f52345",
+    "Static/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "086dd9b9abab593747a63858f54482bb38de94351c70a62ecf8a02a611a465ff",
+    "Static/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c5490a4beac68553ad4ab69bde63fc5578084e83f54892e9d719d6a4f1bdc81a",
+    "Static/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "d764e0c803f27430713599c9fc18b38dbeba5e89ae19a766d087c91398d32166",
+    "Static/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "0b6afbff8067f38c35bff95f6399132bb86ce951be237b4a2d860d9c3340c31e",
+    "MFCSCN/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "579fb0f0f8d82af0f7d7c9debc33a185b9aceca608a489694723e0cbf6faa5e3",
+    "MFCSCN/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "d40a520242825cd964c7541e6ff4f87b58a54ad53418638de5a48ad3280106e7",
+    "MFCSCN/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "d631f644ce1c1f5af185312817c2bb46c515e4d0b2961f1e7709d3a4eff9c54e",
+    "MFCSCN/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "22bcce4b34e21db45d58eb6bf9b7ef8254c68de95156b20ff222394a091b6437",
+    "sa-madrl-m/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "c999a3a39ed8db42a85ec5bff21729b3156f463c01a0d61f577b8289fe97a23e",
+    "sa-madrl-m/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "e44876577ea91fc6786657b130daf1514fb59f9b9b68a3138980a55ba3da7975",
+    "sa-madrl-m/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "0db893ca6381d771dedcb0b3f427d257fdfeaee45ac5d41e1c9614f412825e2b",
+    "sa-madrl-m/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "dba1b4c07ac0b3a3a6efd75ad1f9cfc4995039626d029e6936255071fb2cd2f6",
+    "gat-d3qn-original/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/summary.json": "91d2fa999da4270d88ce981a22ee9e67d1868fbf328c3d6c28ee488c38ab1928",
+    "gat-d3qn-original/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/scenarios.csv": "e621bbb17a7f6305af50654a6668e93edece78cbf5c722381511297f0ff505e8",
+    "gat-d3qn-original/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/manifest.json": "732a5a4047406bd02b642fd813cb8d2270ea8842365ba4c276103009115016ba",
+    "gat-d3qn-original/metrics_v2/cells/ev500_mcs10_mean40_std16_wait20_low10/completed.json": "71848f33f5c6e445594f6e05941967ad842ba9114ad5c334c9b51bccef9f841c",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "0b4daa84c245adaa4371d12abe8c327fc92a94a6b81dab0867ea1a77aac63805",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "e06651c903b61036237f4a33d5eee6ff259674dff4d343234b7c2be17e80d28b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "4122e68138ea4d6d32947e70bc62c678b874809c60c89bea2aebe428f2f1095a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "3a041214618c63ff335c6f854713c84d35fd4deb15676db400f40318b9850d27",
+    "gat-mappo/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "4ea8c0af28480cb8e09d4435b5c9c745d6221759ed1a8967137fe97181527e96",
+    "gat-mappo/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "f79d31f3c3a00e96bbf9d3263be68d5668c727adc27400afb8a82c50827fd7a9",
+    "gat-mappo/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "fc2d9a8de323aeca48c06630e41d890f9cf0d10befe18d9f223e543b7991fac3",
+    "gat-mappo/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "72d198b823905109011adba91f49ce3895a7a6b979ccf29639327b8a6124aa79",
+    "handcrafted(4prior)/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "69b94fae331fd3fc8e5c92d123d95b7c452e7856ae8d3e424bd41a1941a0ebf5",
+    "handcrafted(4prior)/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "1cc3dc7276745cbc56ee1ff849857a90fe8119031f1b649d2bf093a10b3ae693",
+    "handcrafted(4prior)/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "0bfa3cd355c94e71024795bf2912068ae9703e811392d1a6b3246b852581066f",
+    "handcrafted(4prior)/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "3248d77d2d5640ba9d853e73aec01be55edf71d652f105e597cab4d0ccd69b4f",
+    "Static/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "05a657756e912ad749425e7ceac18551a33af0f0237836a65243e01df079b445",
+    "Static/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "643c49bbe1c555b621e081cb7a26f4d9f3eb3b953209ede299951dad1e6e6a84",
+    "Static/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "b9e5441f6035415bb8e540f9e74b9cee8919ae55ea13bd4a570a3da12e4dd314",
+    "Static/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "0ec5478c306c057eeac26e40d522657d5349dc921fe1eb9533f40afe111b5b11",
+    "MFCSCN/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "2dbe5b0cee0d0bfc8f0d6b57ffe13680290dc514451cf92cbef6549cc6ae32c2",
+    "MFCSCN/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "a061b033aa65aa63ce57a14a78ce1a50bddad710a810a05bd93581763de2792f",
+    "MFCSCN/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "a42157c823cd27af98ed6a859d221df1c5cc48583352cc3f9ea2715c40fe8d4e",
+    "MFCSCN/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "13df71f8169bab8ba2bb8fb23851a34ae042074a2d10841c39bb2fc26775b650",
+    "sa-madrl-m/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "cd0ac3347291513caed1ae7c0ba0c7cdae29e3d7a4aad06a01f784961742a892",
+    "sa-madrl-m/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "ae54e0d4ccd6a981afe643d448afd1427d92350c8c24360edc153c39e930052e",
+    "sa-madrl-m/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "be65eb49c577b59cb11650aa38b185ea3c7cb1d2d43948d958580f63087d99de",
+    "sa-madrl-m/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "fcea0f983113da225d91c3b0907aef1f90ac3a604216af5880f4012d8a33ef12",
+    "gat-d3qn-original/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/summary.json": "59606f6580ca4e324b0276350d773079c82a5a9066cc8ca46b109a97b931a38a",
+    "gat-d3qn-original/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/scenarios.csv": "67c6de0c0956b4599b60cae9e77be12bc82d76f5cd9c496694280bd9b5e4fd75",
+    "gat-d3qn-original/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/manifest.json": "2966f0b1c39bd3ebe4fc2261bd6704c7fcd6d4f369b20b107b5c6960f5f64257",
+    "gat-d3qn-original/metrics_v2/cells/ev600_mcs10_mean40_std16_wait20_low10/completed.json": "a0988ce1666481008bf4294dd0695c18238f82fc33d180c9fb3627b55158fb96",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "ba1db2932d8c397f65db87a57bb4863477caecb2f43b3060db7cace1a37d623e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "db02b892b925db62bb4a6c34ab1c920a2dc65181b9be02d389d5d5c7f76f87bc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "ecbc0ffbd184a8e0f7959763230d2a63fe3aaa6bbed2939effb4e03f8ee980d3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "1792985c72160e100284df545141c3103c4c11e4d6855eaa5a0eb566c4590f5d",
+    "gat-mappo/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "3c7f970cc5777f7dd4490289f8e839df58e34cfb95b902dcbacc72e716bb0329",
+    "gat-mappo/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "ff244ad8a9967007ed26eacea7cea6062055c741a0b44b7c34167436b610380d",
+    "gat-mappo/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "76838ecf65121933a34f8063e47cb32ba15f181e409e9e9a5bcfe7dcd00143d7",
+    "gat-mappo/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "b72bfb6e615b4b498286c4a8946716fe684b802f3aa51ba1c6576fce690d8742",
+    "handcrafted(4prior)/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "f19a96e1793ead82afa8c102f9cd01d5f0dd46f1094c8c77b076f37db2423233",
+    "handcrafted(4prior)/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "4743727a454d24ecbe8b76fa3d4373815aee44cd185a8d158104f92c8fd58342",
+    "handcrafted(4prior)/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "5b930f4bb29f9f5271d4af0a2cca6cbda298f1dbdd3539ef1af0c5f97b063f29",
+    "handcrafted(4prior)/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "3c19de9a53c0cbd125b833be5fee25477cb2815d842b694aeaa55ab19682b5d1",
+    "Static/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "7f26293a5a00b0a43166e28f90ddb4ca85c6d44c055d3f56633a6272a5c949df",
+    "Static/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "1c150057bfbaad843cccca7ea91cc269e1e232a6044e0e969423d13594ffcdf0",
+    "Static/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "74e80288a62dd8498f7d81123f2e6f32b1e11cc64e794714539a90ccfe26fbb4",
+    "Static/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "be014e08ce87974d34ed87620508214eac3189aa3fdfdc14aa262372b6a93e6a",
+    "MFCSCN/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "9478abf3cd576c743bc9061b259ed0c7f0d8243e53ff51cc11a8e14d6259e582",
+    "MFCSCN/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "8c48a6fea6d856be0d58dd9c5b898c0615f0f82125d160a1a333c8b13ca4c60d",
+    "MFCSCN/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "0bd0c01fba12f839048fba94c54f3715367fba95e556dc70158aa96cb1a36a2a",
+    "MFCSCN/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "2af080a73b429a187d0aa673c86d6b3fe8654b5ac074fc264c4bb73df06fa9f0",
+    "sa-madrl-m/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "d1e310c77031f4481db0f8ce81177171219847767dca11fa1ea2f79cd5b44914",
+    "sa-madrl-m/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "b60225999d9c33b7be6b572c6f853901bc678f5eb43cc9984ae3af52740d74e1",
+    "sa-madrl-m/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "3f62e047268d251b49dca9662bf757f587f783a78209fe2f76ce8eccb07cde40",
+    "sa-madrl-m/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "5c709905394015839023abbae9df7a6a958db7166a2dbe33fcacb3c7d4daaa43",
+    "gat-d3qn-original/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/summary.json": "3955d66635a8c54df885adb32c272d843d52b2b813723612ba4207cfcb9adfd8",
+    "gat-d3qn-original/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/scenarios.csv": "f6f4f6349e5cf44e22878bc045b5dff73d2a1ec5b4f7294e36cdfd3992bcadc7",
+    "gat-d3qn-original/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/manifest.json": "f1f8ec6a91ef1f045997848b393156e2aebc7310739e4868ae18e20d18c20333",
+    "gat-d3qn-original/metrics_v2/cells/ev700_mcs10_mean40_std16_wait20_low10/completed.json": "494eb6306b7c32a5e27ae768152f9e50af2ec70c3b74d411c3e9972a9d99a6f9"
+  },
+  "paired_exogenous_scenarios": true,
+  "background": "white",
+  "aggregation": "equal mean of100 scene metrics; success=matched/(matched+failed)",
+  "plotted_mcs_cost": "avg_mcs_movement_cost",
+  "original_mcs_cost": "fleet total retained in tables and original cells",
+  "replacement": "Static replaces Greedy-gap; original Greedy-gap cell data retained",
+  "static_missing_metrics_by_ev": {
+    "100": [],
+    "200": [],
+    "300": [],
+    "400": [],
+    "500": [],
+    "600": [],
+    "700": []
+  },
+  "profit_parts_saved": [
+    "mcs_ev_charging_net_profit",
+    "fcs_ev_charging_profit"
+  ],
+  "raw_cell_data_unchanged": true,
+  "no_new_evaluation": true,
+  "no_training": true,
+  "figures": 8,
+  "image_files": 16,
+  "duplicate_image_aliases": false,
+  "plotting_source_sha256": "0c6a5a26c95e423d6fedc8e43010ad6d15c4bcda74cfb1a3bd08e809cf0acf8e",
+  "environment_note": "original matching/physics retained, including known reset/track inconsistency; detour reporting uses actual-position geometry",
+  "tables_sha256": {
+    "comparison_data.csv": "6cbcd36649b1e9053ff8a18f4b2e7c6b643b44a16bda9fec2f6e1d466a89e143",
+    "models_combined_summary.csv": "80b655ff81c1f83c1a90b2e12deee2f841d816b0179d8ac29b905fda4dfa6d7b",
+    "models_combined_summary.json": "e0c0dea088359a12938fb6333ed51886a4ce37f00d7b34edc8ee16e8a46c8352",
+    "models_all_scenarios.csv": "a9cf7c5f35d64380e991a6789c256b29c048cd52b827b4943b44776c9f406db8",
+    "mcs_cost_vs_evs_data.csv": "fc1be1c52d7e3de32bbe59371d20a1927465b3f1834abe7522aaa58eacf38fc2",
+    "mcs_cost_vs_evs_scenarios.csv": "fe5e0a478441b73597d4f19b002108663be18e966bf7fca5d694fd9cf0cdaba9"
+  },
+  "metrics": {
+    "charge_success_rate": {
+      "ylabel": "Proportion of successfully charged EVs",
+      "values_by_model": {
+        "XORSGAT": [
+          0.9228751096626645,
+          0.8967821887853588,
+          0.8501873445600302,
+          0.7954523721587843,
+          0.7449404954610698,
+          0.6995429786781632,
+          0.6568055976202777
+        ],
+        "gat-mappo": [
+          0.8888389950217086,
+          0.8763650882070594,
+          0.8412193697789887,
+          0.7929706141043762,
+          0.7434323427408637,
+          0.69839028951513,
+          0.656849965831791
+        ],
+        "handcrafted(4prior)": [
+          0.9178611176882986,
+          0.8856471518302276,
+          0.8347442418701314,
+          0.7819429841997987,
+          0.7366808265896941,
+          0.6924690066312432,
+          0.6511167685441214
+        ],
+        "Static": [
+          0.8233040277844677,
+          0.7595385388543106,
+          0.7113235444857999,
+          0.6686017758704211,
+          0.6310269210985425,
+          0.5970497657644561,
+          0.5650978209990429
+        ],
+        "MFCSCN": [
+          0.8597178283044876,
+          0.8308531067799244,
+          0.788354649249633,
+          0.7437183005055595,
+          0.7024491258511948,
+          0.6643032912310322,
+          0.6267048155660819
+        ],
+        "sa-madrl-m": [
+          0.8913299940509457,
+          0.8637476080382622,
+          0.8095553461995512,
+          0.7577251215007357,
+          0.7108223870710981,
+          0.6678064405547325,
+          0.6295822981621854
+        ],
+        "gat-d3qn-original": [
+          0.8134060394691991,
+          0.8040195279382542,
+          0.7732195621907239,
+          0.734531761252099,
+          0.6946312397895994,
+          0.6561531052722139,
+          0.6215738300914131
+        ]
+      },
+      "files": {
+        "success_rate_vs_evs.png": "4591edc416ca734a539873b4b0ff6a422ff174b4c8a7e9142441c057e968e15b",
+        "success_rate_vs_evs.svg": "b6586c9214397d5fc50a7193c5a4457d6d368bd01e1111b9261be0cfc6fff104"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    },
+    "total_ev_charging_net_profit": {
+      "ylabel": "Total net profit of FCSs and MCSs (CNY)",
+      "values_by_model": {
+        "XORSGAT": [
+          2405.877783685997,
+          5258.291574286599,
+          7784.966512111923,
+          9890.756397342837,
+          11682.988049352933,
+          13195.42892668408,
+          14454.155403018516
+        ],
+        "gat-mappo": [
+          2313.5369398627854,
+          5111.521966431942,
+          7665.203488516513,
+          9841.230227466982,
+          11653.683925946094,
+          13171.990049583539,
+          14391.74410137056
+        ],
+        "handcrafted(4prior)": [
+          2389.5448033694656,
+          5109.344958896672,
+          7546.920457955698,
+          9606.124549488855,
+          11446.500134618394,
+          12967.228466949835,
+          14222.666131988299
+        ],
+        "Static": [
+          2574.1276364324526,
+          4856.032858161181,
+          6903.750035017653,
+          8731.905286160236,
+          10387.723551894149,
+          11809.317014922837,
+          13055.552383692984
+        ],
+        "MFCSCN": [
+          2195.215599392092,
+          4787.1265956992465,
+          7123.814515951688,
+          9153.860385533084,
+          10967.668898227439,
+          12478.528411124991,
+          13738.419535191246
+        ],
+        "sa-madrl-m": [
+          2237.1912479401194,
+          4928.729716943707,
+          7252.766614522438,
+          9262.133409184498,
+          11045.203400235849,
+          12513.78113820808,
+          13809.599300789812
+        ],
+        "gat-d3qn-original": [
+          2074.5162514948734,
+          4606.998487625354,
+          6914.969891147579,
+          8976.163307200202,
+          10807.155837104283,
+          12318.56723266152,
+          13626.342532478282
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_evs.png": "53d4d438ba44f56257fdce905d1919340c8bd6d9102c3a32803cb3b8498330c3",
+        "fcs_mcs_net_profit_vs_evs.svg": "4d234ab511049c59e65991ad17959a877d13e74c8bcc8df8d9404e9c29f077e1"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    },
+    "avg_ev_charging_delay_min": {
+      "ylabel": "Average EV matching wait (min)",
+      "values_by_model": {
+        "XORSGAT": [
+          2.872287892263911,
+          4.370715311357923,
+          6.229085025279219,
+          8.017419839002706,
+          9.437445646098068,
+          10.685287747430195,
+          11.799689826632079
+        ],
+        "gat-mappo": [
+          4.403635563248299,
+          5.0903761550633,
+          6.5396944445038345,
+          8.144962846651904,
+          9.549646092575937,
+          10.748867990114103,
+          11.783752522952042
+        ],
+        "handcrafted(4prior)": [
+          2.9527574857464085,
+          4.46102916862221,
+          6.409508070980322,
+          8.112834540200044,
+          9.427461391307059,
+          10.618105486900824,
+          11.715032979525054
+        ],
+        "Static": [
+          6.221554930446452,
+          8.161666753629786,
+          9.567127101461306,
+          10.75571125539376,
+          11.799895122247598,
+          12.710063430679211,
+          13.515030373945104
+        ],
+        "MFCSCN": [
+          4.812191006834209,
+          6.080579635298346,
+          7.53234550102003,
+          8.84263010636508,
+          10.085924185514015,
+          11.111965262864864,
+          12.094605088454745
+        ],
+        "sa-madrl-m": [
+          3.8705495237236125,
+          5.039613569723789,
+          6.898694911301038,
+          8.48666837042004,
+          9.818872913412514,
+          10.954969901184807,
+          12.014468047568176
+        ],
+        "gat-d3qn-original": [
+          6.637075844931789,
+          7.013917087724399,
+          8.008761483791274,
+          9.221908063368765,
+          10.335384984724808,
+          11.395763826872596,
+          12.287575906978702
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_evs.png": "f27333092ab8c601ac19bd8954564d7276a5f33eb6e73831bc1324722f9fcec8",
+        "ev_waiting_time_vs_evs.svg": "230d2e9613dc9bce9a9cb3d7dddc4a6ac381ca5c01093231792ff3d5cd0118bb"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    },
+    "avg_ev_detour_distance_km": {
+      "ylabel": "Average EV charging detour (km/matched EV)",
+      "values_by_model": {
+        "XORSGAT": [
+          1.6463450234699084,
+          1.7756782866605658,
+          1.8463102368045576,
+          1.8792391386708298,
+          1.909723427870635,
+          1.9078360667971206,
+          1.900966050955927
+        ],
+        "gat-mappo": [
+          1.7971763090187443,
+          1.8252164081700695,
+          1.851621234045109,
+          1.8805393039791078,
+          1.9065231989002023,
+          1.9067888927772645,
+          1.895024680312548
+        ],
+        "handcrafted(4prior)": [
+          1.6339010254899378,
+          1.7124917953258794,
+          1.8014277604347433,
+          1.8456830849317196,
+          1.8722357090662696,
+          1.8856927067767888,
+          1.8792264732297626
+        ],
+        "Static": [
+          1.5721646940775944,
+          1.7174224096912467,
+          1.8124683835149782,
+          1.8773447578440186,
+          1.9422782733744084,
+          1.9652863780459189,
+          1.9889654108391528
+        ],
+        "MFCSCN": [
+          1.758730627395933,
+          1.8360103301272097,
+          1.897938258237528,
+          1.9239466719296843,
+          1.9522346367704972,
+          1.9452732481884485,
+          1.9424594022458004
+        ],
+        "sa-madrl-m": [
+          1.6924375621545504,
+          1.7522739290667602,
+          1.8172433900403258,
+          1.8708840582621604,
+          1.9124174287568032,
+          1.9170865848140288,
+          1.93194922064908
+        ],
+        "gat-d3qn-original": [
+          1.7881656972277546,
+          1.7336625689858107,
+          1.7566185603646647,
+          1.8083429222123864,
+          1.8486569337236898,
+          1.8755907162558056,
+          1.8799536529701677
+        ]
+      },
+      "files": {
+        "ev_detour_distance_vs_evs.png": "79823dafab19195f1dfc6036efb740679e108b9bae6f096dc87ae9e02933319d",
+        "ev_detour_distance_vs_evs.svg": "2bbf236affe7d6189cdb41924b0dc5796ea3e483afb202701091f79af70c4382"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    },
+    "avg_mcs_idle_time_min": {
+      "ylabel": "Average MCS idle time (min)",
+      "values_by_model": {
+        "XORSGAT": [
+          814.765,
+          687.33,
+          583.325,
+          519.33,
+          477.91,
+          444.57,
+          417.99
+        ],
+        "gat-mappo": [
+          850.56,
+          710.655,
+          596.23,
+          523.955,
+          479.055,
+          446.815,
+          417.505
+        ],
+        "handcrafted(4prior)": [
+          807.94,
+          674.465,
+          569.09,
+          510.325,
+          466.555,
+          436.89,
+          406.24
+        ],
+        "Static": [
+          854.295,
+          747.23,
+          670.285,
+          615.775,
+          578.795,
+          548.935,
+          524.815
+        ],
+        "MFCSCN": [
+          836.67,
+          711.395,
+          615.935,
+          543.755,
+          498.835,
+          462.76,
+          438.785
+        ],
+        "sa-madrl-m": [
+          830.675,
+          690.08,
+          591.25,
+          528.915,
+          488.605,
+          460.93,
+          435.89
+        ],
+        "gat-d3qn-original": [
+          877.075,
+          727.36,
+          626.175,
+          541.68,
+          499.355,
+          471.455,
+          444.945
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_evs.png": "b57738443551d22fbe6c26e07d2ebc2042f3d6bbf623acc7237e5d96b80e67e2",
+        "mcs_idle_time_vs_evs.svg": "b8e8abfe8afdd392a757840b5e4e46d128824ebaaec17ba8b328a19bfc9a7dbb"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    },
+    "avg_fcs_idle_time_min": {
+      "ylabel": "Average FCS idle time (min)",
+      "values_by_model": {
+        "XORSGAT": [
+          842.01,
+          711.22,
+          591.95,
+          520.26,
+          472.12,
+          424.52,
+          382.2
+        ],
+        "gat-mappo": [
+          829.44,
+          699.45,
+          586.48,
+          517.71,
+          469.15,
+          420.23,
+          383.89
+        ],
+        "handcrafted(4prior)": [
+          843.12,
+          730.17,
+          605.02,
+          540.02,
+          483.36,
+          435.7,
+          390.75
+        ],
+        "Static": [
+          869.86,
+          744.22,
+          650.58,
+          580.08,
+          516.47,
+          469.57,
+          427.75
+        ],
+        "MFCSCN": [
+          853.44,
+          728.01,
+          620.81,
+          542.2,
+          488.96,
+          447.45,
+          411.23
+        ],
+        "sa-madrl-m": [
+          848.52,
+          723.21,
+          613.37,
+          544.57,
+          492.84,
+          449.87,
+          407.34
+        ],
+        "gat-d3qn-original": [
+          851.42,
+          724.14,
+          623.5,
+          543.99,
+          492.54,
+          451.57,
+          415.52
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_evs.png": "31e4c41beb14991327f259576ba67d9e0d21db9d1639aec04c41ed0309334064",
+        "fcs_idle_time_vs_evs.svg": "41114781cfdd1a21a08ebd987e43a9b3747f875101f4dca68068a958207edf21"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    },
+    "avg_mcs_movement_cost": {
+      "ylabel": "Average MCS movement cost (CNY/MCS)",
+      "values_by_model": {
+        "XORSGAT": [
+          45.83660559493943,
+          42.98887135609425,
+          39.55872445415658,
+          37.8047667272817,
+          36.38647403682812,
+          35.33901788672449,
+          34.3690050926134
+        ],
+        "gat-mappo": [
+          54.48707521619693,
+          52.92763652646576,
+          47.43290758555694,
+          43.907552225138026,
+          41.5845437251239,
+          39.73896788150185,
+          38.674718147874316
+        ],
+        "handcrafted(4prior)": [
+          43.283449154003655,
+          41.62684207144799,
+          38.25922660887164,
+          36.8335320621867,
+          35.92752311184403,
+          35.251540610406686,
+          34.46724065067787
+        ],
+        "Static": [
+          1.7169861705285152,
+          3.1325426811078376,
+          4.252692773671842,
+          5.049967790286958,
+          5.6680583238498174,
+          6.178885242269407,
+          6.615101327462949
+        ],
+        "MFCSCN": [
+          49.036799965281816,
+          45.321442353854785,
+          42.13134735022495,
+          40.16725221485211,
+          38.526509280922795,
+          37.29269230310405,
+          36.63557379132305
+        ],
+        "sa-madrl-m": [
+          52.164806972216084,
+          46.95529288238988,
+          41.6074754716199,
+          38.9719172214122,
+          37.14730258348949,
+          36.19043106701391,
+          34.62097599394092
+        ],
+        "gat-d3qn-original": [
+          54.55152007013742,
+          50.276122427843184,
+          46.85875337605212,
+          42.62952909468886,
+          40.64473171562865,
+          39.451080074099174,
+          38.17894028368147
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_evs.png": "2f21c1b7c027872b75818db78115422bb9e501ffa6fcaa2098be42bfd566baaf",
+        "mcs_cost_vs_evs.svg": "95077cc884c43a41c8acde82f4efbc7545dd323abb72599de3ab825f64e32b83"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": [],
+      "source_metric": "mcs_cost",
+      "plotted_metric": "avg_mcs_movement_cost",
+      "definition": "per scene fleet-total mcs_cost / actual num_mcs; then equal mean of100 scenes",
+      "source_total_values": {
+        "XORSGAT": [
+          458.3660559493942,
+          429.8887135609425,
+          395.58724454156584,
+          378.04766727281697,
+          363.8647403682811,
+          353.39017886724497,
+          343.690050926134
+        ],
+        "gat-mappo": [
+          544.8707521619693,
+          529.2763652646576,
+          474.3290758555694,
+          439.07552225138016,
+          415.84543725123905,
+          397.3896788150185,
+          386.74718147874313
+        ],
+        "handcrafted(4prior)": [
+          432.83449154003654,
+          416.26842071447993,
+          382.5922660887165,
+          368.33532062186697,
+          359.27523111844044,
+          352.5154061040668,
+          344.67240650677866
+        ],
+        "Static": [
+          17.169861705285154,
+          31.32542681107837,
+          42.52692773671842,
+          50.49967790286958,
+          56.680583238498166,
+          61.78885242269407,
+          66.15101327462949
+        ],
+        "MFCSCN": [
+          490.3679996528182,
+          453.21442353854786,
+          421.31347350224945,
+          401.6725221485212,
+          385.26509280922795,
+          372.9269230310404,
+          366.3557379132304
+        ],
+        "sa-madrl-m": [
+          521.6480697221608,
+          469.55292882389875,
+          416.0747547161989,
+          389.719172214122,
+          371.473025834895,
+          361.90431067013907,
+          346.2097599394092
+        ],
+        "gat-d3qn-original": [
+          545.5152007013742,
+          502.7612242784319,
+          468.5875337605212,
+          426.2952909468887,
+          406.4473171562866,
+          394.5108007409918,
+          381.7894028368147
+        ]
+      },
+      "num_mcs_by_series": {
+        "XORSGAT": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "gat-mappo": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "handcrafted(4prior)": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "Static": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "MFCSCN": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "sa-madrl-m": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "gat-d3qn-original": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    "avg_mcs_ev_charging_revenue": {
+      "ylabel": "Average MCS charging sales revenue (CNY/MCS)",
+      "values_by_model": {
+        "XORSGAT": [
+          387.23008694114463,
+          652.1939815723055,
+          841.387007607765,
+          964.7160566457708,
+          1052.8403415242649,
+          1117.8412968467735,
+          1161.0055650824531
+        ],
+        "gat-mappo": [
+          320.46812246089434,
+          599.8385807158735,
+          813.7409351713898,
+          954.8364686314185,
+          1052.2034624711127,
+          1114.1993998802297,
+          1165.636639441732
+        ],
+        "handcrafted(4prior)": [
+          396.16562786128355,
+          681.9597806720577,
+          867.3115060206349,
+          987.7777978177204,
+          1081.8302011432888,
+          1136.9916438505202,
+          1185.466449070748
+        ],
+        "Static": [
+          329.13769016117055,
+          539.1121655994785,
+          687.1700448184529,
+          791.7750299883965,
+          861.8611431065877,
+          916.705590277537,
+          960.3177508761779
+        ],
+        "MFCSCN": [
+          349.2995057777356,
+          605.0544437544845,
+          782.5203988604653,
+          917.3579453262678,
+          1010.7047824733055,
+          1085.1215917531802,
+          1131.894341918245
+        ],
+        "sa-madrl-m": [
+          360.1411794178618,
+          643.8009977520026,
+          824.3502234348204,
+          946.6582145416498,
+          1033.2310210337564,
+          1087.5968737206097,
+          1132.453752517772
+        ],
+        "gat-d3qn-original": [
+          283.27650492368497,
+          567.6399422240622,
+          769.0737150030524,
+          918.9573745743293,
+          1011.0323225494218,
+          1072.8494973174923,
+          1125.7201534411665
+        ]
+      },
+      "files": {
+        "avg_mcs_charging_revenue_vs_evs.png": "2191c092c8c9706c0c4dd90425f610c7a27adc93b0c1d64786dba62836f3df8c",
+        "avg_mcs_charging_revenue_vs_evs.svg": "feb6d3d307c1f5a62b9018aed2d0bc189637300d91e20605504a3e3f5d4e6f20"
+      },
+      "available_models": [
+        "XORSGAT",
+        "gat-mappo",
+        "handcrafted(4prior)",
+        "Static",
+        "MFCSCN",
+        "sa-madrl-m",
+        "gat-d3qn-original"
+      ],
+      "missing_models": []
+    }
+  }
+}

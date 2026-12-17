@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "aggregation_unchanged": true,
+  "all_hyperparameters_unchanged": true,
+  "changed_historical_sources": [
+    "demo/core.py",
+    "demo/environment.py",
+    "demo/world.py",
+    "experiments/local_outcome_v1/lo_env.py",
+    "experiments/local_outcome_v1/test_local.py"
+  ],
+  "added_source_files": [
+    "demo/test_verify_world_reset.py"
+  ],
+  "historical_initial_weights_bit_identical": true,
+  "fresh_initialization": true,
+  "no_resume": true,
+  "actor_parameters": 65221,
+  "critic_parameters": 82721,
+  "train_seeds": [
+    42,
+    1541
+  ],
+  "validation_seeds": [
+    4000,
+    4015
+  ],
+  "reserved_test_seeds": [
+    4100,
+    4199
+  ],
+  "collector": "/srv/AI_projects/zyongjay/PPO_v10/experiments/mean_gcn_ppo_only_local_outcome_v1/po_rollout.py",
+  "matching_formula_unchanged": true
+}

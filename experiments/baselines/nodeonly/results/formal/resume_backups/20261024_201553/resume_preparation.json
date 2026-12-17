@@ -1,0 +1,23 @@
+{
+  "resume_from_episode": 1112,
+  "target_episode": 1500,
+  "prepared_at": "2026-10-24T20:15:53.082908+08:00",
+  "files": {
+    "training_log.csv": {
+      "retained_records": 1112,
+      "archived_tail_records": 8
+    },
+    "updates.csv": {
+      "retained_records": 139,
+      "archived_tail_records": 1
+    },
+    "credit_events.jsonl": {
+      "retained_records": 1189336,
+      "archived_tail_records": 8779
+    },
+    "business_events.jsonl": {
+      "retained_records": 307163,
+      "archived_tail_records": 2234
+    }
+  }
+}

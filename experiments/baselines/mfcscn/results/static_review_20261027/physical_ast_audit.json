@@ -1,0 +1,23 @@
+{
+  "core.EV": true,
+  "core.MCS": true,
+  "core.FCS": true,
+  "core.move_toward_target": true,
+  "core.euclidean_distance": true,
+  "matching.check_hard_constraints": true,
+  "matching.RechargeMatcher": true,
+  "matching.hungarian_min_cost": true,
+  "matching.global_match": true,
+  "world.__init__": true,
+  "world.init_world": true,
+  "world.reset_world": true,
+  "world.update": true,
+  "world.step_finish": true,
+  "world.match_and_get_neibor": true,
+  "world._record_mcs_operating_movement": true,
+  "PhysicalMatcher": true,
+  "business_metrics": true,
+  "KPI.MovementCost": true,
+  "KPI.business_metrics": true,
+  "original_sources_unchanged": true
+}

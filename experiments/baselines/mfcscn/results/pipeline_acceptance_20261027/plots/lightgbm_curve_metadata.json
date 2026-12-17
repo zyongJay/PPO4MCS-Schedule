@@ -1,0 +1,23 @@
+{
+  "fingerprint": {
+    "model_sha256": "cc9ea8ccbcad7f57fd0e2d1e43141aec3615146e5f536761454c8656b7fd7943",
+    "plotter_sha256": "967852f0fc9f72a12df107b4fe77f094666689bb0d0500fcee482cb2ff820638",
+    "forecast_samples": 20000,
+    "data_manifest_sha256": "cfe401f83ada7ed4311dfacf7328a45ee3e28f7f7c23a49ffd61fdae34dcfa44"
+  },
+  "created_at": "2026-10-27T21:45:38+08:00",
+  "method": "post-fit prediction from frozen tree prefixes, evaluated on fixed training-data partitions",
+  "fit_sample_size": 780,
+  "holdout_sample_size": 390,
+  "fit_total": 780,
+  "holdout_total": 390,
+  "final": {
+    "trees": 100,
+    "train_mae": 0.07083071761984895,
+    "train_rmse": 0.09944499116910509,
+    "holdout_mae": 0.1602307093961751,
+    "holdout_rmse": 0.22550198285036735
+  },
+  "heldout_persistence_mae": 0.1418803483247757,
+  "heldout_persistence_rmse": 0.24225907027721405
+}

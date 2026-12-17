@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-10-27T21:45:38+08:00",
+  "pipeline_status": "completed",
+  "current_stage": null,
+  "collected_scenes": 6,
+  "ppo_episode": 3,
+  "ppo_curve_available": true,
+  "lightgbm_curve_available": true,
+  "moving_window": 20,
+  "plotter_sha256": "967852f0fc9f72a12df107b4fe77f094666689bb0d0500fcee482cb2ff820638",
+  "training_logs_modified": false
+}

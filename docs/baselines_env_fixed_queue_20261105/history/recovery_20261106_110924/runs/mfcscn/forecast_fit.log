@@ -1,0 +1,1 @@
+{"output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/forecaster", "validation": {"mae": 0.16867192855746513, "rmse": 0.25779554942561833}, "persistence": {"mae": 0.1758715808391571, "rmse": 0.31656602025032043}}

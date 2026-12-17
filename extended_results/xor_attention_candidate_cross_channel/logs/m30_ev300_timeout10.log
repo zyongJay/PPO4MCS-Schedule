@@ -1,0 +1,12 @@
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 1, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 10, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 20, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 30, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 40, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 50, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 60, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 70, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 80, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 90, "total": 100}
+{"mcs": 30, "evs": 300, "timeout_min": 10, "complete": 100, "total": 100}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/waiting_limit_sensitivity/result_5_30_300_delay_10

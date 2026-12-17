@@ -1,0 +1,49 @@
+.F.FF.
+======================================================================
+FAIL: test_random_full_horizon_matches_reference_without_observations_rewards (experiments.baselines.common.test_baselines.ControllerTests.test_random_full_horizon_matches_reference_without_observations_rewards)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/common/test_baselines.py", line 204, in test_random_full_horizon_matches_reference_without_observations_rewards
+    self.check_reference_trajectory(RandomPolicy, 4101)
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/common/test_baselines.py", line 159, in check_reference_trajectory
+    self.assertEqual(initial_world_hash(baseline.world), initial_world_hash(reference.world))
+AssertionError: 'dae261a8e2aff42ea7c31074381e402b2331ed3898dc412ef757b346b7946b97' != '835baf9b439af2eedbe5db0deb8cfcb00580061828d0b353c14e9be97d2321aa'
+- dae261a8e2aff42ea7c31074381e402b2331ed3898dc412ef757b346b7946b97
++ 835baf9b439af2eedbe5db0deb8cfcb00580061828d0b353c14e9be97d2321aa
+
+
+======================================================================
+FAIL: test_static_full_horizon_matches_reference_without_observations_rewards (experiments.baselines.common.test_baselines.ControllerTests.test_static_full_horizon_matches_reference_without_observations_rewards)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/common/test_baselines.py", line 201, in test_static_full_horizon_matches_reference_without_observations_rewards
+    self.check_reference_trajectory(StaticPolicy, 4100)
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/common/test_baselines.py", line 159, in check_reference_trajectory
+    self.assertEqual(initial_world_hash(baseline.world), initial_world_hash(reference.world))
+AssertionError: '1d306410d87cad55bae6b0986c567212e921ed70e119a8f8ed7bcb383e21b486' != 'eef3a6b5ab7711551681cf7ecb0d78d713a3c38534be85d5226e2787b14d1cd4'
+- 1d306410d87cad55bae6b0986c567212e921ed70e119a8f8ed7bcb383e21b486
++ eef3a6b5ab7711551681cf7ecb0d78d713a3c38534be85d5226e2787b14d1cd4
+
+
+======================================================================
+FAIL: test_full_horizon_features_physics_and_reward_match (experiments.baselines.nodeonly.test_nodeonly.NodeOnlyTests.test_full_horizon_features_physics_and_reward_match)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/test_nodeonly.py", line 67, in test_full_horizon_features_physics_and_reward_match
+    self.assertEqual(a.actions, b.actions)
+AssertionError: Lists differ: [{'ta[106 chars]: [104.095205, 30.660634]}, {'target_pos': [10[2656 chars]0.0}] != [{'ta[106 chars]: [103.96236471467284, 30.571920655349174]}, {[2575 chars]0.0}]
+
+First differing element 2:
+{'target_pos': [104.095205, 30.660634]}
+{'target_pos': [103.96236471467284, 30.571920655349174]}
+
+First list contains 2 additional elements.
+First extra element 11:
+{'mode': 'Serve', 'requested_mode': 'Serve', 'recharge_matched': False, 'high_action_mask': [True, True], 'target_pos': [104.091491, 30.678147], 'low_decision_id': 8, 'serve_option_id': 6, 'high_option_id': 6, 'low_candidate_id': 243, 'low_stay_selected': False, 'low_forced_stay': False, 'has_quasi_candidate': True, 'low_candidate_priority_reward': 0.0}
+
+Diff is 3193 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 6 tests in 6.663s
+
+FAILED (failures=3)

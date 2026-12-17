@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/evaluate.py",
+    "--key",
+    "mfcscn",
+    "--kind",
+    "latest"
+  ],
+  "pid": 3613603,
+  "started_at": "2026-11-06T19:20:34+08:00"
+}

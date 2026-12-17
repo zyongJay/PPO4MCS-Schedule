@@ -1,0 +1,7 @@
+{
+  "completed_at": "2026-11-02T08:51:46+08:00",
+  "scenarios_per_variant": 20,
+  "first_layer_equal": true,
+  "original_matches_historical_metrics": true,
+  "weights_sources_checkpoints_dataset_references_unchanged": true
+}

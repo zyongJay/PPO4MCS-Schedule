@@ -1,0 +1,46 @@
+[
+  {
+    "entropy_coef": 0.1,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 640,
+    "best_validation_success_rate": 0.8701726626039071,
+    "best_validation_net_profit": 8205.271866145882,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.1"
+  },
+  {
+    "entropy_coef": 0.05,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 240,
+    "best_validation_success_rate": 0.8664449310902111,
+    "best_validation_net_profit": 8164.834083636224,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.05"
+  },
+  {
+    "entropy_coef": 0.005,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 400,
+    "best_validation_success_rate": 0.8714400864552236,
+    "best_validation_net_profit": 8205.65251172527,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.005"
+  },
+  {
+    "entropy_coef": 0.001,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0005,
+    "status": "completed",
+    "episode": 1500,
+    "best_episode": 240,
+    "best_validation_success_rate": 0.8685373364234248,
+    "best_validation_net_profit": 8166.180842889717,
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.001"
+  }
+]

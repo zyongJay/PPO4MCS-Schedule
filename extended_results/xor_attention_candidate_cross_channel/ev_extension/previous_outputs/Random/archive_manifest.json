@@ -1,0 +1,23 @@
+{
+  "archived_at": "2026-11-02T14:14:31+08:00",
+  "original": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/Random",
+  "sha256": {
+    "combined_summary.csv": "6f8a9bb27428cc82f4ce1877bf990837c2559870f7ccd7fb673f552f8300e2d8",
+    "combined_summary.json": "69e93ca7342d16ad063a20c85d845faff4b74946a70e41e86c5c0c2b7f6297c2",
+    "REPORT.md": "263f1a071ff95b16b36c243c1fdd5b0420d09a863d3926d47ff8517626282dd6",
+    "completed.json": "7ac0cee7f2f1d9689646a92f75964d0fdfd50f2edc385c984398ca088dd415b9",
+    "plots_manifest.json": "cf83b6bb1807a87b9020b4a452d005952aeacd3a8b62dc3b10c086ba18ed6f19",
+    "fcs_idle_time_vs_evs.svg": "27bc4f5fa24cfde80a6d189304fa85bd8a5226ec18945fe1da57e8ff125c4fea",
+    "fcs_idle_time_vs_evs.png": "428d5620a8c450b11a7b7dbdb2fa3e17618d348f290edad3a408badefd0f7d08",
+    "mcs_cost_vs_evs.png": "7b4d6488361d429dd9a569611fae62629308ad8062e95a1c6b792799e4be6d04",
+    "fcs_mcs_net_profit_vs_evs.png": "90a38c92b0a0e251f7660e044e00cf27a714fea2ab621a6863cced8b6133b607",
+    "mcs_idle_time_vs_evs.svg": "11d5facfcbc8e5a065efc34b256972eb885edcb7738a842f7629096d72635dea",
+    "ev_waiting_time_vs_evs.png": "4c7e310fd066e009dfb28e963737f5662aab0dbb42274181dda42f0d30b878f0",
+    "ev_waiting_time_vs_evs.svg": "b71d7827f5114592b829b94ccc3d913d34490ada3686d890b8bea5e9dce8cf80",
+    "mcs_cost_vs_evs.svg": "9b7dba9255d842f35e864c7f12ec0071cadf0baf7bf32232926e871c5215f4c4",
+    "mcs_idle_time_vs_evs.png": "76f2fbe58f51241bb13d1673be3eba198a508f06364a9a006628f276e3d011db",
+    "success_rate_vs_evs.svg": "49fcef972b2e9f62e32264fe6f9f74e26876e20e2c2dd2c5f0164833c0ab63f7",
+    "success_rate_vs_evs.png": "ac02d4961abe398a8c708a6364a6d550492592d008607d9aef9cbe95257569dc",
+    "fcs_mcs_net_profit_vs_evs.svg": "e02d97dd9a32d1ea01eeac302972409ad294ce64efe17739e2be5a19241f2ed2"
+  }
+}

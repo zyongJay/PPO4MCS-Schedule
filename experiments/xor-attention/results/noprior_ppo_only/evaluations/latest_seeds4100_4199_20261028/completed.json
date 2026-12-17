@@ -1,0 +1,12 @@
+{
+  "scenarios": 100,
+  "checkpoint_episode": 1500,
+  "checkpoint_kinds": [
+    "latest",
+    "best"
+  ],
+  "identical_best_latest_weights": true,
+  "initial_worlds_paired": true,
+  "initial_graphs_paired_with_noprior_attention": true,
+  "completed_at": "2026-10-28T12:49:29+08:00"
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-05",
+  "scope": "Restore accepted constructor EV energy and own route on reset; shared World and independent MFCSCN physics",
+  "files": [
+    {
+      "path": "demo/world.py",
+      "before_sha256": "46516223e6b6f7064a6decba31989a44b864bb307030c4234372693f8f06e1b4",
+      "after_sha256": "0130454503d6dfb88da8a95a23a1379b899c9ccedc431df0f5972f782ee2aa0b"
+    },
+    {
+      "path": "demo/core.py",
+      "before_sha256": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+      "after_sha256": "7786bfacbab127d535b8ce64d9ac80ed899083dd9ac69ad0acecdd2c504b1e04"
+    },
+    {
+      "path": "demo/test_verify_world_reset.py",
+      "before_sha256": "691e2947ca1350ca692a972f91cdc17c3bbda3830630a30e6be746b8c2ed0d38",
+      "after_sha256": "80b99d3bfbb47fada2685040c51a6331e00d9ea9e1ecd9680595b849de378836"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/environment/physics/world.py",
+      "before_sha256": "7af9bf3a21948a46d0f9ce159af053d57e42aeb73fae65c2d813ca635d3e63b0",
+      "after_sha256": "bbcafef104a26dd5783f9d19bd8d8577a9832f9c71f23fb8ab4576ed23f7ec90"
+    },
+    {
+      "path": "experiments/baselines/mfcscn/environment/physics/core.py",
+      "before_sha256": "f2a1889d146b9360b1b1087fb7c630d48b961f7cc74673173aa6733e86fae6aa",
+      "after_sha256": "f7a7babf6fcab644a6e67ce7bb77e3a2015a862803d9e1b60fbea6b88e3209f5"
+    }
+  ],
+  "call_sites": "Remaining reset calls retained; previously commented demo.environment and lo_env calls remain commented",
+  "matching_formula_changed": false,
+  "historical_results_or_checkpoints_modified": false,
+  "legacy_reset_energy_interventions": "No longer change EV energy; must be adapted before new sensitivity runs"
+}

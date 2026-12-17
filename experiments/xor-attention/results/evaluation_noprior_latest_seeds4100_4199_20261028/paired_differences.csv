@@ -1,0 +1,17 @@
+contrast,metric,mean,low,high
+geometry-utility,charge_success_rate,0.007493227531074702,0.004183942659929922,0.010804026601959511
+geometry-utility,total_ev_charging_net_profit,-15.441209583862538,-55.56039083640625,25.143473318550345
+geometry-utility,avg_ev_charging_delay_min,-0.1339594916610597,-0.22797312553839746,-0.03879160857973014
+geometry-utility,avg_mcs_idle_time_min,-22.675,-26.76,-18.675
+geometry-utility,avg_fcs_idle_time_min,2.2,-2.45,6.76
+geometry-utility,mcs_cost,26.969032143855255,21.530862235697327,32.545081231174315
+geometry-utility,mcs_ev_charging_profit,193.21307476760774,158.66826997709083,228.6003624937179
+geometry-utility,fcs_ev_charging_profit,-182.66931063243456,-238.46692318489067,-126.03602738524346
+geometry-utility,mcs_nonservice_movement_cost,25.98497371903563,20.55768414701488,31.509639816766914
+geometry-utility,success_count,2.1,1.17,3.03
+geometry-utility,failure_count,-2.1,-3.03,-1.17
+geometry-utility,no_outcome_count,0.0,0.0,0.0
+geometry-utility,mcs_success_count,7.44,6.03,8.87
+geometry-utility,fcs_success_count,-5.34,-6.79,-3.88
+geometry-utility,active_unresolved_count,0.0,0.0,0.0
+geometry-utility,normal_ev_count,0.0,0.0,0.0

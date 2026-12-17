@@ -1,0 +1,35 @@
+VALIDATED (30, 16)
+VALIDATED (50, 8)
+FINISHED (30, 8)
+FINISHED (40, 16)
+FINISHED (30, 10)
+FINISHED (30, 12)
+FINISHED (30, 14)
+FINISHED (30, 16)
+FINISHED (35, 10)
+FINISHED (35, 8)
+FINISHED (35, 14)
+FINISHED (35, 12)
+FINISHED (35, 16)
+FINISHED (40, 8)
+FINISHED (40, 10)
+FINISHED (40, 12)
+FINISHED (40, 14)
+FINISHED (45, 8)
+FINISHED (45, 10)
+FINISHED (45, 12)
+FINISHED (45, 14)
+FINISHED (45, 16)
+FINISHED (50, 8)
+FINISHED (50, 10)
+FINISHED (50, 12)
+FINISHED (50, 14)
+FINISHED (50, 16)
+PLOT_COMPLETE avg_mcs_charging_revenue_vs_mean_electricity
+PLOT_COMPLETE success_rate_vs_mean_electricity
+PLOT_COMPLETE fcs_mcs_net_profit_vs_mean_electricity
+PLOT_COMPLETE ev_waiting_time_vs_mean_electricity
+PLOT_COMPLETE mcs_idle_time_vs_mean_electricity
+PLOT_COMPLETE fcs_idle_time_vs_mean_electricity
+PLOT_COMPLETE mcs_cost_vs_mean_electricity
+ALL_EV_ENERGY_SENSITIVITY_TESTS_COMPLETE

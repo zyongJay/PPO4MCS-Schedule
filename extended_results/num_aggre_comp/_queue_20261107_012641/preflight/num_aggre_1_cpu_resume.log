@@ -1,0 +1,6 @@
+DEPTH_TRAINING {"num_aggre": 1, "device": "cpu", "smoke": true, "resume": true, "episodes": 3, "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/startup_cpu/num_aggre_1"}
+START {"first_episode": 3, "target": 3, "device": "cpu", "model": "xor_attention_candidate_cross_channel", "auxiliary": "none"}
+VALIDATION {"local_return_per_mcs": 0.11650197619767219, "charge_success_rate": 0.631578947368421, "total_ev_charging_net_profit": 500.3587623869765, "avg_ev_charging_delay_min": 9.210526315789474, "mcs_success_events": 7.0, "fcs_success_events": 1.0, "indirect_fcs_credit_events": 0.0, "episode": 3, "scenario_count": 1}
+UPDATE {"episode": 3, "reward": 0.35474215687355903, "success": 0.65, "replay_error": 2.384185791015625e-07, "gpu_reserved_mib": 0.0}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/startup_cpu/num_aggre_1
+PREFLIGHT_PASSED 1 cpu_resume

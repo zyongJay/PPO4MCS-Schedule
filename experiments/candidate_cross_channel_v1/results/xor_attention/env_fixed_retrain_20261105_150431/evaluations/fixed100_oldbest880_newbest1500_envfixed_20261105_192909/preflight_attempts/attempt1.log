@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/xorsgat_env_fixed_retrain_20261105/fixed100_evaluation/evaluate.py", line 330, in <module>
+    try:main()
+        ^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/xorsgat_env_fixed_retrain_20261105/fixed100_evaluation/evaluate.py", line 301, in main
+    prepare();initialize_worker()
+    ^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/xorsgat_env_fixed_retrain_20261105/fixed100_evaluation/evaluate.py", line 102, in prepare
+    sources[str(p.relative_to(ROOT))]=sha(p)
+                                      ^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/xorsgat_env_fixed_retrain_20261105/fixed100_evaluation/evaluate.py", line 41, in sha
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/srv/AI_projects/zyongjay/PPO_v10/_ops.py'

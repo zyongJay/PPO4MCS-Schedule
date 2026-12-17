@@ -1,0 +1,13 @@
+{
+  "unit": "ppo-nodeonly-1500-20261022.service",
+  "main_pid": 664733,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "target_episodes": 1500,
+  "confirmed_checkpoint_episode": 24,
+  "confirmed_update": 3,
+  "seed": 42,
+  "formal_from_scratch": true,
+  "checkpoint_and_source_verified": true,
+  "reference_source_files_unchanged": 183
+}

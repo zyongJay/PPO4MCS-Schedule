@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "checked_at": "2026-11-06T17:27:42+08:00",
+  "key": "sa_madrl_m_optimized",
+  "device": "cuda",
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_startup_gpu_20261105_234449",
+  "episodes": 2,
+  "steps_per_episode": 16,
+  "actual_optimizer_update": true,
+  "checkpoint_saved_and_loaded": true,
+  "model_identity_verified": true,
+  "source_hashes_verified": true,
+  "initial_energy_and_tracks_preserved": true,
+  "world_checks": [
+    {
+      "event": "init",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 42,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 43,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 43,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "init",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    },
+    {
+      "event": "reset",
+      "seed": 4000,
+      "ev_count": 300,
+      "mismatches": 0
+    }
+  ],
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "-m",
+    "experiments.baselines.sa_madrl_m_optimized.train",
+    "--device",
+    "cuda",
+    "--output-dir",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/env_fixed_startup_gpu_20261105_234449",
+    "--episodes",
+    "2",
+    "--seed",
+    "42",
+    "--max-steps",
+    "16",
+    "--episodes-per-update",
+    "1",
+    "--learning-rate",
+    "0.001",
+    "--gamma",
+    "0.99",
+    "--replay-capacity",
+    "128",
+    "--warmup",
+    "8",
+    "--batch-size",
+    "8",
+    "--microbatch",
+    "4",
+    "--gradient-steps",
+    "2",
+    "--target-tau",
+    "0.005",
+    "--epsilon-start",
+    "1.0",
+    "--epsilon-end",
+    "0.05",
+    "--epsilon-steps",
+    "50000",
+    "--max-grad-norm",
+    "0.5",
+    "--distance-floor-km",
+    "0.001",
+    "--eval-every",
+    "1",
+    "--eval-seed",
+    "4000",
+    "--eval-count",
+    "1",
+    "--checkpoint-every",
+    "1",
+    "--torch-threads",
+    "1"
+  ],
+  "smoke_weights_reused": false
+}

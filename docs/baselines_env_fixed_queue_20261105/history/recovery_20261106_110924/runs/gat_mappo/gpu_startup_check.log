@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py", line 58, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py", line 33, in main
+    cmd=command(j,mode='startup',device=a.device,forecaster=a.forecaster)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/common.py", line 37, in command
+    output=job['output'] if mode=='formal' else job[device+'_output']
+                                                ~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'cuda_output'

@@ -1,0 +1,14 @@
+test_actor_only_inference_matches_training_and_saves_correct_schema (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_actor_only_inference_matches_training_and_saves_correct_schema) ... ok
+test_config_protocol_and_hyperparameters_match_xorsgcn_reference (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_config_protocol_and_hyperparameters_match_xorsgcn_reference) ... ok
+test_cpu_entrypoint_exact_resume_and_formal_evaluation_guard (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_cpu_entrypoint_exact_resume_and_formal_evaluation_guard) ... ok
+test_encoder_is_exact_gat_d3qn_and_mappo_functions_are_inherited (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_encoder_is_exact_gat_d3qn_and_mappo_functions_are_inherited) ... ok
+test_full_200step_observations_physics_and_local_ledger_match_noprior (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_full_200step_observations_physics_and_local_ledger_match_noprior) ... GAT_MAPPO_PARITY seed42 steps200 decisions=1332
+ok
+test_ppo_gradients_update_both_gat_encoders_and_existing_heads (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_ppo_gradients_update_both_gat_encoders_and_existing_heads) ... ok
+test_serve_gae_delayed_credits_and_terminal_boundaries (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_serve_gae_delayed_credits_and_terminal_boundaries) ... ok
+test_task_head_shapes_and_outputs_equal_reference_with_same_embeddings (experiments.baselines.gat-mappo.test_gat_mappo.GATMAPPOTests.test_task_head_shapes_and_outputs_equal_reference_with_same_embeddings) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 24.304s
+
+OK

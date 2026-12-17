@@ -1,0 +1,13 @@
+test_actor_only_full200_matches_training_without_reward_critic (experiments.baselines.mfcscn.tests.test_mfcscn.ForecastMAPPOTests.test_actor_only_full200_matches_training_without_reward_critic) ... ok
+test_checkpoint_resume_log_recovery_bit_exact_and_actor_loading (experiments.baselines.mfcscn.tests.test_mfcscn.ForecastMAPPOTests.test_checkpoint_resume_log_recovery_bit_exact_and_actor_loading) ... ok
+test_frozen_semantics_slot_types_history_and_causal_scoring (experiments.baselines.mfcscn.tests.test_mfcscn.ForecastMAPPOTests.test_frozen_semantics_slot_types_history_and_causal_scoring) ... ok
+test_full200_actions_physics_credits_and_primitive_features_match_reference (experiments.baselines.mfcscn.tests.test_mfcscn.ForecastMAPPOTests.test_full200_actions_physics_credits_and_primitive_features_match_reference) ... PARITY200 decisions= 1270
+ok
+test_heads_forecast_gradient_padding_and_no_auxiliary (experiments.baselines.mfcscn.tests.test_mfcscn.ForecastMAPPOTests.test_heads_forecast_gradient_padding_and_no_auxiliary) ... ok
+test_protected_seeds_auxiliary_and_formal_defaults (experiments.baselines.mfcscn.tests.test_mfcscn.ForecastMAPPOTests.test_protected_seeds_auxiliary_and_formal_defaults) ... ok
+test_formal_dry_run_has_no_collection_or_predictor_fit (experiments.baselines.mfcscn.tests.test_pipeline.PipelineTests.test_formal_dry_run_has_no_collection_or_predictor_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 17.584s
+
+OK

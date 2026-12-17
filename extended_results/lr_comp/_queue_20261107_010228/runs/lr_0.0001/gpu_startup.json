@@ -1,0 +1,20 @@
+{
+  "stage": "gpu_startup",
+  "lr": 0.0001,
+  "pid": 23899,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/run_training.py",
+    "--lr",
+    "0.0001",
+    "--device",
+    "cuda",
+    "--smoke"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/runs/lr_0.0001/gpu_startup.log",
+  "started_at": "2026-11-07T01:11:42+08:00",
+  "returncode": 0,
+  "finished_at": "2026-11-07T01:11:49+08:00"
+}

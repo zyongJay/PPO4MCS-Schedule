@@ -1,0 +1,45 @@
+{
+  "started_at": "2026-11-07T01:11:42+08:00",
+  "unit": "ppo-xorsgat-shared-lr-serial-20261107-011142.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-xorsgat-shared-lr-serial-20261107-011142",
+    "--property=Type=exec",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/queue.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=CUDA_VISIBLE_DEVICES=0",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/run_queue.py"
+  ],
+  "state": {
+    "MainPID": "23897",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "concurrency": 1,
+  "device": "cuda",
+  "lr_order": [
+    0.0001,
+    0.001,
+    0.005
+  ],
+  "actor_critic_shared_lr": true,
+  "episodes_per_run": 1500,
+  "fresh_initialization": true,
+  "results_root": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp",
+  "control": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228",
+  "wait_for_external_gpu_processes": false,
+  "live_metric_monitoring": false,
+  "automatic_fixed100_evaluation": false,
+  "gpu_before_launch": "index, name, memory.used [MiB], memory.total [MiB], utilization.gpu [%]\n0, NVIDIA GeForce RTX 4090, 284 MiB, 24564 MiB, 0 %\n"
+}

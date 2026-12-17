@@ -1,0 +1,6 @@
+{
+  "stopped_at": "2026-10-27T20:49:52+08:00",
+  "episode": 2,
+  "pending_transitions": 16,
+  "reason": "explicit acceptance/interruption boundary"
+}

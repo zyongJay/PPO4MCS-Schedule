@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-11-11T17:09:14+08:00",
+  "phase": "completed",
+  "total_new_cells": 17,
+  "completed_new_cells": 17,
+  "saved_scenarios": 1700,
+  "total_new_scenarios": 1700,
+  "preflight_cells": 17,
+  "scenes_by_cell": {
+    "ev300_mcs10_mean25_std16_wait20_low5": 100,
+    "ev300_mcs10_mean25_std16_wait20_low10": 100,
+    "ev300_mcs10_mean25_std16_wait20_low15": 100,
+    "ev300_mcs10_mean25_std16_wait20_low20": 100,
+    "ev300_mcs10_mean30_std16_wait20_low20": 100,
+    "ev300_mcs10_mean35_std16_wait20_low20": 100,
+    "ev300_mcs10_mean40_std16_wait20_low20": 100,
+    "ev300_mcs10_mean45_std16_wait20_low20": 100,
+    "ev300_mcs10_mean50_std16_wait20_low20": 100,
+    "ev300_mcs10_mean55_std16_wait20_low5": 100,
+    "ev300_mcs10_mean55_std16_wait20_low10": 100,
+    "ev300_mcs10_mean55_std16_wait20_low15": 100,
+    "ev300_mcs10_mean55_std16_wait20_low20": 100,
+    "ev300_mcs10_mean60_std16_wait20_low5": 100,
+    "ev300_mcs10_mean60_std16_wait20_low10": 100,
+    "ev300_mcs10_mean60_std16_wait20_low15": 100,
+    "ev300_mcs10_mean60_std16_wait20_low20": 100
+  },
+  "errors": {}
+}

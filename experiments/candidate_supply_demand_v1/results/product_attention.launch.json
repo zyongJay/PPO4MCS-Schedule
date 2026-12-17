@@ -1,0 +1,43 @@
+{
+  "unit": "ppo-candidate-sd-product-1500-20261101-211204.service",
+  "pid": 3478710,
+  "started_at": "2026-11-01T21:12:04.834243+08:00",
+  "status": {
+    "MainPID": "3478710",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running",
+    "InvocationID": "60de4ac968ce4908b6ea0aa58a85ac8f"
+  },
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-candidate-sd-product-1500-20261101-211204",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/product_attention.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/product_attention/train.py",
+    "--device",
+    "cuda",
+    "--episodes",
+    "1500"
+  ],
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/product_attention",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/product_attention.stdout.log",
+  "model": "product_attention_candidate_supply_demand",
+  "episodes": 1500,
+  "seed": 42,
+  "reward": "local_outcome_v1",
+  "auxiliary_objective": "none",
+  "routing_rule": "sgcn_sign_product",
+  "fresh_initialization": true,
+  "temporary_benchmark_weights_reused": false,
+  "gpu_before_launch": "NVIDIA GeForce RTX 4090, 24564 MiB, 6370 MiB, 100 %",
+  "automatic_followup": false,
+  "automatic_fixed_scene_test": false
+}

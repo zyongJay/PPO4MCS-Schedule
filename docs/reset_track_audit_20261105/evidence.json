@@ -1,0 +1,246 @@
+{
+  "seeds": [
+    42,
+    4100,
+    4199
+  ],
+  "world_reproductions": [
+    {
+      "world": "demo.World",
+      "seed": 42,
+      "ev_count": 300,
+      "init_position_track_mismatch_count": 0,
+      "init_reset_csv_row_mismatch_count": 295,
+      "reset_position_track_mismatch_count": 295,
+      "mean_reset_gap_km": 9.38446528920686,
+      "max_reset_gap_km": 28.670862642714724,
+      "track_destination_and_total_distance_unchanged": true
+    },
+    {
+      "world": "demo.World",
+      "seed": 4100,
+      "ev_count": 300,
+      "init_position_track_mismatch_count": 0,
+      "init_reset_csv_row_mismatch_count": 299,
+      "reset_position_track_mismatch_count": 299,
+      "mean_reset_gap_km": 9.715289990090122,
+      "max_reset_gap_km": 36.77295782278079,
+      "track_destination_and_total_distance_unchanged": true
+    },
+    {
+      "world": "demo.World",
+      "seed": 4199,
+      "ev_count": 300,
+      "init_position_track_mismatch_count": 0,
+      "init_reset_csv_row_mismatch_count": 296,
+      "reset_position_track_mismatch_count": 296,
+      "mean_reset_gap_km": 9.661273090220325,
+      "max_reset_gap_km": 42.06242037364944,
+      "track_destination_and_total_distance_unchanged": true
+    },
+    {
+      "world": "MFCSCN.physics.World",
+      "seed": 42,
+      "ev_count": 300,
+      "init_position_track_mismatch_count": 0,
+      "init_reset_csv_row_mismatch_count": 295,
+      "reset_position_track_mismatch_count": 295,
+      "mean_reset_gap_km": 9.38446528920686,
+      "max_reset_gap_km": 28.670862642714724,
+      "track_destination_and_total_distance_unchanged": true
+    },
+    {
+      "world": "MFCSCN.physics.World",
+      "seed": 4100,
+      "ev_count": 300,
+      "init_position_track_mismatch_count": 0,
+      "init_reset_csv_row_mismatch_count": 299,
+      "reset_position_track_mismatch_count": 299,
+      "mean_reset_gap_km": 9.715289990090122,
+      "max_reset_gap_km": 36.77295782278079,
+      "track_destination_and_total_distance_unchanged": true
+    },
+    {
+      "world": "MFCSCN.physics.World",
+      "seed": 4199,
+      "ev_count": 300,
+      "init_position_track_mismatch_count": 0,
+      "init_reset_csv_row_mismatch_count": 296,
+      "reset_position_track_mismatch_count": 296,
+      "mean_reset_gap_km": 9.661273090220325,
+      "max_reset_gap_km": 42.06242037364944,
+      "track_destination_and_total_distance_unchanged": true
+    }
+  ],
+  "current_cross_channel_training_engine": {
+    "cross_channel_collect_module": "po_rollout",
+    "collector_engine_module": "lo_env",
+    "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+    "reset_position_track_mismatch_count": 295,
+    "matched_during_reset": 3
+  },
+  "current_demo_adapters": [
+    {
+      "module": "environment",
+      "cls": "MultiAgentEnv",
+      "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+      "mismatched_EV_count": 295
+    },
+    {
+      "module": "train_v11",
+      "cls": "V11MultiAgentEnv",
+      "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+      "mismatched_EV_count": 295
+    },
+    {
+      "module": "train_v12",
+      "cls": "V12MultiAgentEnv",
+      "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+      "mismatched_EV_count": 295
+    },
+    {
+      "module": "train_v13",
+      "cls": "V13MultiAgentEnv",
+      "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+      "mismatched_EV_count": 295
+    },
+    {
+      "module": "train_v14",
+      "cls": "V14MultiAgentEnv",
+      "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+      "mismatched_EV_count": 295
+    },
+    {
+      "module": "train_v15",
+      "cls": "V15MultiAgentEnv",
+      "world_source": "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py",
+      "mismatched_EV_count": 295
+    }
+  ],
+  "registered_training_sources": [
+    {
+      "model": "XORSGAT",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/config.json",
+      "source_sha256": {
+        "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+        "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+        "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506"
+      },
+      "all_selected_sources_match": true
+    },
+    {
+      "model": "gat-mappo",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/formal/config.json",
+      "source_sha256": {
+        "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+        "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+        "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506"
+      },
+      "all_selected_sources_match": true
+    },
+    {
+      "model": "handcrafted(4prior)",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal/config.json",
+      "source_sha256": {
+        "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+        "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+        "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506"
+      },
+      "all_selected_sources_match": true
+    },
+    {
+      "model": "MFCSCN",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/ppo/config.json",
+      "source_sha256": {
+        "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+        "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+        "experiments/baselines/mfcscn/environment/physics/core.py": "f2a1889d146b9360b1b1087fb7c630d48b961f7cc74673173aa6733e86fae6aa",
+        "experiments/baselines/mfcscn/environment/physics/matching.py": "25351f07bf73ba43e95bee3c818174115026cc5090b7f04572318103be9ce2fa",
+        "experiments/baselines/mfcscn/environment/physics/world.py": "7af9bf3a21948a46d0f9ce159af053d57e42aeb73fae65c2d813ca635d3e63b0",
+        "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506"
+      },
+      "all_selected_sources_match": true
+    },
+    {
+      "model": "sa-madrl-m",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/formal/config.json",
+      "source_sha256": {
+        "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+        "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+        "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506"
+      },
+      "all_selected_sources_match": true
+    },
+    {
+      "model": "gat-d3qn-original",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/formal/config.json",
+      "source_sha256": {
+        "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+        "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+        "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506"
+      },
+      "all_selected_sources_match": true
+    }
+  ],
+  "historical_git_evidence": [
+    {
+      "commit": "ef0052d",
+      "source_sha256": {
+        "world.py": "76a0fa430fed36f47d77fc3670ae767a0ed8be859a3c28336645e02725f628a6",
+        "core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "train.py": "1427d4e37cfcde138ffa81eeb8754797a41541dbbfd521823afbf9faf5d22ffe"
+      },
+      "init_filters_rows": true,
+      "reset_uses_unfiltered_prefix": true,
+      "reset_calls_EV_reset": true,
+      "training_calls_env_reset": true
+    },
+    {
+      "commit": "8ef562d",
+      "source_sha256": {
+        "world.py": "76a0fa430fed36f47d77fc3670ae767a0ed8be859a3c28336645e02725f628a6",
+        "core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+        "environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+        "train.py": "534821bffcc65ef689282747a737845312b4baca7c464eb27886f60e8f1b528e"
+      },
+      "init_filters_rows": true,
+      "reset_uses_unfiltered_prefix": true,
+      "reset_calls_EV_reset": true,
+      "training_calls_env_reset": true
+    }
+  ],
+  "saved_native100_detour": {
+    "scenes": 100,
+    "scenes_with_negative_legacy_detour": 3,
+    "negative_legacy_EV_matches": 3,
+    "legacy_scene_equal_mean_km": 1.9921050192513792,
+    "actual_position_scene_equal_mean_km": 1.8463102368045574,
+    "source": "extended_results/xor_attention_candidate_cross_channel/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv",
+    "source_sha256": "c7940403ee6f11ff4e9c7e81aff3bee1cc3c004f87c245da8edf0eed6f07f717"
+  },
+  "protected_inputs_sha256": {
+    "demo/world.py": "a0ccc89421e14286e1a96f8a771561f34a122cff6363ce0ae7144fe28657c0f9",
+    "demo/core.py": "72d2d83067c68f197802e57b96ed76aed18ee97acf505ec3f305649d78e21196",
+    "demo/matching.py": "eeeec2855d848c7617eea841df5ba50f052158d3f8983bf32f3be1c8c44e07e5",
+    "demo/environment.py": "17b02d6946b32ebb48e7d73f5a59653deeb1803a9aef548458c7078e9338d3f5",
+    "experiments/local_outcome_v1/lo_env.py": "aedba109218b033e877f079cc6dfb3c32a79e635324e9efe5d12e124f6d10506",
+    "experiments/baselines/mfcscn/environment/physics/world.py": "7af9bf3a21948a46d0f9ce159af053d57e42aeb73fae65c2d813ca635d3e63b0",
+    "data/track/20140803.csv": "382d95eb5f60472b6b28b2f87157dae53022beb3be2b93ca994d2a1d114b5657"
+  },
+  "protected_inputs_unchanged": true,
+  "no_training_or_policy_rollout": true,
+  "historical_limit": "v10-v15 result configs do not save exact source hashes; Git confirms the defect in both era snapshots, not a byte-exact reconstruction of every historical run"
+}

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Dict, Iterable, List
 
 import numpy as np
@@ -386,6 +386,7 @@ class OpenLowServeOption:
     discounted_reward: float = 0.0
     reward_discount: float = 1.0
     duration_steps: int = 0
+    shared_state_id: int = -1
 
 
 @dataclass
@@ -431,6 +432,7 @@ class LowServeTransition:
     advantage: float = 0.0
     return_target: float = 0.0
     delayed_reward: float = 0.0
+    shared_state_id: int = -1
 
 
 class LowServeRolloutBuffer:
@@ -443,9 +445,25 @@ class LowServeRolloutBuffer:
     状态的真实 Low value bootstrap。
     """
 
-    def __init__(self, gamma: float = 0.99, gae_lambda: float = 0.95):
+    def __init__(
+        self,
+        gamma: float = 0.99,
+        gae_lambda: float = 0.95,
+        share_low_graph_snapshots: bool = False,
+        low_self_state_shared_prefix_dim: int = 0,
+    ):
         self.gamma = float(gamma)
         self.gae_lambda = float(gae_lambda)
+        self.share_low_graph_snapshots = bool(share_low_graph_snapshots)
+        self.low_self_state_shared_prefix_dim = int(
+            low_self_state_shared_prefix_dim
+        )
+        if self.share_low_graph_snapshots and (
+            self.low_self_state_shared_prefix_dim <= 0
+        ):
+            raise ValueError('共享图快照必须保留非空的本地状态前缀')
+        self._shared_state_suffixes: List[np.ndarray] = []
+        self._shared_state_index: Dict[bytes, int] = {}
         self.open_options: Dict[int, OpenLowServeOption] = {}
         self.open_decision_by_mcs: Dict[int, int] = {}
         self.pending_transition_by_mcs: Dict[int, LowServeTransition] = {}
@@ -453,6 +471,47 @@ class LowServeRolloutBuffer:
         self._transition_by_decision: Dict[int, LowServeTransition] = {}
         self._returns_ready = False
         self.delayed_event_count = 0
+
+    def _store_low_self_state(
+        self, low_self_state: np.ndarray
+    ) -> tuple[np.ndarray, int]:
+        state = np.asarray(low_self_state, dtype=np.float32)
+        if not self.share_low_graph_snapshots:
+            return state.copy(), -1
+        prefix_size = self.low_self_state_shared_prefix_dim
+        if state.ndim != 1 or state.size <= prefix_size:
+            raise ValueError('共享图快照的 Low self-state 尺寸不合法')
+        suffix = np.ascontiguousarray(state[prefix_size:])
+        key = suffix.tobytes()
+        shared_state_id = self._shared_state_index.get(key)
+        if shared_state_id is None:
+            shared_state_id = len(self._shared_state_suffixes)
+            self._shared_state_index[key] = shared_state_id
+            self._shared_state_suffixes.append(suffix.copy())
+        return state[:prefix_size].copy(), int(shared_state_id)
+
+    def _materialize_low_self_state(
+        self,
+        low_self_state: np.ndarray,
+        shared_state_id: int,
+    ) -> np.ndarray:
+        if shared_state_id < 0:
+            return low_self_state
+        return np.concatenate((
+            low_self_state,
+            self._shared_state_suffixes[int(shared_state_id)],
+        )).astype(np.float32, copy=False)
+
+    def self_states_for_transitions(
+        self, transitions: Iterable[LowServeTransition] | None = None
+    ) -> np.ndarray:
+        selected = self.transitions if transitions is None else list(transitions)
+        return np.stack([
+            self._materialize_low_self_state(
+                item.low_self_state, item.shared_state_id
+            )
+            for item in selected
+        ])
 
     def start_option(
         self,
@@ -534,11 +593,14 @@ class LowServeRolloutBuffer:
             return float(np.mean(column[quasi_indices]))
 
         self._returns_ready = False
+        stored_low_self_state, shared_state_id = self._store_low_self_state(
+            observation['low_self_state']
+        )
         self.open_options[decision_id] = OpenLowServeOption(
             decision_id=decision_id,
             serve_option_id=serve_option_id,
             mcs_id=mcs_id,
-            low_self_state=np.asarray(observation['low_self_state'], dtype=np.float32).copy(),
+            low_self_state=stored_low_self_state,
             low_candidates=low_candidates.copy(),
             low_mask=low_mask.copy(),
             low_action=low_action,
@@ -589,6 +651,7 @@ class LowServeRolloutBuffer:
             low_log_prob=float(action['low_log_prob']),
             global_state=np.asarray(global_state, dtype=np.float32).copy(),
             value=float(value),
+            shared_state_id=shared_state_id,
         )
         self.open_decision_by_mcs[mcs_id] = decision_id
 
@@ -717,6 +780,7 @@ class LowServeRolloutBuffer:
                     )
                 ),
                 bootstrap_resolved=bool(is_terminal or close_all),
+                shared_state_id=option.shared_state_id,
             )
             if (
                 close_all and truncated
@@ -840,8 +904,21 @@ class LowServeRolloutBuffer:
         for transition in other.transitions:
             if transition.decision_id in self._transition_by_decision:
                 raise RuntimeError('合并 Low rollout 时 decision_id 冲突')
-            self.transitions.append(transition)
-            self._transition_by_decision[transition.decision_id] = transition
+            full_state = other._materialize_low_self_state(
+                transition.low_self_state, transition.shared_state_id
+            )
+            stored_state, shared_state_id = self._store_low_self_state(
+                full_state
+            )
+            stored_transition = replace(
+                transition,
+                low_self_state=stored_state,
+                shared_state_id=shared_state_id,
+            )
+            self.transitions.append(stored_transition)
+            self._transition_by_decision[transition.decision_id] = (
+                stored_transition
+            )
         self.delayed_event_count += other.delayed_event_count
         self._returns_ready = True
 
@@ -852,7 +929,7 @@ class LowServeRolloutBuffer:
             self.compute_returns_and_advantages()
         arrays = {
             'decision_ids': np.asarray([x.decision_id for x in self.transitions]),
-            'low_self_states': np.stack([x.low_self_state for x in self.transitions]),
+            'low_self_states': self.self_states_for_transitions(),
             'low_candidates': np.stack([x.low_candidates for x in self.transitions]),
             'low_masks': np.stack([x.low_mask for x in self.transitions]),
             'low_actions': np.asarray([x.low_action for x in self.transitions]),

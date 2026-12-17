@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-08T17:48:48+08:00",
+  "case": {
+    "model": "MFCSCN",
+    "ev": 900,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": "26f669e2a976fe09db02170f1477684eb08891ac5ae808eda50a9dd7aaf0c73a",
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true
+}

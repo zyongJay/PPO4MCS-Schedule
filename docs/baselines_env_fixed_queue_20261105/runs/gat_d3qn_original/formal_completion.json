@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-06T21:39:50+08:00",
+  "episode": 1500,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449",
+  "selection": {
+    "max_success": 0.7915054422646705,
+    "selected_success": 0.7915054422646705,
+    "selected_profit": 7370.43518901701,
+    "selected_episode": 1040
+  },
+  "historical_files_preserved": true
+}

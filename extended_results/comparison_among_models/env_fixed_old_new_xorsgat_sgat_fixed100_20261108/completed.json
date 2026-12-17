@@ -1,0 +1,14 @@
+{
+  "completed_at": "2026-11-08T13:30:22+08:00",
+  "policies": 4,
+  "scenarios": 400,
+  "all_initial_states_paired": true,
+  "files_sha256": {
+    "manifest.json": "59a893db5452c6f01b1d02bad7dc574530c29ea158be0e073447791735ba406c",
+    "summary.csv": "67d3165b8a3b30d089b2e027049685bf90123eff9c245bc4dc8f2f1bcb59bbf3",
+    "scenarios.csv": "dc02a94e96f30046c52c6c4dcd0d49920a8fce25503e874885e35ceac8671f46",
+    "comparison_table.csv": "db82894f7e89bd80619a054d9c9ade3e21a11509dc63d5d4e0909937f028eb18",
+    "new_minus_old.csv": "996b7a9aad811ef733e11fb7a807de4077035ce0a4f4c0776eab47af86a3d5e0",
+    "REPORT.md": "5021a8d8c22185865efcbacb380cd153b556f4853c59dd93b5ee957abbc8cb6a"
+  }
+}

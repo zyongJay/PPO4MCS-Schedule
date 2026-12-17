@@ -1,0 +1,9 @@
+DEPTH_TRAINING {"num_aggre": 4, "device": "cpu", "smoke": true, "resume": false, "episodes": 2, "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/startup_cpu/num_aggre_4"}
+START {"first_episode": 1, "target": 2, "device": "cpu", "model": "xor_attention_candidate_cross_channel", "auxiliary": "none"}
+VALIDATION {"local_return_per_mcs": -0.2570013502073629, "charge_success_rate": 0.47368421052631576, "total_ev_charging_net_profit": 411.6860987775459, "avg_ev_charging_delay_min": 13.157894736842104, "mcs_success_events": 4.0, "fcs_success_events": 1.0, "indirect_fcs_credit_events": 0.0, "episode": 0, "scenario_count": 1}
+VALIDATION {"local_return_per_mcs": -0.2570013502073629, "charge_success_rate": 0.47368421052631576, "total_ev_charging_net_profit": 411.6860987775459, "avg_ev_charging_delay_min": 13.157894736842104, "mcs_success_events": 4.0, "fcs_success_events": 1.0, "indirect_fcs_credit_events": 0.0, "episode": 1, "scenario_count": 1}
+UPDATE {"episode": 1, "reward": 0.2706538306833967, "success": 0.7142857142857143, "replay_error": 0.0, "gpu_reserved_mib": 0.0}
+VALIDATION {"local_return_per_mcs": -0.2570013502073629, "charge_success_rate": 0.47368421052631576, "total_ev_charging_net_profit": 411.6860987775459, "avg_ev_charging_delay_min": 13.157894736842104, "mcs_success_events": 4.0, "fcs_success_events": 1.0, "indirect_fcs_credit_events": 0.0, "episode": 2, "scenario_count": 1}
+UPDATE {"episode": 2, "reward": 0.2560838461491792, "success": 0.6666666666666666, "replay_error": 0.0, "gpu_reserved_mib": 0.0}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/num_aggre_comp/_queue_20261107_012641/startup_cpu/num_aggre_4
+PREFLIGHT_PASSED 4 cpu

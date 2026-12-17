@@ -1,0 +1,16 @@
+series,x,num_mcs,num_ev,source_cell,checkpoint_episode,scenarios,mcs_cost,avg_mcs_movement_cost,avg_mcs_movement_cost_std_across_scenarios
+5,30,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean30_std16_wait20_low5,880,100,364.6556833912047,36.46556833912047,3.132038602450073
+10,30,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean30_std16_wait20_low10,880,100,340.8535566804528,34.08535566804528,3.4233347021662976
+15,30,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean30_std16_wait20_low15,880,100,324.13385476672653,32.41338547667265,3.975219565969736
+5,35,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean35_std16_wait20_low5,880,100,394.52957159103227,39.45295715910323,3.1336269579950176
+10,35,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean35_std16_wait20_low10,880,100,363.04289501894186,36.30428950189419,3.0997713314594124
+15,35,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean35_std16_wait20_low15,880,100,340.1686829524579,34.01686829524579,3.607901473820152
+5,40,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low5,880,100,428.73563621979815,42.87356362197981,3.321096891971258
+10,40,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10,880,100,395.58724454156584,39.55872445415658,3.264574029621862
+15,40,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low15,880,100,366.19485294078817,36.619485294078814,2.900848472544209
+5,45,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean45_std16_wait20_low5,880,100,468.25848590511833,46.82584859051183,3.275615983667308
+10,45,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean45_std16_wait20_low10,880,100,435.77604348812775,43.57760434881278,3.6006864304696
+15,45,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean45_std16_wait20_low15,880,100,402.23842372069385,40.223842372069385,3.161480823832159
+5,50,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean50_std16_wait20_low5,880,100,507.79849061124514,50.779849061124516,3.599370819453456
+10,50,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean50_std16_wait20_low10,880,100,475.912825909057,47.5912825909057,3.244202007940708
+15,50,10,300,xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean50_std16_wait20_low15,880,100,444.3227677171129,44.432276771711294,3.2002940349434232

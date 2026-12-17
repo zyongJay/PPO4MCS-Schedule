@@ -1,0 +1,162 @@
+{
+  "cleaned_at": "2026-11-04T12:39:16+08:00",
+  "archive_directory": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI",
+  "recoverable": true,
+  "moved_files": 19,
+  "moved_bytes": 3436511,
+  "moved": [
+    {
+      "file": "models_avg_mcs_charging_revenue_vs_evs.png",
+      "retained": "avg_mcs_charging_revenue_vs_evs.png",
+      "sha256": "2191c092c8c9706c0c4dd90425f610c7a27adc93b0c1d64786dba62836f3df8c",
+      "bytes": 344871,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_avg_mcs_charging_revenue_vs_evs.png"
+    },
+    {
+      "file": "models_avg_mcs_charging_revenue_vs_evs.svg",
+      "retained": "avg_mcs_charging_revenue_vs_evs.svg",
+      "sha256": "feb6d3d307c1f5a62b9018aed2d0bc189637300d91e20605504a3e3f5d4e6f20",
+      "bytes": 54162,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_avg_mcs_charging_revenue_vs_evs.svg"
+    },
+    {
+      "file": "models_ev_detour_distance_vs_evs.png",
+      "retained": "ev_detour_distance_vs_evs.png",
+      "sha256": "79823dafab19195f1dfc6036efb740679e108b9bae6f096dc87ae9e02933319d",
+      "bytes": 302871,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_ev_detour_distance_vs_evs.png"
+    },
+    {
+      "file": "models_ev_detour_distance_vs_evs.svg",
+      "retained": "ev_detour_distance_vs_evs.svg",
+      "sha256": "2bbf236affe7d6189cdb41924b0dc5796ea3e483afb202701091f79af70c4382",
+      "bytes": 54673,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_ev_detour_distance_vs_evs.svg"
+    },
+    {
+      "file": "models_ev_waiting_time_vs_evs.png",
+      "retained": "ev_waiting_time_vs_evs.png",
+      "sha256": "f27333092ab8c601ac19bd8954564d7276a5f33eb6e73831bc1324722f9fcec8",
+      "bytes": 324382,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_ev_waiting_time_vs_evs.png"
+    },
+    {
+      "file": "models_ev_waiting_time_vs_evs.svg",
+      "retained": "ev_waiting_time_vs_evs.svg",
+      "sha256": "230d2e9613dc9bce9a9cb3d7dddc4a6ac381ca5c01093231792ff3d5cd0118bb",
+      "bytes": 52990,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_ev_waiting_time_vs_evs.svg"
+    },
+    {
+      "file": "models_fcs_idle_time_vs_evs.png",
+      "retained": "fcs_idle_time_vs_evs.png",
+      "sha256": "31e4c41beb14991327f259576ba67d9e0d21db9d1639aec04c41ed0309334064",
+      "bytes": 346579,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_fcs_idle_time_vs_evs.png"
+    },
+    {
+      "file": "models_fcs_idle_time_vs_evs.svg",
+      "retained": "fcs_idle_time_vs_evs.svg",
+      "sha256": "41114781cfdd1a21a08ebd987e43a9b3747f875101f4dca68068a958207edf21",
+      "bytes": 52383,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_fcs_idle_time_vs_evs.svg"
+    },
+    {
+      "file": "models_fcs_mcs_net_profit_vs_evs.png",
+      "retained": "fcs_mcs_net_profit_vs_evs.png",
+      "sha256": "53d4d438ba44f56257fdce905d1919340c8bd6d9102c3a32803cb3b8498330c3",
+      "bytes": 345854,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_fcs_mcs_net_profit_vs_evs.png"
+    },
+    {
+      "file": "models_fcs_mcs_net_profit_vs_evs.svg",
+      "retained": "fcs_mcs_net_profit_vs_evs.svg",
+      "sha256": "4d234ab511049c59e65991ad17959a877d13e74c8bcc8df8d9404e9c29f077e1",
+      "bytes": 55964,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_fcs_mcs_net_profit_vs_evs.svg"
+    },
+    {
+      "file": "models_mcs_cost_vs_evs.png",
+      "retained": "mcs_cost_vs_evs.png",
+      "sha256": "2f21c1b7c027872b75818db78115422bb9e501ffa6fcaa2098be42bfd566baaf",
+      "bytes": 261157,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_mcs_cost_vs_evs.png"
+    },
+    {
+      "file": "models_mcs_cost_vs_evs.svg",
+      "retained": "mcs_cost_vs_evs.svg",
+      "sha256": "95077cc884c43a41c8acde82f4efbc7545dd323abb72599de3ab825f64e32b83",
+      "bytes": 52722,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_mcs_cost_vs_evs.svg"
+    },
+    {
+      "file": "models_mcs_cost_vs_evs_data.csv",
+      "retained": "mcs_cost_vs_evs_data.csv",
+      "sha256": "fc1be1c52d7e3de32bbe59371d20a1927465b3f1834abe7522aaa58eacf38fc2",
+      "bytes": 3339,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_mcs_cost_vs_evs_data.csv"
+    },
+    {
+      "file": "models_mcs_cost_vs_evs_scenarios.csv",
+      "retained": "mcs_cost_vs_evs_scenarios.csv",
+      "sha256": "fe5e0a478441b73597d4f19b002108663be18e966bf7fca5d694fd9cf0cdaba9",
+      "bytes": 309258,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_mcs_cost_vs_evs_scenarios.csv"
+    },
+    {
+      "file": "models_mcs_idle_time_vs_evs.png",
+      "retained": "mcs_idle_time_vs_evs.png",
+      "sha256": "b57738443551d22fbe6c26e07d2ebc2042f3d6bbf623acc7237e5d96b80e67e2",
+      "bytes": 358061,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_mcs_idle_time_vs_evs.png"
+    },
+    {
+      "file": "models_mcs_idle_time_vs_evs.svg",
+      "retained": "mcs_idle_time_vs_evs.svg",
+      "sha256": "b8e8abfe8afdd392a757840b5e4e46d128824ebaaec17ba8b328a19bfc9a7dbb",
+      "bytes": 53846,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_mcs_idle_time_vs_evs.svg"
+    },
+    {
+      "file": "models_plots_manifest.json",
+      "retained": "plots_manifest.json",
+      "sha256": "0dd60222cc4450e7fea48553421d3d9efb5e8182815efba92c18e7a57734e2de",
+      "bytes": 62928,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_plots_manifest.json"
+    },
+    {
+      "file": "models_success_rate_vs_evs.png",
+      "retained": "success_rate_vs_evs.png",
+      "sha256": "4591edc416ca734a539873b4b0ff6a422ff174b4c8a7e9142441c057e968e15b",
+      "bytes": 345471,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_success_rate_vs_evs.png"
+    },
+    {
+      "file": "models_success_rate_vs_evs.svg",
+      "retained": "success_rate_vs_evs.svg",
+      "sha256": "b6586c9214397d5fc50a7193c5a4457d6d368bd01e1111b9261be0cfc6fff104",
+      "bytes": 55000,
+      "archived_to": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_success_rate_vs_evs.svg"
+    }
+  ],
+  "retained_figures": 8,
+  "retained_formats": [
+    "png",
+    "svg"
+  ],
+  "distinct_full_tables_preserved": true,
+  "protected_original_cell_files": 196,
+  "original_cell_data_hash_manifest": "/srv/AI_projects/zyongjay/PPO_v10/.results_trash/comparison_among_models.e2nXvI/models_plots_manifest.json",
+  "original_cells_verified_unchanged": true,
+  "no_simulation_or_training": true,
+  "static_supplement_completed": {
+    "finished_at": "2026-11-04T12:37:47+08:00",
+    "completed_cells": 7,
+    "total_cells": 7,
+    "all8_metrics": true,
+    "comparison_plots_updated": true,
+    "errors": {},
+    "original_data_unchanged": true,
+    "no_training": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/gat_d3qn_original_env_fixed_fixed100_20261107/evaluate.py",
+    "--key",
+    "gat_d3qn_original",
+    "--kind",
+    "best"
+  ],
+  "pid": 4103108,
+  "started_at": "2026-11-07T00:12:55+08:00"
+}

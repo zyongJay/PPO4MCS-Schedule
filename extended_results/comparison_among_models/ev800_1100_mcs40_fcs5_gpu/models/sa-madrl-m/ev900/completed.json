@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-08T18:01:26+08:00",
+  "case": {
+    "model": "sa-madrl-m",
+    "ev": 900,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": "0f91daf90b86e0dfae1156bf557ad22f6d72e9c1af2f049102995854bcb9b414",
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true
+}

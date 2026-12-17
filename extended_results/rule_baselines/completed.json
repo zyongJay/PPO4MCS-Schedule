@@ -1,0 +1,15 @@
+{
+  "completed_at": "2026-11-02T12:15:15+08:00",
+  "policies": [
+    "Static",
+    "Random"
+  ],
+  "cells": 50,
+  "scenarios": 5000,
+  "all_initial_states_paired_to_RL": true,
+  "reference_results_unchanged": true,
+  "image_formats": [
+    "png",
+    "svg"
+  ]
+}

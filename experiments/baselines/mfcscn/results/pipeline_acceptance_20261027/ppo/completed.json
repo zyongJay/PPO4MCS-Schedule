@@ -1,0 +1,8 @@
+{
+  "completed_at": "2026-10-27T21:13:30+08:00",
+  "recovered_final_checkpoint": true,
+  "episodes": 3,
+  "environment_steps": 120,
+  "updates": 2,
+  "latest_sha256": "20a998d76fa6c4a71192933db34669cc95318f85103e76dff65a3081b35c8d1f"
+}

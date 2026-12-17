@@ -1,0 +1,128 @@
+{
+  "Original environment": {
+    "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention",
+    "completed": {
+      "episode": 1500,
+      "updates": 188,
+      "selection": {
+        "max_success": 0.861827440884288,
+        "selected_success": 0.861827440884288,
+        "selected_profit": 7974.308148364528,
+        "selected_episode": 880
+      },
+      "completed_at": "2026-11-02T13:39:29.776158+08:00"
+    },
+    "validation_best": {
+      "charge_success_rate": 0.861827440884288,
+      "total_ev_charging_net_profit": 7974.308148364528,
+      "local_return_per_mcs": 5.972658297784198,
+      "avg_ev_charging_delay_min": 5.73346900762255
+    },
+    "validation_latest": {
+      "charge_success_rate": 0.8612473752111853,
+      "total_ev_charging_net_profit": 7913.227877861059,
+      "local_return_per_mcs": 5.81200355909211,
+      "avg_ev_charging_delay_min": 5.756520096457544
+    },
+    "validation_initial": {
+      "charge_success_rate": 0.7290199090919556,
+      "total_ev_charging_net_profit": 7133.305240286519,
+      "local_return_per_mcs": 1.1357955086722626,
+      "avg_ev_charging_delay_min": 9.164365225066708
+    },
+    "best_scene_count_means": {
+      "initial_success_count": 3.6875,
+      "initial_failure_count": 0.0,
+      "success_count": 242.4375,
+      "failure_count": 38.8125,
+      "resolved_count": 281.25,
+      "no_outcome_count": 18.75
+    },
+    "last100_training": {
+      "charge_success_rate": 0.8518315582299794,
+      "total_ev_charging_net_profit": 7737.742932464974,
+      "local_return_per_mcs": 6.239316225468048,
+      "avg_ev_charging_delay_min": 6.083704401055745
+    },
+    "best_checkpoint_episode": 880,
+    "best_latest_weights_equal": false,
+    "numeric": {
+      "nonfinite_core_values": 0,
+      "max_replay_error": 1.71661376953125e-05,
+      "max_reward_reconcile_error": 1.4210854715202004e-14,
+      "max_margin_reconcile_error": 1.8189894035458565e-12,
+      "numeric_replay_guard_acceptances": 0
+    },
+    "input_files_sha256": {
+      "training_log.csv": "3d8df0986d99b750242ceaf28499ae84e0ddbaacb59c35ff9ab20c10ca5116a2",
+      "updates.csv": "4ff4911f88e9b7a1c4b79a1030ca2d62142b8c79ed49d8ebdc5b9225f5dc0e9b",
+      "validation.csv": "03bb3c5ac19c637d20825e2a3644324c7a5253e56be77fe95432d6efcd96a849",
+      "validation_scenarios.csv": "9cc7a539ba872e9f6c1caba0f583d6c88f922d4852abd11579e20a2fddeae125",
+      "completed.json": "e266035e578be368c779ed3553f1d02d0b7a8741153d0e4f582ef2e9a58c31c3",
+      "config.json": "e016eb24740f23658bd6fad3470ad40b99f42bd01f1255df4a031f218dcc69ef"
+    }
+  },
+  "Fixed environment": {
+    "directory": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/env_fixed_retrain_20261105_150431",
+    "completed": {
+      "episode": 1500,
+      "updates": 188,
+      "selection": {
+        "max_success": 0.8685345259739774,
+        "selected_success": 0.8685345259739774,
+        "selected_profit": 8176.8232990015495,
+        "selected_episode": 1500
+      },
+      "completed_at": "2026-11-05T17:27:53.190209+08:00"
+    },
+    "validation_best": {
+      "charge_success_rate": 0.8685345259739774,
+      "total_ev_charging_net_profit": 8176.823299001549,
+      "local_return_per_mcs": 6.5364940349518434,
+      "avg_ev_charging_delay_min": 5.883365015188585
+    },
+    "validation_latest": {
+      "charge_success_rate": 0.8685345259739774,
+      "total_ev_charging_net_profit": 8176.823299001549,
+      "local_return_per_mcs": 6.5364940349518434,
+      "avg_ev_charging_delay_min": 5.883365015188585
+    },
+    "validation_initial": {
+      "charge_success_rate": 0.727665811841111,
+      "total_ev_charging_net_profit": 7296.98120046718,
+      "local_return_per_mcs": 1.179294576472413,
+      "avg_ev_charging_delay_min": 9.180222128384695
+    },
+    "best_scene_count_means": {
+      "initial_success_count": 4.0,
+      "initial_failure_count": 2.75,
+      "success_count": 260.1875,
+      "failure_count": 39.375,
+      "resolved_count": 299.5625,
+      "no_outcome_count": 0.4375
+    },
+    "last100_training": {
+      "charge_success_rate": 0.8523524107996533,
+      "total_ev_charging_net_profit": 7988.284017488122,
+      "local_return_per_mcs": 6.694577102679436,
+      "avg_ev_charging_delay_min": 6.363881545660945
+    },
+    "best_checkpoint_episode": 1500,
+    "best_latest_weights_equal": true,
+    "numeric": {
+      "nonfinite_core_values": 0,
+      "max_replay_error": 2.288818359375e-05,
+      "max_reward_reconcile_error": 1.4210854715202004e-14,
+      "max_margin_reconcile_error": 3.637978807091713e-12,
+      "numeric_replay_guard_acceptances": 3
+    },
+    "input_files_sha256": {
+      "training_log.csv": "d305fee309e6920be5fd53da711d23e63704856fcc7dc81ac9e22463c3ba815c",
+      "updates.csv": "accbde70e00783fb505a5b782de09b3d6f2024a6d1162af0b0770c7e3c81067f",
+      "validation.csv": "3718687fc674e6bd34e0b83a088ad52ddf78cec134fdb0416190b6268a36a490",
+      "validation_scenarios.csv": "9cea7947b986f73d69c734656c9f20b0c83d06b6e429f7254e662a0981beb8b8",
+      "completed.json": "09e33c5fb7eebfedbf2b85e939a768f78367de45dbab1cfe027b1894cc933464",
+      "config.json": "c28c57ceb5948c47b802f35de1edea3681bed75b76b2569063cb178441aff48d"
+    }
+  }
+}

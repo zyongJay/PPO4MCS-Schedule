@@ -1,0 +1,7 @@
+{
+  "verified_at": "2026-11-06T11:20:59+08:00",
+  "report": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/preflight/gat_mappo_cuda.json",
+  "report_sha256": "a80c61812c7e607dd8a54b2e87356e3573293e8c83270cd8b4b076a4195b3715",
+  "passed": true,
+  "smoke_weights_reused": false
+}

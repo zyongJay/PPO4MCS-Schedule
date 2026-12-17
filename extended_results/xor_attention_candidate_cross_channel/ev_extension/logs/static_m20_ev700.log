@@ -1,0 +1,12 @@
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 1, "total": 100, "success": 0.6814701378254211}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 10, "total": 100, "success": 0.6468797564687976}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 20, "total": 100, "success": 0.5707762557077626}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 30, "total": 100, "success": 0.5811023622047244}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 40, "total": 100, "success": 0.6636085626911316}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 50, "total": 100, "success": 0.7387944358578052}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 60, "total": 100, "success": 0.6509863429438544}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 70, "total": 100, "success": 0.6024653312788906}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 80, "total": 100, "success": 0.6676829268292683}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 90, "total": 100, "success": 0.6779661016949152}
+{"policy": "static", "mcs": 20, "evs": 700, "complete": 100, "total": 100, "success": 0.7145015105740181}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/Static/result_5_20_700

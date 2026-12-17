@@ -1,0 +1,38 @@
+{
+  "completed_at": "2026-11-05T14:25:07+08:00",
+  "protocol_groups": [
+    "A_historical",
+    "B_corrected_reset",
+    "C_current_no_reset"
+  ],
+  "seeds": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104
+  ],
+  "scenes_per_group": 5,
+  "control_steps_per_scene": 200,
+  "total_new_control_runs": 5,
+  "actor_and_checkpoint_unchanged": true,
+  "input_data_unchanged": true,
+  "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+  "input_sha256": {
+    "extended_results/xor_attention_candidate_cross_channel/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c7940403ee6f11ff4e9c7e81aff3bee1cc3c004f87c245da8edf0eed6f07f717",
+    "extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/results/scenarios.csv": "16ddc70874cafda36cbdb61c72aea15793bbf42bdf081c4f0cd91fcfd8aecbac",
+    "extended_results/xor_attention_candidate_cross_channel/reset_fixed_checkpoint_probe_20261105/results/matching_events.csv": "2f60eebe1b9f48562ec66dd3a60508529394854e78c68c12002e889266c95d1f"
+  },
+  "historical_initial_energy_statistics_reproduced": true,
+  "mcs_revenue_derivation": "sum MCS booked_charge_kwh * CHARGE_PRICE / 10",
+  "charge_price": 1.6,
+  "evaluator_sha256": "ed16a99123312d58b3d213ac4284d28fd76b6680c22e035700799ab345930edb",
+  "interpretation": "Sequential paired comparisons: B-A retains reset energy sampling; C-B skips it after route correction. Small-sample environment-protocol effects, not retrained-model gains.",
+  "files_sha256": {
+    "reset_only_matching_events.csv": "8a26ca10f8fbcedc40437ce67c0abc07e3d9bb2cd0d111954ff0628d0f64a842",
+    "paired_metric_changes.csv": "8edba953f5777f15c00c3ebfedc9af587f69a3a211243f1e3a7365e601180c07",
+    "reset_only_scenarios.csv": "ec381a6e4c325339b586d975f520bef2b67eb0f4af004ce3e70e9a9b9a356879",
+    "metric_summary.json": "51123d0ea8c0659510fc5c5459526e27cdba12256d7916b0d17060c6356af8c2",
+    "metric_summary.csv": "93e619ddaceab89980763f0426905454732aa06f41deacb56ab879ba22938a6a"
+  }
+}

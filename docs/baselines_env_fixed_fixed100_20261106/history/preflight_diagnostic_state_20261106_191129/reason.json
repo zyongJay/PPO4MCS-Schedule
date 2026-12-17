@@ -1,0 +1,30 @@
+{
+  "reason": "MFCSCN adds read-only current KPI keys in its training engine; normalize current to common episode_business_metrics for parity while comparing every physical field and all forecast errors exactly. No native algorithm/environment edits.",
+  "artifacts": [
+    {
+      "key": "gat_mappo",
+      "kind": "best",
+      "archived": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557_preflight_diagnostic_state_20261106_191129"
+    },
+    {
+      "key": "gat_mappo",
+      "kind": "latest",
+      "archived": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557_preflight_diagnostic_state_20261106_191129"
+    },
+    {
+      "key": "nodeonly",
+      "kind": "best",
+      "archived": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261106_190557_preflight_diagnostic_state_20261106_191129"
+    },
+    {
+      "key": "nodeonly",
+      "kind": "latest",
+      "archived": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261106_190557_preflight_diagnostic_state_20261106_191129"
+    },
+    {
+      "key": "mfcscn",
+      "kind": "best",
+      "archived": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/env_fixed_retrain_20261105_234449/ppo/evaluations/fixed100_best_envfixed_20261106_190557_preflight_diagnostic_state_20261106_191129"
+    }
+  ]
+}

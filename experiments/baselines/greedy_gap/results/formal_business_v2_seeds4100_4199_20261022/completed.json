@@ -1,0 +1,13 @@
+{
+  "completed_at": "2026-10-22T18:06:14+08:00",
+  "scenarios": 100,
+  "steps_per_scene": 200,
+  "initial_worlds_paired": true,
+  "source_and_reference_unchanged": true,
+  "files_sha256": {
+    "manifest.json": "58e2dbe4c063475253d551838bd378808154b63bf3c05f6aa5632e22a4a35ad8",
+    "scenarios.csv": "25ae44728abf9cda1dd0fe7e6a87ee0d0af8ee528374c5e7868babf7cb6a2988",
+    "summary.csv": "97c0008401395187b181c6fdc5203db104ba8f3d17d53c05562086a919cb45e1",
+    "summary.json": "2a7bf15495a19f395b5706705fbafed72ce75efe114cb9ebd6b14d1084ea55bb"
+  }
+}

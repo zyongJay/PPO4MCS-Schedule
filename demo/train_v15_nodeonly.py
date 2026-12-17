@@ -55,6 +55,7 @@ class TrainV15NodeOnlyAgent(V15NodeOnlyMAPPOAgent):
             battery_capacity_kwh=float(MCS_BATTERY_CAPACITY),
             device=device,
         )
+        self.set_graph_diagnostics_enabled(False)
 
 
 def main(argv=None):
@@ -132,8 +133,11 @@ def main(argv=None):
         args.v15_policy_self_dim = int(V15_SELF_DIM)
         args.v15_policy_candidate_dim = int(V15_CANDIDATE_DIM)
         args.training_diagnostic_expectation = (
-            'edge_ablation_counterfactual_metrics_must_be_exactly_zero'
+            'disabled_after_ablation_validation'
         )
+        args.graph_training_diagnostics = 'disabled_after_ablation_validation'
+        args.share_low_graph_snapshots = True
+        args.low_self_state_shared_prefix_dim = 1
         return args
 
     base_train.parse_args = parse_args_with_nodeonly_metadata

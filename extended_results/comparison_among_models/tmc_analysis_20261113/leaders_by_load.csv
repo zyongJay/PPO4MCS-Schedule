@@ -1,0 +1,17 @@
+mcs,ev,success_leader,profit_leader,wait_leader,detour_leader
+10,100,XORSGAT,Static,XORSGAT,Static
+10,200,XORSGAT,XORSGAT,XORSGAT,handcrafted(4prior)
+10,300,XORSGAT,XORSGAT,XORSGAT,gat-d3qn-original
+10,400,XORSGAT,XORSGAT,XORSGAT,gat-d3qn-original
+10,500,XORSGAT,XORSGAT,handcrafted(4prior),gat-d3qn-original
+10,600,XORSGAT,XORSGAT,handcrafted(4prior),gat-d3qn-original
+10,700,gat-mappo,XORSGAT,handcrafted(4prior),handcrafted(4prior)
+40,300,handcrafted(4prior),Static,handcrafted(4prior),Static
+40,400,XORSGAT,Static,handcrafted(4prior),Static
+40,500,XORSGAT,Static,XORSGAT,Static
+40,600,XORSGAT,XORSGAT,XORSGAT,Static
+40,700,XORSGAT,XORSGAT,XORSGAT,Static
+40,800,XORSGAT,XORSGAT,handcrafted(4prior),Static
+40,900,XORSGAT,XORSGAT,handcrafted(4prior),sa-madrl-m-original-fixedpoints
+40,1000,XORSGAT,XORSGAT,handcrafted(4prior),sa-madrl-m-original-fixedpoints
+40,1100,XORSGAT,XORSGAT,handcrafted(4prior),sa-madrl-m-original-fixedpoints

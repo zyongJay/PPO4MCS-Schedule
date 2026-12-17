@@ -1,0 +1,30 @@
+[
+  {
+    "model": "GAT-D3QN original",
+    "kind": "best",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_best_envfixed_20261107_001141",
+    "sha256": {
+      "manifest.json": "16fdff8e60e19497f66bcb30c51f188184028b979d2a5a108978230bd1a51f11",
+      "completed.json": "98faafdd680e68afe8200823ca5c2689db1c6f6c6b9159448d2ec30de38e6a79",
+      "preflight.json": "a4e96b12770072ae1487582d996db83955b920ffb8238a842f7d144b52e5bc72",
+      "summary.csv": "395bef1a8ad70eb8c15faa984ca2f21ee4fc554fba0a3a7a2b4d8fabbf285857",
+      "summary.json": "60c53ae31ef28f1cabb273b4f9a5f9c659d7013140182d104a3241ca0ed4d6a4",
+      "scenarios.csv": "82371eedd7b4cf2e495e91d0265c8c38c96ec91d3aaa76a4d7056fbbf9d83055",
+      "REPORT.md": "e0f961b1065a7ab5b84e609de8ee042610620d3209784e738fc311678752d27d"
+    }
+  },
+  {
+    "model": "GAT-D3QN original",
+    "kind": "latest",
+    "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/env_fixed_retrain_20261105_234449/evaluations/fixed100_latest_envfixed_20261107_001141",
+    "sha256": {
+      "manifest.json": "4a23f48e4b91bdfbc40dab6a64f76fecee4376d42264bede2c48c25924a2325b",
+      "completed.json": "6c69b96812c3b372afd42c080842e61fa668d3e7f0ac50a28479c651a7f90ca4",
+      "preflight.json": "c6787f1c480ba24993980dcf9010bd5cab2feca3895b5ccb11ff7f638e9a0f80",
+      "summary.csv": "b0f77d4d3b33d52d629dcee4e7e068a8cb3d01362180dc880812b8c543c4db3b",
+      "summary.json": "b2955d9cf8e85eb52312f034c283b316a2f14c22e489d4d0c8246b23b47ff173",
+      "scenarios.csv": "9fd5acbda7fdeed1b33b6972d9d868d5d50093fd22f8102a03db5b83d5cadbd5",
+      "REPORT.md": "c3ff21b28995c92d300194d71d5319c6a59f56e011c49691640084463eff174d"
+    }
+  }
+]

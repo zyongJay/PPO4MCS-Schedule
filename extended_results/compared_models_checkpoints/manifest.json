@@ -1,0 +1,163 @@
+{
+  "created_at": "2026-11-04T00:50:20+08:00",
+  "checkpoints": [
+    {
+      "display_name": "XORSGAT",
+      "actual_policy": "xor_attention_candidate_cross_channel",
+      "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/XORSGAT_best_ep880.pt",
+      "checkpoint_kind": "best",
+      "checkpoint_episode": 880,
+      "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+      "source_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/checkpoints/best_model.pt",
+      "historical_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/evaluations/best_latest_seeds4100_4199_20261102/best",
+      "historical_summary_sha256": "fd5aa7bd3dfa92157353da34cf0a32396aa5183280a40f704a5ded86aca10331",
+      "historical_manifest_sha256": "523f913b1c94595ef558ea4d3e252704d43e4e8acdc9a83fb2a64634baec5fa8",
+      "historical_success_rate": 0.8501873445600302,
+      "historical_success_percent": 85.01873445600302,
+      "scenarios": 100,
+      "seeds": [
+        4100,
+        4199
+      ],
+      "max_steps": 200,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_cross_channel",
+      "note": "OURS; candidate-cross-channel XOR-Attention Best880; canonical cross-channel result directory.",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/results/xor_attention/config.json"
+    },
+    {
+      "display_name": "gat-mappo",
+      "actual_policy": "GAT-MAPPO",
+      "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/gat-mappo_latest_ep1500.pt",
+      "checkpoint_kind": "latest",
+      "checkpoint_episode": 1500,
+      "checkpoint_sha256": "fba1506831697f5bf19ac0f88200fb45f58c15bdb71d0057bcca66145fa906b2",
+      "source_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/formal/checkpoints/latest_model.pt",
+      "historical_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/formal/evaluations/latest_seeds4100_4199_20261027",
+      "historical_summary_sha256": "f850308e4eec2aec68578f23231cd305561f4ea65b995c23f33767870ee148d0",
+      "historical_manifest_sha256": "6b96e4e0bbcbd4ae57ab403c6b184ef39cf31572100290a19c86fb17ab27ca79",
+      "historical_success_rate": 0.8412193697789887,
+      "historical_success_percent": 84.12193697789887,
+      "scenarios": 100,
+      "seeds": [
+        4100,
+        4199
+      ],
+      "max_steps": 200,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/gat-mappo",
+      "note": "Use latest1500 matching84.12%, not best1040 (84.1829%).",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/formal/config.json"
+    },
+    {
+      "display_name": "handcrafted(4prior)",
+      "actual_policy": "nodeonly_original_features",
+      "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/handcrafted_4prior_latest_ep1500.pt",
+      "checkpoint_kind": "latest",
+      "checkpoint_episode": 1500,
+      "checkpoint_sha256": "9f97cf1ef05ac41fd0a31b5391a26272908f8870a6f8db6e70a3d239ab0d36c3",
+      "source_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal/checkpoints/latest_model.pt",
+      "historical_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal/evaluations/formal_business_v2_latest_seeds4100_4199_20261024",
+      "historical_summary_sha256": "b866510d5603383466213bd3365a918d7966b919289494b1680018d7bdbda8f0",
+      "historical_manifest_sha256": "c13f66da25c82fa0a11861a1837e333dfc925c30aecfe3b2fb8b36591aff0fe2",
+      "historical_success_rate": 0.8347442418701314,
+      "historical_success_percent": 83.47442418701314,
+      "scenarios": 100,
+      "seeds": [
+        4100,
+        4199
+      ],
+      "max_steps": 200,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/handcrafted(4prior)",
+      "note": "User-facing alias. Actual implementation is nodeonly_original_features with four neighborhood statistics; NOT experiments/baselines/handcrafted (83.7756%).",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal/config.json"
+    },
+    {
+      "display_name": "MFCSCN",
+      "actual_policy": "MFCSCN",
+      "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/MFCSCN_best_ep1360.pt",
+      "checkpoint_kind": "best",
+      "checkpoint_episode": 1360,
+      "checkpoint_sha256": "26f669e2a976fe09db02170f1477684eb08891ac5ae808eda50a9dd7aaf0c73a",
+      "source_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/ppo/checkpoints/best_model.pt",
+      "historical_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/fixed100_best_20261028",
+      "historical_summary_sha256": "a8c5b8689ab7c23967cf7683ef7e68bb654dc51ca17af75a4147aa004d12d10d",
+      "historical_manifest_sha256": "90ec7cd3d77abf8ee6013be1eee5810dcba0ea6e2a1a0c2d65757d65bb5f4fea",
+      "historical_success_rate": 0.788354649249633,
+      "historical_success_percent": 78.8354649249633,
+      "scenarios": 100,
+      "seeds": [
+        4100,
+        4199
+      ],
+      "max_steps": 200,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/MFCSCN",
+      "note": "Best1360; inference also requires the copied frozen forecaster.",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/full_training/ppo/config.json",
+      "forecaster_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/MFCSCN_forecaster",
+      "forecaster_sha256": {
+        "lightgbm.txt": "13fb8d35c5e2332925720a2421ab36f08c95af1e52cad19d9fe40abfe99d415d",
+        "metadata.json": "a70f503c6887b302383d1a971846661ab63de8542f6c2cbcea291f8b6ff4ba6d",
+        "completed.json": "583a9f2cc3ec1ba1f274467b8cdb77b048fc8c755254f87018070368f7584948"
+      }
+    },
+    {
+      "display_name": "sa-madrl-m",
+      "actual_policy": "SA-MADRL-M-optimized",
+      "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/sa-madrl-m_latest_ep1500.pt",
+      "checkpoint_kind": "latest",
+      "checkpoint_episode": 1500,
+      "checkpoint_sha256": "0f91daf90b86e0dfae1156bf557ad22f6d72e9c1af2f049102995854bcb9b414",
+      "source_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/formal/checkpoints/latest_model.pt",
+      "historical_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/formal/evaluations/latest_seeds4100_4199_20261028T124320_0800",
+      "historical_summary_sha256": "2806b30713001d94a06a62c7d5a048324b54a347ad4de2ab3a67473c6e1b2c24",
+      "historical_manifest_sha256": "bda34168a80dfdc7a6c5fbc945ead1d8297a2cbde51f72e9f0bd9bc52ee3fa36",
+      "historical_success_rate": 0.8095553461995512,
+      "historical_success_percent": 80.95553461995512,
+      "scenarios": 100,
+      "seeds": [
+        4100,
+        4199
+      ],
+      "max_steps": 200,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/sa-madrl-m",
+      "note": "User-facing alias. Actual implementation is SA-MADRL-M-optimized; do not substitute the other SA-MADRL-M variants.",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/sa_madrl_m_optimized/results/formal/config.json"
+    },
+    {
+      "display_name": "gat-d3qn-original",
+      "actual_policy": "GAT-D3QN-original",
+      "checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/compared_models_checkpoints/gat-d3qn-original_latest_ep1500.pt",
+      "checkpoint_kind": "latest",
+      "checkpoint_episode": 1500,
+      "checkpoint_sha256": "b37a2c823b0814ff142a070a0cbce79a104d305ae94221254af42eccbc786721",
+      "source_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/formal/checkpoints/latest_model.pt",
+      "historical_evaluation": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/formal/evaluations/latest_seeds4100_4199_20261027",
+      "historical_summary_sha256": "f95c75ef6314ca9d279cdc9d2cdb6a9cd4ef6c6eb774a993284b1e9362ebff9c",
+      "historical_manifest_sha256": "bc5fe8911b416fbb7b85480da95b6f1c050d34c9665f52304a550e6c87e3b126",
+      "historical_success_rate": 0.7732195621907239,
+      "historical_success_percent": 77.32195621907239,
+      "scenarios": 100,
+      "seeds": [
+        4100,
+        4199
+      ],
+      "max_steps": 200,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/gat-d3qn-original",
+      "note": "Original GAT-D3QN latest1500; NOT the optimized or continued variants.",
+      "source_config": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat_d3qn_original/results/formal/config.json"
+    }
+  ],
+  "checkpoint_files": 6,
+  "source_files_preserved": true,
+  "copied_files_verified": true,
+  "no_training_or_evaluation_started": true,
+  "XORSGAT_result_directory_untouched": true,
+  "nonlearned_policies": [
+    {
+      "display_name": "Greedy-gap",
+      "checkpoint": null,
+      "user_reported_success_percent": 75.56,
+      "result_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/Greedy-gap",
+      "note": "Rule strategy; no model file to copy. Success number supplied by user."
+    }
+  ]
+}

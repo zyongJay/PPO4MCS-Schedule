@@ -1,0 +1,27 @@
+LR_TRAINING {"lr": 0.005, "device": "cuda", "smoke": false, "resume": true, "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.005", "episodes": 1500}
+START {"first_episode": 417, "target": 1500, "device": "cuda", "model": "xor_attention_candidate_cross_channel", "auxiliary": "none"}
+UPDATE {"episode": 424, "reward": 6.226166313434625, "success": 0.8343808500370362, "replay_error": 1.33514404296875e-05, "gpu_reserved_mib": 914.0}
+UPDATE {"episode": 432, "reward": 5.620035853835771, "success": 0.8400871940771999, "replay_error": 9.059906005859375e-06, "gpu_reserved_mib": 914.0}
+UPDATE {"episode": 440, "reward": 6.192035383072037, "success": 0.8382845596432553, "replay_error": 9.775161743164062e-06, "gpu_reserved_mib": 934.0}
+UPDATE {"episode": 448, "reward": 6.419490033080747, "success": 0.8503037904124862, "replay_error": 7.152557373046875e-06, "gpu_reserved_mib": 934.0}
+UPDATE {"episode": 456, "reward": 5.920610422555434, "success": 0.8552281374155462, "replay_error": 1.1444091796875e-05, "gpu_reserved_mib": 934.0}
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/run_training.py", line 105, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/run_training.py", line 80, in main
+    train.main(native_args)
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_cross_channel_v1/train.py", line 52, in main
+    return base.main(argv)
+           ^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/train.py", line 175, in main
+    metrics = update(agent, buffer, cfg, index); metrics.update(update_index=index)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/ppo.py", line 99, in update
+    verify_numeric_replay(agent, buffer, cfg.microbatch, before['replay_error'], update_index)
+  File "/srv/AI_projects/zyongjay/PPO_v10/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/ppo.py", line 75, in verify_numeric_replay
+    raise RuntimeError('Batched policy differs materially from rollout grouping: ' +
+RuntimeError: Batched policy differs materially from rollout grouping: {'probability': 1.5362045470368457e-05, 'kl': 5.012508031086965e-10}

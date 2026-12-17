@@ -1,0 +1,11 @@
+{
+  "completed_at": "2026-11-03T21:42:04+08:00",
+  "scenarios": 100,
+  "checkpoint_episode": 880,
+  "checkpoint_sha256": "ae1bd31787f4fd5aba4af9e2d9b135bb10c9f9c523f4f8bf17cc3682efd7d5a8",
+  "ev_energy_mean_kwh": 50,
+  "ev_energy_std_kwh": 10,
+  "paired_exogenous_scenarios": true,
+  "paired_normal_draws": true,
+  "baseline_native_metrics_checked": false
+}

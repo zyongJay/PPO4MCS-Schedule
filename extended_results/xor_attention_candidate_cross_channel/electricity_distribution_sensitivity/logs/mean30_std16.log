@@ -1,0 +1,12 @@
+{"mean": 30, "std": 16, "complete": 1, "total": 100}
+{"mean": 30, "std": 16, "complete": 10, "total": 100}
+{"mean": 30, "std": 16, "complete": 20, "total": 100}
+{"mean": 30, "std": 16, "complete": 30, "total": 100}
+{"mean": 30, "std": 16, "complete": 40, "total": 100}
+{"mean": 30, "std": 16, "complete": 50, "total": 100}
+{"mean": 30, "std": 16, "complete": 60, "total": 100}
+{"mean": 30, "std": 16, "complete": 70, "total": 100}
+{"mean": 30, "std": 16, "complete": 80, "total": 100}
+{"mean": 30, "std": 16, "complete": 90, "total": 100}
+{"mean": 30, "std": 16, "complete": 100, "total": 100}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/electricity_distribution_sensitivity/result_mean_30_std_16

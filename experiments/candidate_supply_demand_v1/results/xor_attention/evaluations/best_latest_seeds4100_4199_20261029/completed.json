@@ -1,0 +1,9 @@
+{
+  "models": [
+    "best",
+    "latest"
+  ],
+  "scenarios_per_model": 100,
+  "initial_worlds_paired": true,
+  "completed_at": "2026-10-30T00:09:06+08:00"
+}

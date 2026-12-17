@@ -1,0 +1,17 @@
+{
+  "completed_at": "2026-11-09T08:59:23+08:00",
+  "case": {
+    "model": "sa-madrl-m-original-fixedpoints",
+    "ev": 900,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": "af6b26a5299671e4ffd70082a7702330bbd0196b27d0bf29b945d2586674fc23",
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true,
+  "paired_initial_worlds": true
+}

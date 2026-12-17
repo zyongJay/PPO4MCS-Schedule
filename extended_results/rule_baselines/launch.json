@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-11-02T11:29:48+08:00",
+  "unit": "ppo-extended-static-random-20261102-112948.service",
+  "status": "MainPID=3592685\nExecMainStatus=0\nActiveState=active\nSubState=running\n",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-extended-static-random-20261102-112948",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/extended_results/rule_baselines/suite.log",
+    "--property=StandardError=inherit",
+    "--property=Nice=10",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/rule_baselines/run.py",
+    "--workers",
+    "4"
+  ],
+  "workers": 4,
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/rule_baselines/suite.log",
+  "outputs": [
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/Static",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/Random"
+  ],
+  "cells": 50,
+  "scenarios": 5000,
+  "automatic_plot": true,
+  "image_formats": [
+    "png",
+    "svg"
+  ],
+  "automatic_followup": false
+}

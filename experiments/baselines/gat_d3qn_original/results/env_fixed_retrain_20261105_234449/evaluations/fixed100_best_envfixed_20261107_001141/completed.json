@@ -1,0 +1,31 @@
+{
+  "completed_at": "2026-11-07T00:14:05+08:00",
+  "model": "GAT-D3QN original",
+  "kind": "best",
+  "checkpoint_episode": 1040,
+  "scenarios": 100,
+  "steps": 200,
+  "initial_states_match_fixed100_reference": true,
+  "deterministic_repeat_passed": true,
+  "source_dataset_weights_unchanged": true,
+  "primary_metrics": [
+    "charge_success_rate",
+    "total_ev_charging_net_profit",
+    "avg_fcs_idle_time_min",
+    "avg_mcs_idle_time_min",
+    "avg_mcs_movement_cost",
+    "avg_mcs_ev_charging_revenue",
+    "avg_ev_detour_distance_km",
+    "avg_ev_charging_delay_min"
+  ],
+  "max_detour_difference_km": 0.0,
+  "files_sha256": {
+    "manifest.json": "16fdff8e60e19497f66bcb30c51f188184028b979d2a5a108978230bd1a51f11",
+    "scenarios.csv": "82371eedd7b4cf2e495e91d0265c8c38c96ec91d3aaa76a4d7056fbbf9d83055",
+    "summary.csv": "395bef1a8ad70eb8c15faa984ca2f21ee4fc554fba0a3a7a2b4d8fabbf285857",
+    "summary.json": "60c53ae31ef28f1cabb273b4f9a5f9c659d7013140182d104a3241ca0ed4d6a4",
+    "matching_events.csv": "de0ddca505a85ecb101eda2ffd8f88e7ec8dfdc410a9447c85b47d8681f01cbb",
+    "REPORT.md": "e0f961b1065a7ab5b84e609de8ee042610620d3209784e738fc311678752d27d",
+    "preflight.json": "a4e96b12770072ae1487582d996db83955b920ffb8238a842f7d144b52e5bc72"
+  }
+}

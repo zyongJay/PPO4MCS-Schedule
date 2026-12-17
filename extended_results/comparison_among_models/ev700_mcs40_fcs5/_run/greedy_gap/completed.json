@@ -1,0 +1,8 @@
+{
+  "finished_at": "2026-11-04T15:34:40+08:00",
+  "greedy_scenarios": 100,
+  "merged_models": 8,
+  "merged_scenarios": 800,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/ev700_mcs40_fcs5/including_greedy",
+  "old_results_preserved": true
+}

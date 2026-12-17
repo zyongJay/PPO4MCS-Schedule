@@ -1,0 +1,146 @@
+test_demo_adapters_keep_the_fresh_scene (__main__.WorldResetChecks.test_demo_adapters_keep_the_fresh_scene) ... ok
+test_demo_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_demo_flow_keeps_constructor_positions_and_energy) ... ok
+test_ours_flow_keeps_constructor_positions_and_energy (__main__.WorldResetChecks.test_ours_flow_keeps_constructor_positions_and_energy) ... ok
+test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) ... 
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='world', seed=42) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='world', seed=4100) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='world', seed=4199) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='experiments.baselines.mfcscn.environment.physics.world', seed=42) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='experiments.baselines.mfcscn.environment.physics.world', seed=4100) ... FAIL
+  test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='experiments.baselines.mfcscn.environment.physics.world', seed=4199) ... FAIL
+test_reset_uses_saved_energy_without_sampling_or_csv_reads (__main__.WorldResetChecks.test_reset_uses_saved_energy_without_sampling_or_csv_reads) ... 
+  test_reset_uses_saved_energy_without_sampling_or_csv_reads (__main__.WorldResetChecks.test_reset_uses_saved_energy_without_sampling_or_csv_reads) (world='world') ... FAIL
+  test_reset_uses_saved_energy_without_sampling_or_csv_reads (__main__.WorldResetChecks.test_reset_uses_saved_energy_without_sampling_or_csv_reads) (world='experiments.baselines.mfcscn.environment.physics.world') ... FAIL
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='world', seed=42)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 126, in test_reset_restores_each_ev_own_route_after_motion
+    self.assertEqual(identities(world), initial)
+AssertionError: Lists differ: [(1, [28827 chars]06), 69.63645095214301, 0, 174.14052254775234,[1689745 chars]135)] != [(1, [28827 chars]06), 39.784044404193054, 0, 174.14052254775234[1690046 chars]793)]
+
+First differing element 5:
+(6, ([19 chars]06), 69.63645095214301, 0, 174.14052254775234,[5676 chars] 0.0)
+(6, ([19 chars]06), 39.784044404193054, 0, 174.14052254775234[5692 chars]2645)
+
+Diff is 2062639 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='world', seed=4100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 126, in test_reset_restores_each_ev_own_route_after_motion
+    self.assertEqual(identities(world), initial)
+AssertionError: Lists differ: [(1, [5326 chars]98), 43.607333908836104, 0, 235.3766954801364,[1718715 chars]159)] != [(1, [5326 chars]98), 62.48100319283013, 0, 235.3766954801364, [1719082 chars]323)]
+
+First differing element 1:
+(2, ([19 chars]98), 43.607333908836104, 0, 235.3766954801364,[5170 chars]4813)
+(2, ([19 chars]98), 62.48100319283013, 0, 235.3766954801364, [5168 chars]0787)
+
+Diff is 2069000 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='world', seed=4199)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 126, in test_reset_restores_each_ev_own_route_after_motion
+    self.assertEqual(identities(world), initial)
+AssertionError: Lists differ: [(1, [23093 chars]76), 48.61851515639494, 0, 285.81564938176393,[1682190 chars]449)] != [(1, [23093 chars]76), 31.10533763794082, 0, 285.81564938176393,[1682467 chars]632)]
+
+First differing element 4:
+(5, ([19 chars]76), 48.61851515639494, 0, 285.81564938176393,[6239 chars]3424)
+(5, ([19 chars]76), 31.10533763794082, 0, 285.81564938176393,[6239 chars]8836)
+
+Diff is 2047621 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='experiments.baselines.mfcscn.environment.physics.world', seed=42)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 125, in test_reset_restores_each_ev_own_route_after_motion
+    self.assert_aligned(world, WorldClass.__module__ + '_reset_after_motion', seed)
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 50, in assert_aligned
+    self.assertEqual(mismatched, [], f'{flow}, seed={seed}: {mismatched[:10]}')
+AssertionError: Lists differ: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 1[1330 chars] 300] != []
+
+First list contains 295 additional elements.
+First extra element 0:
+6
+
+Diff is 2267 characters long. Set self.maxDiff to None to see it. : experiments.baselines.mfcscn.environment.physics.world_reset_after_motion, seed=42: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='experiments.baselines.mfcscn.environment.physics.world', seed=4100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 125, in test_reset_restores_each_ev_own_route_after_motion
+    self.assert_aligned(world, WorldClass.__module__ + '_reset_after_motion', seed)
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 50, in assert_aligned
+    self.assertEqual(mismatched, [], f'{flow}, seed={seed}: {mismatched[:10]}')
+AssertionError: Lists differ: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 1[1342 chars] 300] != []
+
+First list contains 299 additional elements.
+First extra element 0:
+2
+
+Diff is 2291 characters long. Set self.maxDiff to None to see it. : experiments.baselines.mfcscn.environment.physics.world_reset_after_motion, seed=4100: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+
+======================================================================
+FAIL: test_reset_restores_each_ev_own_route_after_motion (__main__.WorldResetChecks.test_reset_restores_each_ev_own_route_after_motion) (world='experiments.baselines.mfcscn.environment.physics.world', seed=4199)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 125, in test_reset_restores_each_ev_own_route_after_motion
+    self.assert_aligned(world, WorldClass.__module__ + '_reset_after_motion', seed)
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 50, in assert_aligned
+    self.assertEqual(mismatched, [], f'{flow}, seed={seed}: {mismatched[:10]}')
+AssertionError: Lists differ: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16[1333 chars] 300] != []
+
+First list contains 296 additional elements.
+First extra element 0:
+5
+
+Diff is 2273 characters long. Set self.maxDiff to None to see it. : experiments.baselines.mfcscn.environment.physics.world_reset_after_motion, seed=4199: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+
+======================================================================
+FAIL: test_reset_uses_saved_energy_without_sampling_or_csv_reads (__main__.WorldResetChecks.test_reset_uses_saved_energy_without_sampling_or_csv_reads) (world='world')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 156, in test_reset_uses_saved_energy_without_sampling_or_csv_reads
+    world.reset_world()
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/world.py", line 220, in reset_world
+    remain = np.random.normal(loc=EV_POWER_MEAN, scale=EV_POWER_STD)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Resampled EV energy
+
+======================================================================
+FAIL: test_reset_uses_saved_energy_without_sampling_or_csv_reads (__main__.WorldResetChecks.test_reset_uses_saved_energy_without_sampling_or_csv_reads) (world='experiments.baselines.mfcscn.environment.physics.world')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/srv/AI_projects/zyongjay/PPO_v10/demo/test_verify_world_reset.py", line 156, in test_reset_uses_saved_energy_without_sampling_or_csv_reads
+    world.reset_world()
+  File "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/environment/physics/world.py", line 218, in reset_world
+    ev_track_data = pd.read_csv(TRACK_DATA_PATH)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/unittest/mock.py", line 1193, in _execute_mock_call
+    raise effect
+AssertionError: Reloaded EV tracks
+
+----------------------------------------------------------------------
+Ran 5 tests in 6.293s
+
+FAILED (failures=8)

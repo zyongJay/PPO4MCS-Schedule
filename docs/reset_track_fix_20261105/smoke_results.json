@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "flow": "demo.environment.MultiAgentEnv",
+      "seed": 42,
+      "steps": 200,
+      "policy": "EVs follow their routes; MCSs wait",
+      "match_calls": 201,
+      "maximum_unmatched_EV_mismatch": 0
+    },
+    {
+      "flow": "OURS actual training collector",
+      "seed": 42,
+      "steps": 200,
+      "policy": "freshly initialized cross-channel Actor, greedy CPU; no updates",
+      "match_calls": 201,
+      "maximum_unmatched_EV_mismatch": 0,
+      "reward_reconcile_error": 3.552713678800501e-15,
+      "margin_reconcile_error": -1.8189894035458565e-12,
+      "actor_and_critic_unchanged": true,
+      "collected_decisions": 1416,
+      "saved_or_trained_model": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+model,contrast,metric,difference,ci95_low,ci95_high
+GAT-D3QN original,latest-best,charge_success_rate,-0.016884832598693125,-0.022439136110190966,-0.011564779844489507
+GAT-D3QN original,latest-best,total_ev_charging_net_profit,-79.06718000112787,-132.90741096107297,-26.407159305583413
+GAT-D3QN original,latest-best,avg_fcs_idle_time_min,-10.66,-16.170250000000003,-5.16
+GAT-D3QN original,latest-best,avg_mcs_idle_time_min,42.115,33.204875,51.855
+GAT-D3QN original,latest-best,avg_mcs_movement_cost,3.774969657858585,2.616811515839884,4.880825376654495
+GAT-D3QN original,latest-best,avg_mcs_ev_charging_revenue,-77.914003190858,-96.44783292510616,-61.259477866031254
+GAT-D3QN original,latest-best,avg_ev_detour_distance_km,0.05334321555434546,0.0290179622884146,0.07893892514390032
+GAT-D3QN original,latest-best,avg_ev_charging_delay_min,0.7638107854600413,0.6287060259382298,0.9090484097019438

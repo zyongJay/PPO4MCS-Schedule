@@ -1,0 +1,22 @@
+{
+  "learned_models": 7,
+  "unique_completed_evaluation_groups": 13,
+  "unique_model_scene_rows": 1300,
+  "best_view_rows": 7,
+  "latest_view_rows": 7,
+  "registry_kind_view_rows": 7,
+  "sgat": "Supplementary trained comparison; not in original checkpoint registry",
+  "excluded": [
+    {
+      "model": "Static",
+      "reason": "Historical seed4100 initial_world_sha256 differs from repaired-environment reference",
+      "historical_scenarios": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/static/results/formal_seeds4100_4199_20261022/scenarios.csv"
+    },
+    {
+      "model": "Greedy-gap",
+      "reason": "Historical seed4100 initial_world_sha256 differs from repaired-environment reference",
+      "historical_scenarios": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/greedy_gap/results/formal_business_v2_seeds4100_4199_20261022/scenarios.csv"
+    }
+  ],
+  "checkpoint_selection": "Best uses training validation selection; Latest fixed episode1500; registry-kind preserves original best/latest type; no test-score-based selection"
+}

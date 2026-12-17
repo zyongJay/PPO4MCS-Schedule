@@ -1,0 +1,23 @@
+{
+  "physical_counts": {
+    "fcs": 5,
+    "mcs": 20,
+    "ev": 100
+  },
+  "graph_nodes": 125,
+  "policy_state_width": 2680,
+  "last_mcs_index_tested": 19,
+  "actor_parameters": 65221,
+  "strict_weight_loading": true,
+  "raw_count_denominators": [
+    300,
+    300,
+    10,
+    15
+  ],
+  "readout_count_denominators": [
+    300,
+    14
+  ],
+  "persistent_XOR_channels": true
+}

@@ -1,0 +1,13 @@
+{
+  "completed_at": "2026-10-28T12:43:19+08:00",
+  "scenarios": 100,
+  "initial_worlds_paired": true,
+  "profit_components_reconciled": true,
+  "files_sha256": {
+    "REPORT.md": "4cde16d6adaa19253ac151503791d929c29e84d49b338930b095bd4bd72197b6",
+    "manifest.json": "90ec7cd3d77abf8ee6013be1eee5810dcba0ea6e2a1a0c2d65757d65bb5f4fea",
+    "scenarios.csv": "20d7607a9cea92e6c2f2736b4bf52cd8197ccf493757f48953477c81b4ab7d1d",
+    "summary.csv": "3972630db027fe48d01a706a78e799df9e500c37795e6932f39e873fe657c038",
+    "summary.json": "a8c5b8689ab7c23967cf7683ef7e68bb654dc51ca17af75a4147aa004d12d10d"
+  }
+}

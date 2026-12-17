@@ -317,20 +317,8 @@ class CheckpointLowAblationPolicy:
             results.append(low_index)
         return results
 
-    def build_actions(
-        self,
-        env: MultiAgentEnv,
-        acting_agents: Sequence,
-        observations: Sequence[Dict],
-    ) -> List[Dict]:
-        observation_by_agent = {
-            actor: observations[index]
-            for index, actor in enumerate(acting_agents)
-            if index < len(observations)
-        }
-        acting_mcss = [
-            actor for actor in acting_agents if isinstance(actor, MCS)
-        ]
+    def _synchronize_high_options(self, env, acting_mcss, observation_by_agent):
+        """Historical lifecycle; feature-v2 overrides clock/boundaries only."""
         mcs_by_id = {mcs.id: mcs for mcs in env.world.MCSs}
         for mcs_id, state in list(self.active_high_options.items()):
             mcs = mcs_by_id[mcs_id]
@@ -366,6 +354,24 @@ class CheckpointLowAblationPolicy:
             ):
                 self.active_high_options.pop(mcs.id)
 
+    def _advance_option_on_action(self, state):
+        # Historical evaluations count decision steps. Keep this unchanged for
+        # old checkpoints; feature-v2 uses the environment clock instead.
+        state['duration_steps'] += 1
+
+    def build_actions(
+        self,
+        env: MultiAgentEnv,
+        acting_agents: Sequence,
+        observations: Sequence[Dict],
+    ) -> List[Dict]:
+        observation_by_agent = {
+            actor: observations[index]
+            for index, actor in enumerate(acting_agents)
+            if index < len(observations)
+        }
+        acting_mcss = [actor for actor in acting_agents if isinstance(actor, MCS)]
+        self._synchronize_high_options(env, acting_mcss, observation_by_agent)
         boundary_mcss = [
             mcs for mcs in acting_mcss
             if mcs.id not in self.active_high_options
@@ -417,7 +423,7 @@ class CheckpointLowAblationPolicy:
 
             observation = observation_by_agent[actor]
             state = self.active_high_options[actor.id]
-            state['duration_steps'] += 1
+            self._advance_option_on_action(state)
             common = {
                 # 显式传回决策时的 mask，使 reward.py 能准确区分 forced Wait
                 # 与 voluntary Wait。

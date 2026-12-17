@@ -1,0 +1,19 @@
+{
+  "stage": "gpu_startup_check",
+  "model": "gat-d3qn-original",
+  "started_at": "2026-11-06T19:02:10+08:00",
+  "pid": 3593902,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/startup_check.py",
+    "--key",
+    "gat_d3qn_original",
+    "--device",
+    "cuda"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_queue_20261105/runs/gat_d3qn_original/gpu_startup_check.log",
+  "returncode": 0,
+  "finished_at": "2026-11-06T19:02:16+08:00"
+}

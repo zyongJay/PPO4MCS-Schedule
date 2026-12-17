@@ -1,0 +1,11 @@
+{
+  "unit": "ppo-nodeonly-resume-1500-20261024.service",
+  "resumed_at": "2026-10-24T20:16:21.513566+08:00",
+  "resume_checkpoint": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/nodeonly/results/formal/checkpoints/latest_model.pt",
+  "resumed_from_episode": 1112,
+  "target_episodes": 1500,
+  "seed": 42,
+  "feature_mode": "original_unmasked",
+  "backup": "resume_backups/20261024_201553",
+  "source_hashes_verified": true
+}

@@ -1,0 +1,13 @@
+{
+  "scenarios": 100,
+  "checkpoint_episode": 880,
+  "training_inference_parity": {
+    "seed": 4100,
+    "steps": 200,
+    "decisions": 1136,
+    "inputs_actions_physics_equal": true,
+    "nonzero_neighbor_counts_observed": true
+  },
+  "source_data_checkpoint_unchanged": true,
+  "completed_at": "2026-10-28T16:37:29+08:00"
+}

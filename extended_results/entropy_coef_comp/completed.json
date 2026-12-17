@@ -1,0 +1,117 @@
+{
+  "status": "completed",
+  "created_at": "2026-11-07T17:09:29+08:00",
+  "concurrency": 1,
+  "episodes_per_run": 1500,
+  "wait_for_external_gpu_processes": false,
+  "current_entropy_coef": null,
+  "current_stage": null,
+  "jobs": [
+    {
+      "key": "entropy_coef_0.1",
+      "entropy_coef": 0.1,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0005,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.1",
+      "status": "completed",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/runs/entropy_coef_0.1/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-07T19:29:18+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-07T19:29:18+08:00",
+        "episodes": 1500,
+        "updates": 188,
+        "entropy_coef": 0.1,
+        "actor_lr": 0.0003,
+        "critic_lr": 0.0005,
+        "selection": {
+          "max_success": 0.8701726626039071,
+          "selected_success": 0.8701726626039071,
+          "selected_profit": 8205.271866145882,
+          "selected_episode": 640
+        }
+      }
+    },
+    {
+      "key": "entropy_coef_0.05",
+      "entropy_coef": 0.05,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0005,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.05",
+      "status": "completed",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/runs/entropy_coef_0.05/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-07T21:50:03+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-07T21:50:03+08:00",
+        "episodes": 1500,
+        "updates": 188,
+        "entropy_coef": 0.05,
+        "actor_lr": 0.0003,
+        "critic_lr": 0.0005,
+        "selection": {
+          "max_success": 0.8666358499248052,
+          "selected_success": 0.8664449310902111,
+          "selected_profit": 8164.834083636224,
+          "selected_episode": 240
+        }
+      }
+    },
+    {
+      "key": "entropy_coef_0.005",
+      "entropy_coef": 0.005,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0005,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.005",
+      "status": "completed",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/runs/entropy_coef_0.005/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-08T00:09:35+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-08T00:09:35+08:00",
+        "episodes": 1500,
+        "updates": 188,
+        "entropy_coef": 0.005,
+        "actor_lr": 0.0003,
+        "critic_lr": 0.0005,
+        "selection": {
+          "max_success": 0.8714400864552236,
+          "selected_success": 0.8714400864552236,
+          "selected_profit": 8205.65251172527,
+          "selected_episode": 400
+        }
+      }
+    },
+    {
+      "key": "entropy_coef_0.001",
+      "entropy_coef": 0.001,
+      "actor_lr": 0.0003,
+      "critic_lr": 0.0005,
+      "output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/entropy_coef_0.001",
+      "status": "completed",
+      "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/entropy_coef_comp/_queue_20261107/runs/entropy_coef_0.001/formal_training.log",
+      "gpu_startup_verified": true,
+      "completed_at": "2026-11-08T02:31:36+08:00",
+      "verification": {
+        "passed": true,
+        "verified_at": "2026-11-08T02:31:36+08:00",
+        "episodes": 1500,
+        "updates": 188,
+        "entropy_coef": 0.001,
+        "actor_lr": 0.0003,
+        "critic_lr": 0.0005,
+        "selection": {
+          "max_success": 0.8685373364234248,
+          "selected_success": 0.8685373364234248,
+          "selected_profit": 8166.180842889717,
+          "selected_episode": 240
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-11-08T02:31:36+08:00",
+  "finished_at": "2026-11-08T02:31:36+08:00"
+}

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "finished_at": "2026-11-07T17:07:12+08:00",
+  "results": [
+    {
+      "entropy_coef": 0.1,
+      "passed": true
+    },
+    {
+      "entropy_coef": 0.05,
+      "passed": true
+    },
+    {
+      "entropy_coef": 0.005,
+      "passed": true
+    },
+    {
+      "entropy_coef": 0.001,
+      "passed": true
+    }
+  ],
+  "wrapper_sha256": "3c57fbf6ee5ea8f51200b1bd7957a3762b463b6b95dfa2072f208fa238e97c73",
+  "common_sha256": "4c10feafe2e89648ceee76b750a18424c9611f588cc1acefdc4486e5b8791af7"
+}

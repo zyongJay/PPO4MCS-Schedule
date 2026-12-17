@@ -1,0 +1,100 @@
+{
+  "group": "electricity",
+  "plot_type": "3d_surface",
+  "x_field": "mean",
+  "y_field": "std",
+  "z_field": "legacy_avg_ev_detour_distance_km",
+  "x_values": [
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "y_values": [
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "z_grid": [
+    [
+      1.9677393946990858,
+      1.9308032512936821,
+      1.8941597615144041,
+      1.8927730876303577,
+      1.8806107070156213
+    ],
+    [
+      2.0335823897844776,
+      1.946004657410056,
+      1.8871104011215467,
+      1.8649612223222827,
+      1.8713684287582728
+    ],
+    [
+      2.155033190054454,
+      2.0067050866866265,
+      1.909628529175806,
+      1.8743794524099089,
+      1.8632395970993136
+    ],
+    [
+      2.2626473728920233,
+      2.074531163402576,
+      1.948760635445406,
+      1.884675865001907,
+      1.8605167354095562
+    ],
+    [
+      2.3124491456285927,
+      2.1122495842768747,
+      1.9921050192513792,
+      1.9153275079970538,
+      1.8603912363193402
+    ]
+  ],
+  "z_min": 1.8603912363193402,
+  "z_max": 2.3124491456285927,
+  "original_grid_points": 25,
+  "scenarios_per_point": 100,
+  "colormap": "low_purple_high_red",
+  "colors_low_to_high": [
+    "#8000ff",
+    "#004bff",
+    "#00d9ff",
+    "#20ed58",
+    "#fff000",
+    "#ff0000"
+  ],
+  "camera_elevation": 28,
+  "camera_azimuth": 45,
+  "x_axis_limits": [
+    30,
+    50
+  ],
+  "y_axis_limits": [
+    16,
+    8
+  ],
+  "view": "restored original rising-face-toward-viewer presentation",
+  "surface": "bilinear interpolation only for displaying the mesh; no extrapolation or additional test observations",
+  "formula": "per-scene legacy_ev_detour_total_km / detour_ev_count, then equal mean of valid scenes",
+  "legacy_bias_warning": "legacy values retain initialization/track-index bias and negatives; no clipping or absolute value",
+  "source_sha256": {
+    "summary.csv": "f6bc6ff3658ceb6dad091dc39f50c9f72c553b5915643a1901de5f111d0f9c1a",
+    "scenarios.csv": "976651d9d9206b13809dcb6e4f359d4482ad83fc8cc5a0f84c708d8ce043c0ea",
+    "manifest.json": "364ea0626bf024bd66bd475d3618a1a0ceb0d9a814edfbd1a82d81fe8ddf9aad",
+    "ev_detour_distance_vs_mean_electricity_legacy.png": "823edaf22fa6bd3dd426639649860b06dbfb3b7a6e8cf577cecf2333389c65b7",
+    "ev_detour_distance_vs_mean_electricity_legacy.svg": "878ddf97a9a22efdf8f1c7aa8f97dd2a23811d5a8e877652754f625eaa018af7"
+  },
+  "files": {
+    "ev_detour_distance_vs_mean_electricity_3d_legacy.png": "b06b2d927ac483fe0ffdc794835d829878e1e7cebf2428c0b024adc87c7ecff9",
+    "ev_detour_distance_vs_mean_electricity_3d_legacy.svg": "88102b7915eb7ccc8ca7f248b701b8c16c34935b9f8ec974845bf9462ea72385"
+  },
+  "grid_csv_sha256": "469ea3edb2112ea1e1580171b810224f34347eb375b39c1861decd615be2e049",
+  "plotting_source_sha256": "8c0c43fe320aa56845dc8622b20e18700b9d1e2d4e6b41c5d574c7154c307f39",
+  "original_line_charts_unchanged": true,
+  "no_new_simulation": true
+}

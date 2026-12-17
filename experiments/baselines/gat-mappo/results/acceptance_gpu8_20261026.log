@@ -1,0 +1,5 @@
+START {"model": "gat_mappo", "device": "cuda", "first_episode": 1, "target": 8, "auxiliary_objective": "none"}
+VALIDATION {"local_return_per_mcs": 3.789625889420061, "charge_success_rate": 0.8218390804597702, "total_ev_charging_net_profit": 7772.580956037604, "avg_ev_charging_delay_min": 6.8951149425287355, "mcs_success_events": 137.5, "fcs_success_events": 96.0, "indirect_fcs_credit_events": 0.0, "episode": 0, "scenario_count": 2}
+VALIDATION {"local_return_per_mcs": 3.303415993397318, "charge_success_rate": 0.8147988505747126, "total_ev_charging_net_profit": 7534.166056513575, "avg_ev_charging_delay_min": 6.854585727969349, "mcs_success_events": 139.5, "fcs_success_events": 92.0, "indirect_fcs_credit_events": 0.5, "episode": 8, "scenario_count": 2}
+UPDATE {"episode": 8, "update": 1, "reward": 3.3654227087653057, "success": 0.7948595043878867, "profit": 7074.554516359796, "critic_mse": 0.07297333847455999, "replay_error": 1.430511474609375e-06, "gpu_reserved_mib": 1202.0}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/gat-mappo/results/acceptance_gpu8_20261026

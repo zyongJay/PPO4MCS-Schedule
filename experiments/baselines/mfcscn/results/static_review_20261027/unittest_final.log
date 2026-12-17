@@ -1,0 +1,23 @@
+test_delayed_prediction_errors_never_use_current_target (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_delayed_prediction_errors_never_use_current_target) ... ok
+test_ev_slots_count_recharge_slots_do_not_enter_numerator (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_ev_slots_count_recharge_slots_do_not_enter_numerator) ... ok
+test_future_labels_and_reset_history (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_future_labels_and_reset_history) ... ok
+test_protected_seed_partitions (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_protected_seed_partitions) ... ok
+test_virtual_queue_unique_stable_and_removed_on_resolution (experiments.baselines.mfcscn.tests.test_mfcscn.CausalityTests.test_virtual_queue_unique_stable_and_removed_on_resolution) ... ok
+test_global_gae_terminal_and_rollout_bootstrap (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_global_gae_terminal_and_rollout_bootstrap) ... ok
+test_joint_probability_and_forced_components (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_joint_probability_and_forced_components) ... ok
+test_no_import_dependency_on_other_baseline_or_legacy_rl (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_no_import_dependency_on_other_baseline_or_legacy_rl) ... ok
+test_observation_and_actual_ppo_update (experiments.baselines.mfcscn.tests.test_mfcscn.PPOTests.test_observation_and_actual_ppo_update) ... ok
+test_bounded_deployment_cost_and_no_slot_reservation (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_bounded_deployment_cost_and_no_slot_reservation) ... ok
+test_full_fcs_remains_deployment_target_and_busy_is_forced (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_full_fcs_remains_deployment_target_and_busy_is_forced) ... ok
+test_low_energy_uses_recharge_instead_of_deployment (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_low_energy_uses_recharge_instead_of_deployment) ... ok
+test_reference_static_200_steps_and_all_kpis (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_reference_static_200_steps_and_all_kpis) ... ok
+test_reward_uses_actual_post_step_pressure (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_reward_uses_actual_post_step_pressure) ... ok
+test_scene_creation_preserves_policy_random_generators (experiments.baselines.mfcscn.tests.test_mfcscn.PhysicalTests.test_scene_creation_preserves_policy_random_generators) ... ok
+test_forecaster_rejects_changed_physics_or_statistics_with_same_feature_names (experiments.baselines.mfcscn.tests.test_mfcscn.RecoveryAndProvenanceTests.test_forecaster_rejects_changed_physics_or_statistics_with_same_feature_names) ... ok
+test_recovery_checks_every_committed_prefix_before_modifying_files (experiments.baselines.mfcscn.tests.test_mfcscn.RecoveryAndProvenanceTests.test_recovery_checks_every_committed_prefix_before_modifying_files) ... ok
+test_recovery_restores_all_logs_and_preserves_interrupted_tails (experiments.baselines.mfcscn.tests.test_mfcscn.RecoveryAndProvenanceTests.test_recovery_restores_all_logs_and_preserves_interrupted_tails) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 16.947s
+
+OK

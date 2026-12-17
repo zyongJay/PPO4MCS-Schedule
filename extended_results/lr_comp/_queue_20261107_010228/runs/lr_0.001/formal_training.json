@@ -1,0 +1,19 @@
+{
+  "stage": "formal_training",
+  "lr": 0.001,
+  "pid": 323138,
+  "command": [
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/run_training.py",
+    "--lr",
+    "0.001",
+    "--device",
+    "cuda"
+  ],
+  "log": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/_queue_20261107_010228/runs/lr_0.001/formal_training.log",
+  "started_at": "2026-11-07T03:49:35+08:00",
+  "returncode": 0,
+  "finished_at": "2026-11-07T06:44:14+08:00"
+}

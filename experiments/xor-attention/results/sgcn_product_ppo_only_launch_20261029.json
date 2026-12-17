@@ -1,0 +1,23 @@
+{
+  "unit": "ppo-sgcn-product-attention-1500-fixed100-20261029.service",
+  "invocation_id": "61db47ba3b004fe1a2201058a1bc050f",
+  "initial_orchestrator_pid": 2128443,
+  "initial_training_pid": 2128482,
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/sgcn_product_ppo_only",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/experiments/xor-attention/results/sgcn_product_ppo_only.stdout.log",
+  "entry": "experiments/xor-attention/sgcn_product_ppo_only/run_experiment.py",
+  "training_device": "cuda",
+  "evaluation_device": "cpu",
+  "episodes": 1500,
+  "seed": 42,
+  "raw_feature_mask": "none",
+  "routing_rule": "sgcn_sign_product",
+  "auxiliary_objective": "none",
+  "success_coef": 0.0,
+  "edge_coef": 0.0,
+  "fresh_initialization": true,
+  "evaluation": "latest1500 on100 paired seeds4100..4199 after training",
+  "control": "XOR-Attention withprior PPO-only latest1500; frozen evaluation reused",
+  "startup_state": "active/running; GPU training child started",
+  "verification": "experiments/xor-attention/sgcn_product_ppo_only/VERIFICATION.md"
+}

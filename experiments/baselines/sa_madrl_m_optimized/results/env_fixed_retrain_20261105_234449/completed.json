@@ -1,0 +1,14 @@
+{
+  "episode": 1500,
+  "updates": 188,
+  "interaction_steps": 300000,
+  "gradient_steps": 12032,
+  "target_updates": 12032,
+  "selection": {
+    "max_success": 0.8347071895131422,
+    "selected_success": 0.8347071895131422,
+    "selected_profit": 7746.220305109516,
+    "selected_episode": 1440
+  },
+  "completed_at": "2026-11-06T19:02:09.380426+08:00"
+}

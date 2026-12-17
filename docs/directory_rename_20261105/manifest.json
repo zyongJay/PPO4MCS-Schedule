@@ -1,0 +1,71 @@
+{
+  "completed_at": "2026-11-05T11:57:22+08:00",
+  "old_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand",
+  "canonical_directory": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_cross_channel",
+  "compatibility_symlink": "xor_attention_candidate_cross_channel",
+  "files_in_original_bundle": 2049,
+  "protected_bundle_files": 2047,
+  "protected_files_unchanged": true,
+  "changed_active_files": {
+    "extended_results/evaluation_v2/protocol.py": {
+      "before_sha256": "e55e9c53043053ef00494e7b6a486733364a2d407bbe0f181902ff39034c3f75",
+      "after_sha256": "492a10e6373af0975cc8fa4077bc4869439c05a4295c6732fa2f4ac2ea6789ee"
+    },
+    "extended_results/rule_baselines/protocol.py": {
+      "before_sha256": "87e99ca5ac2b656d4345d03912d769289dfd92389790eb01779eeb8af0727dc7",
+      "after_sha256": "77cd1338afaa232865a108fedc822e928b2035f6710fa310cc13067987f3acc8"
+    },
+    "extended_results/average_mcs_cost.py": {
+      "before_sha256": "8f316169a2359c254aaced71eddcd2692c420052efb1208d6fa0de96fe730fa0",
+      "after_sha256": "f4f1c27f9418304c3b0e7278434d493ac9608aeb6b6fa402bbfa42f2e7d0a4a8"
+    },
+    "extended_results/compared_models_checkpoints/register_models.py": {
+      "before_sha256": "5abbbe687d2956a22d7c61f07f62fb4cc05fe67e1c8915d0f08a3728ba139354",
+      "after_sha256": "b814fa74a0740e7a88422c052586b9cce5911c7ed3635cb66b1c9488f50f3cb9"
+    },
+    "extended_results/README.md": {
+      "before_sha256": "b9e357d301e75dd0cf103ed819ec433f5adafd6710e346fd5fd7e6b958492123",
+      "after_sha256": "b7a1391b9ec5e5e05f5e0072ab342b717cf4691bfdea53ab2d6edc71c7411946"
+    },
+    "extended_results/compared_models_checkpoints/README.md": {
+      "before_sha256": "8deccec39687760d72f6e2278049a4cd383fbd8aa7bab74437d6cc792fe9ca59",
+      "after_sha256": "273bb84dc7f90b76d853a4b22d50d2a1e304839af3a82299b126fd0ba8f6a384"
+    },
+    "extended_results/evaluation_v2/README.md": {
+      "before_sha256": "12387980521fb28b9afad2080c491a64ef5ff7b4604a0125baa3d79ab8573723",
+      "after_sha256": "3cfc9906a1ed632121789e1fa5db7af9a301a6ddc64af58cdc8efa4332425970"
+    },
+    "extended_results/xor_attention_candidate_cross_channel/README.md": {
+      "before_sha256": "a6b61adbce84b4eee468b5770ce6fe1ee71de51b24578eb36c9862bb88d3c912",
+      "after_sha256": "08e9c9e83e9e664853374e71bad020a4589284540ceb43fa63b467abd45cbe60"
+    },
+    "extended_results/xor_attention_candidate_cross_channel/electricity_distribution_sensitivity/README.md": {
+      "before_sha256": "faeabdc9d5c79366517c67acbca2f939bcdf197f7ec63d358b91fa010d435a7b",
+      "after_sha256": "3a997871d0f2100d1af755c6798ae4a0e27df76b2b924dbabcf651c32b619996"
+    },
+    "extended_results/rule_baselines/ev_extension/README.md": {
+      "before_sha256": "cecd6ce55f12f952150d6e36cfb86ed729bed67998eeebd5f17d8e3abec662ac",
+      "after_sha256": "20596c7036b18f8bf12673bd5a47c89d9f873f2f8d1b0e1294784ed12204ac80"
+    },
+    "docs/side_conversation_handoff_20261104.md": {
+      "before_sha256": "cc8564d90cf63bf93d95167fdb85209c2991e0d490c39dc690b8f543d65bcd95",
+      "after_sha256": "274101342a4c2cd241b1e8c2b2eb82b79c0b98ef94a8da10655604c474ad5841"
+    },
+    "extended_results/compared_models_checkpoints/manifest.json": {
+      "before_sha256": "1658dbccd06d1cff7e2cedeab78e8ffb4a67de4bf0ed5b9105027a86afe00db8",
+      "after_sha256": "3257c0a4daa8c8b0d251924d8045242b79b60dd3179806aeebc8ee60eb3d79e4"
+    }
+  },
+  "unchanged_historical_metadata": "Immutable saved provenance and source snapshots retain their original paths and hashes; old paths resolve through the compatibility symlink.",
+  "no_simulator_or_training_source_changes": true,
+  "no_measurement_or_image_changes": true,
+  "validation": {
+    "trained_source_hashes_verified": true,
+    "current_OURS_cells_loaded": 94,
+    "comparison_cells_loaded": 49,
+    "comparison_scene_rows_loaded": 4900,
+    "cost_figure_groups_resolved": 9,
+    "changed_Python_sources_compile": true,
+    "no_plots_or_simulations_regenerated": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "unit": "ppo-candidate-sd-best-latest-fixed100-20261030-000030.service",
+  "started_at": "2026-10-30T00:00:30.289710+08:00",
+  "status": "MainPID=2540409\nExecMainStatus=0\nActiveState=active\nSubState=running\nInvocationID=743c227201cc4b80b5d4b151b522ac9d\n",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-candidate-sd-best-latest-fixed100-20261030-000030",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/best_latest_fixed100_20261029.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.candidate_supply_demand_v1.evaluation.evaluate",
+    "--device",
+    "cpu"
+  ],
+  "output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/xor_attention/evaluations/best_latest_seeds4100_4199_20261029",
+  "stdout": "/srv/AI_projects/zyongjay/PPO_v10/experiments/candidate_supply_demand_v1/results/best_latest_fixed100_20261029.stdout.log",
+  "models": {
+    "best": 800,
+    "latest": 1500
+  },
+  "scenarios_per_model": 100,
+  "seed_start": 4100,
+  "seed_end": 4199,
+  "max_steps": 200,
+  "device": "cpu",
+  "greedy": true,
+  "automatic_followup": false
+}

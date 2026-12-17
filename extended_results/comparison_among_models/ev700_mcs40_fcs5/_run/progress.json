@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-11-04T15:34:27+08:00",
+  "saved_scenarios": 700,
+  "scenarios_by_model": {
+    "XORSGAT": 100,
+    "gat-mappo": 100,
+    "handcrafted(4prior)": 100,
+    "Static": 100,
+    "MFCSCN": 100,
+    "sa-madrl-m": 100,
+    "gat-d3qn-original": 100
+  },
+  "total_scenarios": 700,
+  "completed_models": 7,
+  "total_models": 7,
+  "errors": {}
+}

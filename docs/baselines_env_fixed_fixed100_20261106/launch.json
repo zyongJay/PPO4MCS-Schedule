@@ -1,0 +1,48 @@
+{
+  "started_at": "2026-11-06T19:13:40+08:00",
+  "unit": "ppo-baselines-envfixed-fixed100-20261106-191340.service",
+  "command": [
+    "systemd-run",
+    "--user",
+    "--unit=ppo-baselines-envfixed-fixed100-20261106-191340",
+    "--property=Type=exec",
+    "--property=WorkingDirectory=/srv/AI_projects/zyongjay/PPO_v10",
+    "--property=StandardOutput=append:/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/queue.stdout.log",
+    "--property=StandardError=inherit",
+    "--setenv=CUDA_VISIBLE_DEVICES=",
+    "--setenv=OMP_NUM_THREADS=1",
+    "--setenv=MKL_NUM_THREADS=1",
+    "--setenv=OPENBLAS_NUM_THREADS=1",
+    "--setenv=PYTHONUNBUFFERED=1",
+    "--setenv=PYTHONDONTWRITEBYTECODE=1",
+    "/srv/AI_projects/zyongjay/PPO_v10/.venv/bin/python",
+    "-B",
+    "-u",
+    "/srv/AI_projects/zyongjay/PPO_v10/docs/baselines_env_fixed_fixed100_20261106/run_queue.py"
+  ],
+  "startup_state": {
+    "MainPID": "3606591",
+    "ExecMainStatus": "0",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  "device": "cpu",
+  "model_concurrency": 1,
+  "workers_per_checkpoint": 4,
+  "checkpoint_order": [
+    "GAT-MAPPO best",
+    "GAT-MAPPO latest",
+    "NodeOnly (4prior) best",
+    "NodeOnly (4prior) latest",
+    "MFCSCN best",
+    "MFCSCN latest",
+    "SA-MADRL-M optimized best",
+    "SA-MADRL-M optimized latest"
+  ],
+  "checkpoints": 8,
+  "scenes_per_checkpoint": 100,
+  "total_scenarios": 800,
+  "steps_per_scene": 200,
+  "summary_output": "/srv/AI_projects/zyongjay/PPO_v10/extended_results/comparison_among_models/env_fixed_baselines_best_latest_fixed100_20261106_190557",
+  "live_monitoring": false
+}

@@ -1,0 +1,4 @@
+actor_lr,critic_lr,status,episode,best_episode,best_validation_success_rate,best_validation_net_profit,output
+0.0001,0.0001,completed,1500,1440,0.8687226717694327,8170.425158221373,/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.0001
+0.001,0.001,completed,1500,960,0.863501777924925,8133.128352819107,/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.001
+0.005,0.005,completed,1500,880,0.8636875247843296,8064.589319282559,/srv/AI_projects/zyongjay/PPO_v10/extended_results/lr_comp/lr_0.005

@@ -1,0 +1,2 @@
+update,environment_steps,policy_loss,value_mse,joint_entropy,grad_norm,approx_kl,clip_fraction,transitions
+1,64,-0.028487701900303364,3.6297789961099625,11.7014662027359,12.9073366522789,0.0018318919464945793,0.015625,64

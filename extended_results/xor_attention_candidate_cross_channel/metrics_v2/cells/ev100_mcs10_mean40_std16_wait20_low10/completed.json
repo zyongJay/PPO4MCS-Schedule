@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-04T01:45:46+08:00",
+  "case": {
+    "model": "XORSGAT",
+    "ev": 100,
+    "mcs": 10,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_episode": 880,
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "historical_metrics_equal": true
+}

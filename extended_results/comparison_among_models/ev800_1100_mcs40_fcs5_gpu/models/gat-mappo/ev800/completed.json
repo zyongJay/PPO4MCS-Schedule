@@ -1,0 +1,16 @@
+{
+  "completed_at": "2026-11-08T18:29:35+08:00",
+  "case": {
+    "model": "gat-mappo",
+    "ev": 800,
+    "mcs": 40,
+    "mean": 40,
+    "std": 16,
+    "wait": 20,
+    "low": 10
+  },
+  "scenarios": 100,
+  "checkpoint_sha256": "fba1506831697f5bf19ac0f88200fb45f58c15bdb71d0057bcca66145fa906b2",
+  "weights_unchanged": true,
+  "protected_inputs_unchanged": true
+}

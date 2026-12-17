@@ -1,0 +1,12 @@
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 1, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 10, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 20, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 30, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 40, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 50, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 60, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 70, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 80, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 90, "total": 100}
+{"mcs": 40, "evs": 400, "timeout_min": 25, "complete": 100, "total": 100}
+COMPLETE /srv/AI_projects/zyongjay/PPO_v10/extended_results/xor_attention_candidate_supply_demand/result_5_40_400

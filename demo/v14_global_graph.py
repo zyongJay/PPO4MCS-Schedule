@@ -263,9 +263,9 @@ class V14GlobalGraphMAPPOAgent:
             0, len(transitions) - 1, sample_count, dtype=np.int64
         )
         selected = [transitions[int(index)] for index in indices]
-        self_states = self._tensor(np.stack([
-            item.low_self_state for item in selected
-        ]))
+        self_states = self._tensor(
+            low_buffer.self_states_for_transitions(selected)
+        )
         candidates = self._tensor(np.stack([
             item.low_candidates for item in selected
         ]))

@@ -1,0 +1,744 @@
+{
+  "generated_at": "2026-11-04T13:00:52+08:00",
+  "metric_version": "business8_actual_position_service_detour_v3",
+  "group": "waiting",
+  "inputs_sha256": {
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait5_low10/scenarios.csv": "b01e0be6614303d83db078803bd9eecf8be0e0d76147e5c07823a630514e12c3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait5_low10/summary.json": "9c10d1256e0e01c5794427a35b694e547fd7d6fdcd5e8188bfdcd0ce7cf4f55b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait5_low10/manifest.json": "f7b50914b1655f5ecfd7275658b262524a23a3a4ab2bbaed16378a04892373af",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait5_low10/scenarios.csv": "2c9df26ae3b7b25fdc03b45060611404e09956ff89508cc03d6ff636cfa03ecc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait5_low10/summary.json": "b9850204115e4275337dcfd7777a67a7e753289054f25d3fe794a7192068a0e5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait5_low10/manifest.json": "09c76d2f6ec485e05f2c590896e8e86ff62e6f84b3b39feb7bac525e3b175947",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait5_low10/scenarios.csv": "beaefa5ab3b310a6d009cfa3d981e0d9f446c01403d007fcf6a0ab2254986006",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait5_low10/summary.json": "0758f1c638e7152949e806f37fc5c15af536deaa214d20e0468a0c054583db18",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait5_low10/manifest.json": "8923e4db7c9edad9d389a7ce5e3b9d11e575da39c7ce1edcb4503c560232bf4e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait5_low10/scenarios.csv": "922ea6a15f425bd8b0f69d1c8777e0a31723f02d8014e20bfbcd67f0b3c02224",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait5_low10/summary.json": "e1ea5b945503e4ff7db7edeb70c423c756739968391090f23aad9f8cd0a685c6",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait5_low10/manifest.json": "aac6312c22d3e2bddf24194ba6bcf11a53c2a63057c4bc6d583af6ea90ad7b86",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait5_low10/scenarios.csv": "aa73dbb4182bb7351770e01bd4350f3528900f6579dbf56408103e25eb88a549",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait5_low10/summary.json": "892d29f74d69081a2ee1b8acf74cc6e2b19dc65026ffdadf9eafd6e36888106b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait5_low10/manifest.json": "0ad41e27582795418cc16eb5745606c628dab36798dd5c5f9e9a9cf74b9d9b68",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait10_low10/scenarios.csv": "4df82a85f5cdcdaccf0fbca6a4c890489cb6b45cea42e8e343d9407a2d94d698",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait10_low10/summary.json": "d8901de171f8a715bcff819adf57f1e7f0944cd6a89f33a76fd1b1552a3ea0bb",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait10_low10/manifest.json": "f8f47bac5a1860adfaea63438984d5173e3f1510e93fcfb31d27b1fe870dee0b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait10_low10/scenarios.csv": "d0bf813123553253d7d7ef7346df6e39d7e1cdb7a0eddb0e63652157fefb87dc",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait10_low10/summary.json": "e2e12dd4300a79f74369154045753af2467bf5fae30409cc9acdca0bae3168ed",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait10_low10/manifest.json": "bb5d58a2c667596efadaec91932c4d44fbff73f219aa2a80c9ef0e1d163cfc20",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait10_low10/scenarios.csv": "1db57b435b771d8bc9b2ec58b8393f0114411ec47b5a2627caaf5e32adedd6ae",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait10_low10/summary.json": "4053d3ec0f8b22fa68cd532af403b365ca90c9f037a5dab29ac3d6f08071d3b7",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait10_low10/manifest.json": "e6860359a8f78721b486d6ed1837d900e2db09cb490838898fe8482a2e365dad",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait10_low10/scenarios.csv": "7924708cf017c1950a2a230d56bd8221ebd6acf39a53cf716267ebb0a897e794",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait10_low10/summary.json": "13d51b9aea7f95c6b6d344713fc67c778fea42690c0acf682bf90a3e65c47adf",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait10_low10/manifest.json": "de1bb054722b3aaa375f33e1fb3b4c0a6b2935daa7694c1a91b8b5e72c4d236c",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait10_low10/scenarios.csv": "16151ce5920d6db5d719ad10aa19e0b178ccfdd385dcb3258d49f6bd4e82ce97",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait10_low10/summary.json": "f475ac67a4baf7cf2119e36f31c9b51c43f08a2fcd585efd4d0c8ef242e47c33",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait10_low10/manifest.json": "d90c4bc49438f4f9b643dcf0dfbb514d1bbd07f678b0e5b05f5a0e8c275f8bfb",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait15_low10/scenarios.csv": "3736fa75b2c08769441f075448b45a3fedc878ab693872077dc01052d2a4410b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait15_low10/summary.json": "8dbf9b05de6df4774b07a8349c99f83d5008f45b0e548f457cf0339d40f60b02",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait15_low10/manifest.json": "e1a539fafa4b79e3afa78436579d8609729706d98fabf69a6773bedfaae8a23a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait15_low10/scenarios.csv": "ae363fdd2c13a5c742aa8ea675f1333147cd4e763c948d577c794d00f31e158a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait15_low10/summary.json": "435b3855d3195e6f68e76a663a656210226654b20dd802ba918ccaff370c9e1e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait15_low10/manifest.json": "f4b2f2042496a1d79d2d190aa31793c17e8a37c8901e70060365b337f4b7823e",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait15_low10/scenarios.csv": "ab3ca262abe0b3de624953f97ca3f03c3723e078501c5a2a1cf78e1ecb4ed21b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait15_low10/summary.json": "48f6b62555e3709c6f3b84e6c41747a29cc44ea8c89e5d3316e66971e243fa0c",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait15_low10/manifest.json": "becc537e7cf0f6821dfed17cccd232b8d28ea30782660380ade5c6e3650a51f7",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait15_low10/scenarios.csv": "0c38db03659c7a3067c19d6c4f23e6d823dbb2e07e7057577622f6f203f20d70",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait15_low10/summary.json": "2a7327df4777d2dbd57a65f84e65fe976523f9948dde053df3b093d36f350057",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait15_low10/manifest.json": "f65ba247ef7d8ee540d37cc835825c5a48851b6b5d8c0f8f8624a49ce7b522de",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait15_low10/scenarios.csv": "6b90c1bcf41dc6ebd067b074686850a1f5d771e7f204dfbf70327f55940e4ea5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait15_low10/summary.json": "1d7d72db72401679c89116d278e7a419787180d6b1d34732d08349e8aee65f28",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait15_low10/manifest.json": "ddb97fcb1d8511d617ff047205717e1dc6098c9ab38c3bdb62f3768782c84ddf",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/scenarios.csv": "c7940403ee6f11ff4e9c7e81aff3bee1cc3c004f87c245da8edf0eed6f07f717",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/summary.json": "fa8275e207aaf6c349ac4011cf4695c114753856fa4e7cf281f6dceb8543a805",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10/manifest.json": "024c4d3fb749095acab31e3c869cbe3c9f3a7a389ddb1af02a293478a40574e3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10/scenarios.csv": "b936fe4bb5d75819fdb22199c6ef52328c4c2b55cf772fcfa3fe0e52ce3a462b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10/summary.json": "32865438c25d155643253bfa58a100db2068c57285540589ffff973ef1727b56",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10/manifest.json": "e4a1bf5812611ff27d6508f33c61ade144a37ba387883a2341bc82d520069e1a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10/scenarios.csv": "a6aed025c8ba195dd6347b78ea8e1660b97b967eb834326058e60cde29b53e88",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10/summary.json": "5caad5cf4edde225b3939ea2414bd11db50722c794b6df939c8d9af563eb1b76",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10/manifest.json": "13b8e9d3150f74e69b94cd53878b1ec9c2b145a6feced69c71d0fc52943d2ccb",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10/scenarios.csv": "deafb29e696fc8b7c45392d70c641ea591fd998b5f16926eb3f6018bf38caf7a",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10/summary.json": "732dbc863e3e92f1b5ee85db0771ece93fd56b544163d5ce8b57963f5d0f5003",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10/manifest.json": "b08835a350f58d4c9d7d64c2b2994d4197046e2744abd9cb7377663be80bd193",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10/scenarios.csv": "093976e475054a4ec3abe417d48068f1ef1b4885011cb7e7d22d1789af9ce3c3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10/summary.json": "2cd35ae1e69d15f84fe57dd75a0731802b794a04387df554043b72ca09c68978",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10/manifest.json": "051c90bebce97162bae483715cee00f4704708150cccf87f4e6bce1b8632fd3b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait25_low10/scenarios.csv": "39b53f484f92fbc3b42dd7cb47b13fb26f45f5556d6cc78b0fff64f3d6bce6a8",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait25_low10/summary.json": "405bd32c703c59c5432d68f80cc6a1c4a0a8cd89805897d10f95136e3aaa1ca0",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait25_low10/manifest.json": "7e0f1a98bbfcd89c6cd770594fdd98f2876cb99e432b9b12004339e0fe1b093b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait25_low10/scenarios.csv": "e46f91f32a3365420b0777181a15a408f644c7f3e9c2f2420be58dca3d23e931",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait25_low10/summary.json": "38cb6d1c34cdf0d1b0d2c5ca0f7ceb2dab9d6a0d914ffbc2b7425d29b02356ff",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait25_low10/manifest.json": "58f2213eac35fd256eba6c550a49f67f44b88d4ef8fb8993846166bdff3169c8",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait25_low10/scenarios.csv": "311aeac7b924c0caf9a4f36a38bdddbd16d09e0cfbc26cad9fdba1a9de013772",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait25_low10/summary.json": "6b433f7776732628bc9dff52c49e4b3a4a866e983ef6259750512c9e6ba671d5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait25_low10/manifest.json": "f5f83d44fec1e82df6541d276af5675628042e5bb30148dcf7eeb1c092f28e51",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait25_low10/scenarios.csv": "f75c31a0510ab996a5ae9944cf7f1bf7805e9b7a5c28b51c122d1e14d2a142bd",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait25_low10/summary.json": "be277120a3c16f261e08cadc95ba690220a6464940419d730fb579e9e61834e3",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait25_low10/manifest.json": "5ce6269cede3cf9a7ae604698e88e55c6af3a4f2a1cd2e7f8ce5fc7c8220f799",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait25_low10/scenarios.csv": "9599a1b746cabe6cd1f278592573c74d6b04d32416d20885e0cd4ed0ddbe505f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait25_low10/summary.json": "d27e5458e2f75851fb9c3598af708eef770b5f7b3a04da2f14b1b271aa10a67c",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait25_low10/manifest.json": "a18f36e0921f6b9a27af45370d83ca71aacaa3569ca7d840236fbf4b71a25c48",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait30_low10/scenarios.csv": "339e8ae43f6f7dbdc67aa5e10f94e6e0a684139ba7d044d19350a975dbe181a9",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait30_low10/summary.json": "aad69a095aa18b320fd81ecf292653a1d6f850f786285e8c5f770f34b3936f2f",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait30_low10/manifest.json": "b84ce9b9d72b824558159d18498514aa4a6a2ab14cc662d10d1050dd20f2f63d",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait30_low10/scenarios.csv": "c561ad0968edfb2a75335bccbe1afa60f43fce98fb092273ef1403917d2c6e12",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait30_low10/summary.json": "32fc6fb76f7895a6ff3dee1ce3e7ea342ecbd230aa49214c2667f1637fd8f3ed",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait30_low10/manifest.json": "2a7fc5aa63e9020124854d412eb6126623e120c881e584851ad201bdffaacbb5",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait30_low10/scenarios.csv": "14b263d14fdd96522b91ea728a957fb2d598e980afaaf09a6ac3c9ffb11057ff",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait30_low10/summary.json": "b3333859f6fc975a0b94b2e23db915f37c9c2a7f1daf642c782ebd661595eb8b",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait30_low10/manifest.json": "fb5dc43de4abbcb9bc1634c649476494b5fac03b3a95052f953d8c42f2903712",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait30_low10/scenarios.csv": "42423ce4fd3fbb86a1c7a073202fb931944a4a8bdbb79b0f351762e66b9b0a93",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait30_low10/summary.json": "57d77525becf03288f90bf793a497f3013a7625fa1a36b0663a80986f0260530",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait30_low10/manifest.json": "f25bf5b65bb7119a2e3ca6752b6a2582720993af367f9a17c5a48138f66bd73d",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait30_low10/scenarios.csv": "b2b02bfbf777a20e5c6d49de6b578e805b6b5e362c52db4b0d89b06087c4f5f2",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait30_low10/summary.json": "b3a62be06af82cf9e989ffd15a0cf5528b46d00e0858a44239f4a4f239360636",
+    "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait30_low10/manifest.json": "1cd7a96f4dc8602c632c375c5fc21a2dc59e21b31b6a0ae243cb67a3ccacb94b"
+  },
+  "metrics": {
+    "charge_success_rate": {
+      "values": {
+        "10": [
+          0.7559622516151876,
+          0.8029750173301415,
+          0.8305014725570945,
+          0.8501873445600302,
+          0.866232436893119,
+          0.8777524714216356
+        ],
+        "20": [
+          0.884864745489237,
+          0.9104734948764822,
+          0.9247911891261879,
+          0.9356136723137068,
+          0.9436615400984433,
+          0.9488033187087735
+        ],
+        "30": [
+          0.9310390639024877,
+          0.9461269727234783,
+          0.9531840457114906,
+          0.9589759127528455,
+          0.9617627155703858,
+          0.9637342235488674
+        ],
+        "40": [
+          0.9390737467391189,
+          0.9529253713356965,
+          0.9578656825760432,
+          0.9612966422162944,
+          0.9653358363803638,
+          0.9675905098443621
+        ],
+        "50": [
+          0.9402777660796499,
+          0.9530677277545001,
+          0.9580316943312615,
+          0.9622039540133323,
+          0.9658429062149686,
+          0.9680993780518652
+        ]
+      },
+      "files": {
+        "success_rate_vs_maximum_charging_delay.png": "f127daa9cfcb4d796e6d9319bcb42a573ec95652c9734a9f69a74d3d1a842c8b",
+        "success_rate_vs_maximum_charging_delay.svg": "a2eac64abed40e8af6e35f95e75cae040d0ee54303d752c305525186c65d8944"
+      }
+    },
+    "total_ev_charging_net_profit": {
+      "values": {
+        "10": [
+          6750.371667940017,
+          7267.737612722037,
+          7565.28672589495,
+          7784.966512111923,
+          7962.5804519819285,
+          8086.960964000078
+        ],
+        "20": [
+          7202.920004912943,
+          7463.754766112328,
+          7588.257692698946,
+          7697.128244494441,
+          7777.96129148843,
+          7832.912029247206
+        ],
+        "30": [
+          6917.47685983572,
+          7069.349666286461,
+          7130.22034508676,
+          7184.299572991461,
+          7220.376307034802,
+          7241.929859246102
+        ],
+        "40": [
+          6232.748194387761,
+          6390.249573822297,
+          6437.209105226714,
+          6470.92261040346,
+          6518.336024709702,
+          6546.896951046697
+        ],
+        "50": [
+          5498.742104870314,
+          5626.578580724,
+          5662.740075754187,
+          5705.6566116463855,
+          5753.455449748806,
+          5774.294847033465
+        ]
+      },
+      "files": {
+        "fcs_mcs_net_profit_vs_maximum_charging_delay.png": "e474796f24eaf80319f216e42e80fa2117206df3fc9629dc51df5ed98e0cf538",
+        "fcs_mcs_net_profit_vs_maximum_charging_delay.svg": "5d55e0d3a8ba14940d4fe92c629288ef3e1edc24ab8bde51bb8786695a38b8f7"
+      }
+    },
+    "avg_ev_charging_delay_min": {
+      "values": {
+        "10": [
+          3.040723056470583,
+          4.244971789586395,
+          5.308805783040358,
+          6.229085025279219,
+          7.0482519351469035,
+          7.76997081950567
+        ],
+        "20": [
+          1.5987123094716231,
+          2.125629972346191,
+          2.5340308143610333,
+          2.8720641481623437,
+          3.1510144809752436,
+          3.4034144636884314
+        ],
+        "30": [
+          0.9713073775140899,
+          1.214802571065537,
+          1.4297588908250491,
+          1.5857647226180334,
+          1.772326655290634,
+          1.9107322254952068
+        ],
+        "40": [
+          0.8292977578558962,
+          1.0259735453938879,
+          1.1928810608684148,
+          1.3565914544297981,
+          1.4731821090940371,
+          1.573661701125566
+        ],
+        "50": [
+          0.8097814317753746,
+          1.0090770519786711,
+          1.162500918492899,
+          1.3128354105641395,
+          1.4282304037474076,
+          1.5336154414716046
+        ]
+      },
+      "files": {
+        "ev_waiting_time_vs_maximum_charging_delay.png": "1779487ad5dc2e5322ce83167854cb059bfec1dd37dda7bbfbc16a91eb18a1fa",
+        "ev_waiting_time_vs_maximum_charging_delay.svg": "0b6e332f044a6e1bc2fb092bec18d6c46bf6ed56e021ef828af9c7cf4f1107cb"
+      }
+    },
+    "avg_ev_detour_distance_km": {
+      "values": {
+        "10": [
+          1.8354367032291758,
+          1.8379595720824968,
+          1.8386943331067918,
+          1.8463102368045576,
+          1.8420083688307658,
+          1.8446776608026203
+        ],
+        "20": [
+          1.5676816954913215,
+          1.5714713518358163,
+          1.5625904984343153,
+          1.5563007105167082,
+          1.5623504247467421,
+          1.5649715460989841
+        ],
+        "30": [
+          1.4568478962224747,
+          1.4636349261459967,
+          1.4635670868644803,
+          1.4640132423510135,
+          1.4679886220988934,
+          1.4665775163232082
+        ],
+        "40": [
+          1.3991651826039258,
+          1.4063235678850976,
+          1.4101554224206265,
+          1.4106476652873006,
+          1.4068532795532545,
+          1.4081491843375158
+        ],
+        "50": [
+          1.3972311850623416,
+          1.392392859810144,
+          1.3899430513906232,
+          1.3843676162833554,
+          1.3885016379237185,
+          1.3867597046388371
+        ]
+      },
+      "files": {
+        "ev_detour_distance_vs_maximum_charging_delay.png": "b75d2c1558d13f9cf6d144fe3b2deea1ebb121eeed97fa34ab3bde6806f7cfb4",
+        "ev_detour_distance_vs_maximum_charging_delay.svg": "b06a2fd383f0cb7dd0d1599a7845e60139cf1df6b41d8fa93b9ed4449f7b21bb"
+      }
+    },
+    "avg_mcs_idle_time_min": {
+      "values": {
+        "10": [
+          628.79,
+          604.77,
+          590.635,
+          583.325,
+          576.4,
+          572.41
+        ],
+        "20": [
+          732.4675,
+          724.36,
+          719.72,
+          716.4075,
+          713.81,
+          712.8725
+        ],
+        "30": [
+          796.2033333333333,
+          792.8349999999998,
+          791.34,
+          789.6816666666667,
+          789.1416666666669,
+          788.8016666666666
+        ],
+        "40": [
+          851.6325,
+          848.6525,
+          847.70625,
+          848.165,
+          847.5225,
+          846.635
+        ],
+        "50": [
+          889.5260000000001,
+          887.0039999999999,
+          885.956,
+          885.5559999999998,
+          884.9850000000001,
+          884.7289999999999
+        ]
+      },
+      "files": {
+        "mcs_idle_time_vs_maximum_charging_delay.png": "94c284368aa4b4bc2736bc04289acf55fbbc22985b8f48db84776797ae8771a2",
+        "mcs_idle_time_vs_maximum_charging_delay.svg": "48d65030f1dae3de5ad99af22358bd7f6c6daa29ec7b4f4980cab44d9556c408"
+      }
+    },
+    "avg_fcs_idle_time_min": {
+      "values": {
+        "10": [
+          628.62,
+          609.85,
+          596.25,
+          591.95,
+          583.2,
+          580.21
+        ],
+        "20": [
+          662.34,
+          659.81,
+          662.97,
+          660.02,
+          657.54,
+          656.61
+        ],
+        "30": [
+          644.38,
+          642.87,
+          640.29,
+          638.01,
+          635.57,
+          634.41
+        ],
+        "40": [
+          671.52,
+          661.5,
+          659.59,
+          660.85,
+          659.98,
+          657.55
+        ],
+        "50": [
+          720.6,
+          715.77,
+          712.08,
+          714.51,
+          711.2,
+          711.03
+        ]
+      },
+      "files": {
+        "fcs_idle_time_vs_maximum_charging_delay.png": "141494f771d804949f808e1853d5437b98912e187533115844c0fda9fbe39bce",
+        "fcs_idle_time_vs_maximum_charging_delay.svg": "a8227762466901e0760d7da8481ace372f669bcfe4620008a273c59fcfea34e0"
+      }
+    },
+    "avg_mcs_movement_cost": {
+      "ylabel": "Average MCS movement cost (CNY/MCS)",
+      "definition": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+      "source_metric": "mcs_cost",
+      "plotted_metric": "avg_mcs_movement_cost",
+      "source_total_values": {
+        "10": [
+          421.1636544817728,
+          404.80199924759853,
+          399.0155867603207,
+          395.58724454156584,
+          395.6300354625383,
+          393.16061329364265
+        ],
+        "20": [
+          937.8878349303386,
+          924.5766813934615,
+          927.2687647040941,
+          925.112596794362,
+          922.7466720033843,
+          923.7120388840776
+        ],
+        "30": [
+          1529.8382487340873,
+          1522.4317517383367,
+          1525.815978427447,
+          1524.3161115482455,
+          1524.8490514849586,
+          1521.2688263930486
+        ],
+        "40": [
+          2243.2988701539243,
+          2223.5095354933505,
+          2217.630375864149,
+          2220.630555719782,
+          2215.706597675308,
+          2203.5266407901013
+        ],
+        "50": [
+          2995.284713223605,
+          2975.6500505357226,
+          2979.2817970630895,
+          2974.594168829649,
+          2961.5409032957714,
+          2961.637966566933
+        ]
+      },
+      "num_mcs_by_series": {
+        "10": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "20": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "30": [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "40": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "50": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      "files": {
+        "mcs_cost_vs_maximum_charging_delay.png": "081f112be9491036c9e4d36cf386171dd14ca68f17f95753753a8beb6c4e9766",
+        "mcs_cost_vs_maximum_charging_delay.svg": "7dd701034d82ae3054788496ef03429854b034681ced1217026e0833c5d42096"
+      },
+      "derived_tables_sha256": {
+        "mcs_cost_vs_maximum_charging_delay_data.csv": "bf430690240d514841b281010aa0787c693e6bd3df403a4e024a89b51b84e28b",
+        "mcs_cost_vs_maximum_charging_delay_scenarios.csv": "feadfff7f97015b63fd9faf2918595d7612e15ddeabf18e59efa92896fc689e3"
+      },
+      "values": {
+        "10": [
+          42.116365448177284,
+          40.48019992475985,
+          39.90155867603207,
+          39.55872445415658,
+          39.563003546253825,
+          39.31606132936427
+        ],
+        "20": [
+          46.89439174651693,
+          46.22883406967308,
+          46.363438235204704,
+          46.255629839718104,
+          46.137333600169214,
+          46.18560194420388
+        ],
+        "30": [
+          50.994608291136245,
+          50.74772505794456,
+          50.86053261424823,
+          50.810537051608186,
+          50.828301716165285,
+          50.708960879768284
+        ],
+        "40": [
+          56.08247175384811,
+          55.587738387333765,
+          55.440759396603724,
+          55.51576389299455,
+          55.3926649418827,
+          55.088166019752535
+        ],
+        "50": [
+          59.9056942644721,
+          59.513001010714454,
+          59.58563594126179,
+          59.49188337659298,
+          59.23081806591543,
+          59.232759331338656
+        ]
+      }
+    }
+  },
+  "background": "white",
+  "case_directories": [
+    {
+      "series": "10",
+      "x": 5,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait5_low10"
+    },
+    {
+      "series": "20",
+      "x": 5,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait5_low10"
+    },
+    {
+      "series": "30",
+      "x": 5,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait5_low10"
+    },
+    {
+      "series": "40",
+      "x": 5,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait5_low10"
+    },
+    {
+      "series": "50",
+      "x": 5,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait5_low10"
+    },
+    {
+      "series": "10",
+      "x": 10,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait10_low10"
+    },
+    {
+      "series": "20",
+      "x": 10,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait10_low10"
+    },
+    {
+      "series": "30",
+      "x": 10,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait10_low10"
+    },
+    {
+      "series": "40",
+      "x": 10,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait10_low10"
+    },
+    {
+      "series": "50",
+      "x": 10,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait10_low10"
+    },
+    {
+      "series": "10",
+      "x": 15,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait15_low10"
+    },
+    {
+      "series": "20",
+      "x": 15,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait15_low10"
+    },
+    {
+      "series": "30",
+      "x": 15,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait15_low10"
+    },
+    {
+      "series": "40",
+      "x": 15,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait15_low10"
+    },
+    {
+      "series": "50",
+      "x": 15,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait15_low10"
+    },
+    {
+      "series": "10",
+      "x": 20,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "20",
+      "x": 20,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "30",
+      "x": 20,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "40",
+      "x": 20,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "50",
+      "x": 20,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait20_low10"
+    },
+    {
+      "series": "10",
+      "x": 25,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait25_low10"
+    },
+    {
+      "series": "20",
+      "x": 25,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait25_low10"
+    },
+    {
+      "series": "30",
+      "x": 25,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait25_low10"
+    },
+    {
+      "series": "40",
+      "x": 25,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait25_low10"
+    },
+    {
+      "series": "50",
+      "x": 25,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait25_low10"
+    },
+    {
+      "series": "10",
+      "x": 30,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs10_mean40_std16_wait30_low10"
+    },
+    {
+      "series": "20",
+      "x": 30,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs20_mean40_std16_wait30_low10"
+    },
+    {
+      "series": "30",
+      "x": 30,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs30_mean40_std16_wait30_low10"
+    },
+    {
+      "series": "40",
+      "x": 30,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs40_mean40_std16_wait30_low10"
+    },
+    {
+      "series": "50",
+      "x": 30,
+      "directory": "xor_attention_candidate_supply_demand/metrics_v2/cells/ev300_mcs50_mean40_std16_wait30_low10"
+    }
+  ],
+  "waiting_semantics": "wait is last permitted matching time; timeout detected wait+5 minutes",
+  "paired_exogenous_scenarios": true,
+  "per_scene_equal_mean": true,
+  "plotting_source_sha256": "10f95096e9f530e6d0a92682cf604e78b06038e2216935bd60ba9940499db83c",
+  "detour_denominator": "matched EVs; includes reset matches, excludes unresolved/failed EVs",
+  "detour_definition": "actual-position extra route via charger to next waypoint, captured at matching; legacy pricing unchanged",
+  "profit_parts_saved": [
+    "mcs_ev_charging_net_profit",
+    "fcs_ev_charging_profit"
+  ],
+  "mcs_cost_total_plot_before_normalization": {
+    "values": {
+      "10": [
+        421.1636544817728,
+        404.80199924759853,
+        399.0155867603207,
+        395.58724454156584,
+        395.6300354625383,
+        393.16061329364265
+      ],
+      "20": [
+        937.8878349303386,
+        924.5766813934615,
+        927.2687647040941,
+        925.112596794362,
+        922.7466720033843,
+        923.7120388840776
+      ],
+      "30": [
+        1529.8382487340873,
+        1522.4317517383367,
+        1525.815978427447,
+        1524.3161115482455,
+        1524.8490514849586,
+        1521.2688263930486
+      ],
+      "40": [
+        2243.2988701539243,
+        2223.5095354933505,
+        2217.630375864149,
+        2220.630555719782,
+        2215.706597675308,
+        2203.5266407901013
+      ],
+      "50": [
+        2995.284713223605,
+        2975.6500505357226,
+        2979.2817970630895,
+        2974.594168829649,
+        2961.5409032957714,
+        2961.637966566933
+      ]
+    },
+    "files": {
+      "mcs_cost_vs_maximum_charging_delay.png": "ab2ade81e10f3ce66de4c6d8ec3c9e16ea8a6f55f7e861e944b04b9b9a8c2cee",
+      "mcs_cost_vs_maximum_charging_delay.svg": "8b093f44504bce07ea4367681fc83d89e29efde8acea96eae482aee53da32c67"
+    }
+  },
+  "mcs_cost_postprocessing": {
+    "source": "average_mcs_cost.py",
+    "source_sha256": "8f316169a2359c254aaced71eddcd2692c420052efb1208d6fa0de96fe730fa0",
+    "normalization": "per scene: avg_mcs_movement_cost = original fleet-total mcs_cost / actual num_mcs; then equally average scenes",
+    "original_cell_data_unchanged": true
+  }
+}

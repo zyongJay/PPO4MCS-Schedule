@@ -1,0 +1,1 @@
+{"output": "/srv/AI_projects/zyongjay/PPO_v10/experiments/baselines/mfcscn/results/static_review_20261027/forecaster", "validation": {"mae": 0.1602307093961751, "rmse": 0.22550198285036735}, "persistence": {"mae": 0.1418803483247757, "rmse": 0.24225907027721405}}
